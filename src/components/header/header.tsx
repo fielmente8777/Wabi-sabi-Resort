@@ -13,7 +13,7 @@ function Header({ links, contact, logo }: HeaderProps) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
-  useEffect(() => {}, [pathname]);
+  useEffect(() => { }, [pathname]);
   return (
     <header>
       <nav className="py-2">
@@ -56,7 +56,7 @@ function Header({ links, contact, logo }: HeaderProps) {
 
           <div className="hidden lg:flex items-center gap-2">
             <FillPhone />
-            <Link href={"tel:+918908917373"}>{contact.label}</Link>
+            <Link href={contact.href}>{contact.label}</Link>
           </div>
 
           <Link href={"/"} className="relative max-w-64 w-full aspect-[4/1.45]">
@@ -92,9 +92,8 @@ function Header({ links, contact, logo }: HeaderProps) {
             {links.map((item, index) => (
               <li
                 key={index}
-                className={`${
-                  pathname == item.href && "bg-secondary"
-                } relative px-3 py-1 uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}
+                className={`${pathname == item.href && "bg-secondary"
+                  } relative px-3 py-1 uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}
               >
                 <Link href={item.href}>{item.label}</Link>
               </li>

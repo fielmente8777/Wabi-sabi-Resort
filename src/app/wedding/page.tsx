@@ -5,8 +5,15 @@ import WeddingBackground from "../../../public/images/WeddingBackground.png";
 import FlowerImg from "../../../public/images/Flower.png";
 import Form from "../events/components/form";
 
-import PreweddingEvents from "../../../public/images/PreweddingEvents.png";
+import PreweddingEvents from "../../../public/images/1 1289507549.png";
 import WeddingEvents from "./components/wedding-events";
+import Engagement from "../../../public/images/11 1.png";
+import Tilak from "../../../public/images/2 1160819414.png";
+import Haldi from "../../../public/images/22 1 (1).png";
+import Mehandi from "../../../public/images/1 1289507551.png";
+import Sangeet from "../../../public/images/11 2.png"
+import Wedding from "../../../public/images/1 1289507550.png";
+import Reception from "../../../public/images/2 1160819415.png"
 
 const BannerData = {
   title: "DESTINATION WEDDING",
@@ -59,15 +66,15 @@ const WeddingCardData = {
 
       images: [
         {
-          src: PreweddingEvents,
+          src: Engagement,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Engagement,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Engagement,
           alt: "document1",
         },
       ],
@@ -84,15 +91,15 @@ const WeddingCardData = {
 
       images: [
         {
-          src: PreweddingEvents,
+          src: Tilak,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Tilak,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Tilak,
           alt: "document1",
         },
       ],
@@ -109,15 +116,15 @@ const WeddingCardData = {
 
       images: [
         {
-          src: PreweddingEvents,
+          src: Haldi,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Haldi,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Haldi,
           alt: "document1",
         },
       ],
@@ -134,15 +141,15 @@ const WeddingCardData = {
 
       images: [
         {
-          src: PreweddingEvents,
+          src: Mehandi,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Mehandi,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Mehandi,
           alt: "document1",
         },
       ],
@@ -159,15 +166,15 @@ const WeddingCardData = {
 
       images: [
         {
-          src: PreweddingEvents,
+          src: Sangeet,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Sangeet,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Sangeet,
           alt: "document1",
         },
       ],
@@ -184,15 +191,15 @@ const WeddingCardData = {
 
       images: [
         {
-          src: PreweddingEvents,
+          src: Wedding,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Wedding,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Wedding,
           alt: "document1",
         },
       ],
@@ -209,15 +216,15 @@ const WeddingCardData = {
 
       images: [
         {
-          src: PreweddingEvents,
+          src: Reception,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Reception,
           alt: "document1",
         },
         {
-          src: PreweddingEvents,
+          src: Reception,
           alt: "document1",
         },
       ],
