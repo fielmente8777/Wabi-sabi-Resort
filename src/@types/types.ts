@@ -54,7 +54,6 @@ export interface BannerProps {
 }
 
 // @aboutprops***
-
 export interface AboutProps {
   sectionHeading?: string;
   title?: string;
@@ -94,6 +93,16 @@ export interface RoomsCardProps {
   images: {
     src: string | StaticImageData;
     alt: string;
+  }[];
+}
+
+// @types customer-reviews props
+
+export interface CustomerReviewsProps {
+  title?: string;
+  items: {
+    heading: string;
+    subheading: string;
   }[];
 }
 

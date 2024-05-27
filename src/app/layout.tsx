@@ -69,12 +69,12 @@ const FooterData = {
       href: "",
     },
     contact: {
-      label: "resortwabisabi@gmail.com",
-      href: "resortwabisabi@gmail.com",
+      label: "+9189089 17373",
+      href: "+918908917373",
     },
     mail: {
-      label: "+91 89089 17373",
-      href: "+918908917373",
+      label: "resortwabisabi@gmail.com",
+      href: "resortwabisabi@gmail.com",
     },
   },
 };

@@ -12,10 +12,11 @@ import Makeroomforadventure from "./components/makeroomforadventure";
 import Checkinout from "./components/check-in-out";
 
 import AboutImg from "../../../public/images/wabisabi-aboutus.png";
+import CustomerReviews from "./components/customer-reviews";
 
 const BannerData = {
   // title: "EVENTS",
-  image: {
+  video: {
     src: HomeBackground,
     alt: "event-bg-image",
   },
@@ -195,6 +196,27 @@ const NearByData = {
   ],
 };
 
+const CustomerReviewsData = {
+  title: "Customer Reviews",
+  items: [
+    {
+      heading: "Lorem Ipsum",
+      subheading:
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    },
+    {
+      heading: "Lorem Ipsum",
+      subheading:
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    },
+    {
+      heading: "Lorem Ipsum",
+      subheading:
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    },
+  ],
+};
+
 export default function Home() {
   return (
     <main>
@@ -220,6 +242,10 @@ export default function Home() {
 
       <div className="md:py-12 py-6">
         <Nearby {...NearByData} />
+      </div>
+
+      <div className="md:py-12 py-6">
+        <CustomerReviews {...CustomerReviewsData} />
       </div>
 
       <div className="md:py-12 py-6 px-4">

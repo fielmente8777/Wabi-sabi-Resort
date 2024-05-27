@@ -15,12 +15,14 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         <div>
           <div className="max-w-60 md:mx-0 mx-auto">
             <div className="relative w-full aspect-[4/1.8]">
-              <Image
-                src={logo?.src}
-                alt={logo?.alt}
-                fill
-                className="object-contain"
-              />
+              <Link href={"/"}>
+                <Image
+                  src={logo?.src}
+                  alt={logo?.alt}
+                  fill
+                  className="object-contain"
+                />
+              </Link>
             </div>
             <p className="text-center text-md mt-4">{description}</p>
           </div>
@@ -38,14 +40,14 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
             </Link>
 
             <Link
-              href={getInTouch.address.href}
+              href={`mailto:${getInTouch.mail.href}`}
               className="text-md flex items-center gap-2 hover:scale-110 duration-300 origin-left"
             >
               <FillMail width={25} />
               {getInTouch.mail.label}
             </Link>
             <Link
-              href={getInTouch.address.href}
+              href={`tel:${getInTouch.contact.href}`}
               className="text-md flex items-center gap-2 hover:scale-110 duration-300 origin-left"
             >
               <FillPhone />
