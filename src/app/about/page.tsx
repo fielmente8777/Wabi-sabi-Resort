@@ -15,7 +15,7 @@ const BannerData = {
 };
 
 const BannerDataTwo = {
-  image: {
+  video: {
     src: Img,
     alt: "bg-image",
   },

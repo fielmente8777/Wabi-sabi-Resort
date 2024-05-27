@@ -32,30 +32,30 @@ const ContactusList = [
 ];
 
 function page() {
-  const [showCursor, setShowCursor] = useState(false);
+  // const [showCursor, setShowCursor] = useState(false);
 
   return (
     <section>
       <div
         className="bg-primary py-24 mt-4 relative"
-        onMouseEnter={() => {
-          setShowCursor(true);
-        }}
-        onMouseLeave={() => {
-          setShowCursor(false);
-        }}
+        // onMouseEnter={() => {
+        //   setShowCursor(true);
+        // }}
+        // onMouseLeave={() => {
+        //   setShowCursor(false);
+        // }}
       >
         <h2 className="uppercase md:text-6xl text-3xl font-bold text-secondary text-center relative z-10">
           Return and Refund Policy
         </h2>
 
-        <div
+        {/* <div
           className="w-full h-full origin-center bg-text-light/5 -z-0  absolute top-0 left-0"
           style={{
             scale: showCursor ? "1" : "0",
             transition: "all 0.8s",
           }}
-        />
+        /> */}
       </div>
 
       <div className="max-w-7xl mx-auto px-6 py-12 flex flex-col gap-10">

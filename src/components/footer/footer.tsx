@@ -33,6 +33,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
           <h2 className="text-2xl font-bold text-primary">Get In Touch</h2>
           <div className="flex flex-col gap-3">
             <Link
+              target="_blank"
               href={getInTouch.address.href}
               className="text-md flex items-center gap-2"
             >
@@ -91,12 +92,16 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 href={"/"}
                 className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
               >
-                <Image src={tripadvisor} alt="facebook" width={35} height={40} />
+                <Image
+                  src={tripadvisor}
+                  alt="facebook"
+                  width={35}
+                  height={40}
+                />
               </Link>
             </div>
           </div>
         </div>
-
       </div>
 
       <div className="max-w-7xl mx-auto flex lg:flex-row flex-col gap-6 justify-between p-6 border-t border-t-black">

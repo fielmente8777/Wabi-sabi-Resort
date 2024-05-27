@@ -76,6 +76,7 @@ function Events({
                   duration: 0.5,
                 },
               }}
+              key={index}
               viewport={{ once: true }}
               className="w-full"
             >

@@ -13,7 +13,7 @@ function Hotelfacilities({ title, items }: HotelFacilitiesProps) {
 
       <div className="mt-10 hidden md:grid lg:grid-cols-5 grid-cols-3 gap-16">
         {items.map((item, index) => (
-          <div className="flex flex-col items-center gap-6">
+          <div className="flex flex-col items-center gap-6" key={index}>
             <div>{item.icon}</div>
             <p className="text-md uppercase font-semibold">{item.title}</p>
           </div>
@@ -27,7 +27,7 @@ function Hotelfacilities({ title, items }: HotelFacilitiesProps) {
               <SwiperSlide key={index}>
                 <div className="flex flex-col items-center gap-6">
                   <div>{item.icon}</div>
-                  <p className="text-md uppercase font-semibold">
+                  <p className="text-md uppercase font-semibold text-center">
                     {item.title}
                   </p>
                 </div>

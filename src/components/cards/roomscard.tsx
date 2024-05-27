@@ -52,7 +52,7 @@ function Roomscard({
         top: `${(index! + 1) * 0.8}%`,
       }}
     >
-      <div className={`${index! % 2 != 0 ? "" : ""} h-full`}>
+      <div className={`${index! % 2 != 0 ? "md:order-2" : ""} h-full`}>
         <Swiper
           spaceBetween={10}
           slidesPerView={1}
@@ -83,8 +83,9 @@ function Roomscard({
         viewport={{
           once: true,
         }}
-        className={`flex flex-col gap-6 px-4 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
-          }`}
+        className={`flex flex-col gap-6 px-4 py-6 ${
+          index! % 2 == 0 ? "md:order-1" : ""
+        }`}
       >
         <motion.h2
           variants={textVariant}
@@ -106,7 +107,7 @@ function Roomscard({
           {subtitle}
         </motion.p>
 
-        <div className="grid md:grid-cols-9 grid-cols-5 border-y border-y-primary px-3 py-5">
+        <div className="grid md:grid-cols-9 grid-cols-5 gap-6 border-y border-y-primary px-3 py-5">
           {accomodation.map(
             (item, index) =>
               item.isTrue && (

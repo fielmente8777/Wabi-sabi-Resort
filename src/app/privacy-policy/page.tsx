@@ -1,5 +1,6 @@
 "use client";
-import React, { useEffect, useState } from "react";
+
+import React, { useState } from "react";
 
 const DefinationList = [
   "Account means a unique account created for You to access our Service or parts of our Service.",
@@ -61,31 +62,40 @@ const PersonalDataLis2 = [
   "With Your consent: We may disclose Your personal information for any other purpose with Your consent.",
 ];
 
+const LegalDataList = [
+  " With Service Providers: We may share Your personal information with Service Providers to monitor and analyze the use of our Service, to contact You.",
+  "For business transfers: We may share or transfer Your personal information in connection with, or during negotiations of, any merger, sale of Company assets, financing, or acquisition of all or a portion of Our business to another company.",
+  "With Affiliates: We may share Your information with Our affiliates, in which case we will require those affiliates to honor this Privacy Policy. Affiliates include Our parent company and any other subsidiaries, joint venture partners or other companies that We control or that are under common control with Us.",
+  "With business partners: We may share Your information with Our business partners to offer You certain products, services or promotions.",
+  "With other users: when You share personal information or otherwise interact in the public areas with other users, such information may be viewed by all users and may be publicly distributed outside.",
+  "With Your consent: We may disclose Your personal information for any other purpose with Your consent.",
+];
+
 function page() {
-  const [showCursor, setShowCursor] = useState(false);
+  // const [showCursor, setShowCursor] = useState(false);
 
   return (
     <section>
       <div
         className="bg-primary py-24 mt-4 relative"
-        onMouseEnter={() => {
-          setShowCursor(true);
-        }}
-        onMouseLeave={() => {
-          setShowCursor(false);
-        }}
+        // onMouseEnter={() => {
+        //   setShowCursor(true);
+        // }}
+        // onMouseLeave={() => {
+        //   setShowCursor(false);
+        // }}
       >
         <h2 className="uppercase md:text-6xl text-3xl font-bold text-secondary text-center relative z-10">
           PRIVACY POLICY
         </h2>
 
-        <div
+        {/* <div
           className="w-full h-full origin-center bg-black/10 -z-0  absolute top-0 left-0"
           style={{
             scale: showCursor ? "1" : "0",
             transition: "all 0.4s",
           }}
-        />
+        /> */}
       </div>
 
       <div className="max-w-7xl mx-auto px-6 py-12 flex flex-col gap-10">
@@ -276,20 +286,30 @@ function page() {
           </h2>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Personal Data</h2>
-            <ul className="mt-2 flex flex-col gap-1 list-disc ml-6">
-              {DefinationList.map((item, index) => (
-                <li className="text-text-light text-md" key={index}>
-                  {item}
-                </li>
-              ))}
-            </ul>
+            <h2 className="text-2xl font-medium text-black">
+              Business Transactions
+            </h2>
+
+            <p className="text-md text-text-light mt-2">
+              If the Company is involved in a merger, acquisition or asset sale,
+              Your Personal Data may be transferred. We will provide notice
+              before Your Personal Data is transferred and becomes subject to a
+              different Privacy Policy.
+            </p>
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Usage Data</h2>
+            <h2 className="text-2xl font-medium text-black">
+              Other legal requirements
+            </h2>
+
+            <p className="text-md text-text-light mt-2">
+              The Company may disclose Your Personal Data in the good faith
+              belief that such action is necessary to:
+            </p>
+
             <ul className="mt-2 flex flex-col gap-1 list-disc ml-6">
-              {DefinationList.map((item, index) => (
+              {LegalDataList.map((item, index) => (
                 <li className="text-text-light text-md" key={index}>
                   {item}
                 </li>
@@ -299,111 +319,72 @@ function page() {
 
           <div className="mt-6">
             <h2 className="text-2xl font-medium text-black">
-              Tracking Technologies and Cookies
+              Security of Your Personal Data
             </h2>
 
             <p className="text-md text-text-light mt-2">
-              We use Cookies and similar tracking technologies to track the
-              activity on Our Service and store certain information. Tracking
-              technologies used are beacons, tags, and scripts to collect and
-              track information and to improve and analyze Our Service. The
-              technologies We use may include:
+              The security of Your Personal Data is important to Us, but
+              remember that no method of transmission over the Internet, or
+              method of electronic storage is 100% secure. While We strive to
+              use commercially acceptable means to protect Your Personal Data,
+              We cannot guarantee its absolute security.
+            </p>
+          </div>
+
+          <div className="mt-6">
+            <h2 className="text-2xl font-medium text-black">
+              Links to Other Websites
+            </h2>
+
+            <p className="text-md text-text-light mt-2">
+              Our Service may contain links to other websites that are not
+              operated by Us. If You click on a third party link, You will be
+              directed to that third party’s site. We strongly advise You to
+              review the Privacy Policy of every site You visit.
+            </p>
+
+            <p className="text-md text-text-light mt-2">
+              We have no control over and assume no responsibility for the
+              content, privacy policies or practices of any third party sites or
+              services.
+            </p>
+          </div>
+
+          <div className="mt-6">
+            <h2 className="text-2xl font-medium text-black">
+              Changes to this Privacy Policy
+            </h2>
+
+            <p className="text-md text-text-light mt-2">
+              We may update Our Privacy Policy from time to time. We will notify
+              You of any changes by posting the new Privacy Policy on this page.
+            </p>
+
+            <p className="text-md text-text-light mt-2">
+              We will let You know via email and/or a prominent notice on Our
+              Service, prior to the change becoming effective and update the
+              “Last updated” date at the top of this Privacy Policy.
+            </p>
+            <p className="text-md text-text-light mt-2">
+              You are advised to review this Privacy Policy periodically for any
+              changes. Changes to this Privacy Policy are effective when they
+              are posted on this page.
+            </p>
+          </div>
+
+          <div className="mt-6">
+            <h2 className="text-2xl font-medium text-black">Contact Us</h2>
+
+            <p className="text-md text-text-light mt-2">
+              If you have any questions about this Privacy Policy, You can
+              contact us:
             </p>
 
             <ul className="mt-2 flex flex-col gap-1 list-disc ml-6">
-              {DefinationList.map((item, index) => (
-                <li className="text-text-light text-md" key={index}>
-                  {item}
-                </li>
-              ))}
+              <li className="text-text-light text-md">
+                By email: contact@wabisabiresorts.com
+              </li>
             </ul>
-
-            <p className="text-md text-text-light mt-2">
-              For more information about the cookies we use and your choices
-              regarding cookies, please visit our Cookies Policy or the Cookies
-              section of our Privacy Policy.
-            </p>
-          </div>
-
-          <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
-              Use of Your Personal Data
-            </h2>
-
-            {/* <p className="text-md text-text-light mt-2">
-              We use Cookies and similar tracking technologies to track the
-              activity on Our Service and store certain information. Tracking
-              technologies used are beacons, tags, and scripts to collect and
-              track information and to improve and analyze Our Service. The
-              technologies We use may include:
-            </p> */}
-
-            <ul className="mt-2 flex flex-col gap-1 list-disc ml-6">
-              {DefinationList.map((item, index) => (
-                <li className="text-text-light text-md" key={index}>
-                  {item}
-                </li>
-              ))}
-            </ul>
-
-            <p className="text-md text-text-light mt-2">
-              For more information about the cookies we use and your choices
-              regarding cookies, please visit our Cookies Policy or the Cookies
-              section of our Privacy Policy.
-            </p>
-          </div>
-
-          <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
-              Use of Your Personal Data
-            </h2>
-
-            <p className="text-md text-text-light mt-2">
-              The Company will retain Your Personal Data only for as long as is
-              necessary for the purposes set out in this Privacy Policy. We will
-              retain and use Your Personal Data to the extent necessary to
-              comply with our legal obligations (for example, if we are required
-              to retain your data to comply with applicable laws), resolve
-              disputes, and enforce our legal agreements and policies.
-            </p>
-
-            <p className="text-md text-text-light mt-2">
-              The Company will also retain Usage Data for internal analysis
-              purposes. Usage Data is generally retained for a shorter period of
-              time, except when this data is used to strengthen the security or
-              to improve the functionality of Our Service, or We are legally
-              obligated to retain this data for longer time periods.
-            </p>
-          </div>
-
-          <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
-              Use of Your Personal Data
-            </h2>
-
-            <p className="text-md text-text-light mt-2">
-              Your information, including Personal Data, is processed at the
-              Company’s operating offices and in any other places where the
-              parties involved in the processing are located. It means that this
-              information may be transferred to — and maintained on — computers
-              located outside of Your state, province, country or other
-              governmental jurisdiction where the data protection laws may
-              differ than those from Your jurisdiction.
-            </p>
-
-            <p className="text-md text-text-light mt-2">
-              Your consent to this Privacy Policy followed by Your submission of
-              such information represents Your agreement to that transfer.
-            </p>
-
-            <p className="text-md text-text-light mt-2">
-              The Company will take all steps reasonably necessary to ensure
-              that Your data is treated securely and in accordance with this
-              Privacy Policy and no transfer of Your Personal Data will take
-              place to an organization or a country unless there are adequate
-              controls in place including the security of Your data and other
-              personal information.
-            </p>
           </div>
         </div>
       </div>

@@ -3,18 +3,28 @@ import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";
 import Room1 from "../../../public/images/Room1.png";
-import Room2 from "../../../public/images/Room2.jpg"
-import HomeBackground from "../../../public/images/HomeBanner.png";
-import Flower from "../../../public/images/Flower.png"
-import Nearby1 from "../../../public/images/nearby4.png"
-import Nearby2 from "../../../public/images/nearby3.png"
-import Nearby3 from "../../../public/images/nearby2.png"
-import Nearby4 from "../../../public/images/nearby1.png"
+import Room2 from "../../../public/images/Room2.jpg";
+import HomeBackground from "../../../public/images/HomeBackground.png";
+import Flower from "../../../public/images/Flower.png";
+import Nearby1 from "../../../public/images/nearby4.png";
+import Nearby2 from "../../../public/images/nearby3.png";
+import Nearby3 from "../../../public/images/nearby2.png";
+import Nearby4 from "../../../public/images/nearby1.png";
 
-import Activities1 from "../../../public/images/activiteis (1).png"
-import Activities2 from "../../../public/images/activiteis (2).png"
+import Activities1 from "../../../public/images/activiteis (1).png";
+import Activities2 from "../../../public/images/activiteis (2).png";
 
-import { BedService, Cloth, Cup, FoodService, Heater, Lotus, PlateWithSpoon, Verified, Wifi } from "@/icons/icons";
+import {
+  BedService,
+  Cloth,
+  Cup,
+  FoodService,
+  Heater,
+  Lotus,
+  PlateWithSpoon,
+  Verified,
+  Wifi,
+} from "@/icons/icons";
 import Events from "./components/events";
 import Nearby from "./components/nearby";
 import Makeroomforadventure from "./components/makeroomforadventure";

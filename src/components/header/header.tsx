@@ -59,14 +59,14 @@ function Header({ links, contact, logo }: HeaderProps) {
             <Link href={"tel:+918908917373"}>{contact.label}</Link>
           </div>
 
-          <div className="relative max-w-64 w-full aspect-[4/1.45]">
+          <Link href={"/"} className="relative max-w-64 w-full aspect-[4/1.45]">
             <Image
               src={logo.src}
               alt={logo.alt}
               fill
               className="object-contain"
             />
-          </div>
+          </Link>
 
           <div className="hidden lg:block">
             <Link
@@ -91,6 +91,7 @@ function Header({ links, contact, logo }: HeaderProps) {
           <ul className="flex gap-6 list-disc list-inside">
             {links.map((item, index) => (
               <li
+                key={index}
                 className={`${
                   pathname == item.href && "bg-secondary"
                 } relative px-3 py-1 uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}
@@ -102,7 +103,7 @@ function Header({ links, contact, logo }: HeaderProps) {
         </div>
 
         {/* mobile navbar**** */}
-        {open && <Mobilenav links={links} />}
+        {open && <Mobilenav links={links} open={open} setOpen={setOpen} />}
       </nav>
     </header>
   );
