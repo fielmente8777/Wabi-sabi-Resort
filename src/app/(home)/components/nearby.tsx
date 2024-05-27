@@ -41,7 +41,7 @@ function Nearby({ items, title }: NearbyPlacesProps) {
                     />
                   </div>
 
-                  <div className="absolute bottom-2 left-0 flex justify-center w-full">
+                  <div className="absolute bottom-5 left-0 flex justify-center w-full">
                     <p className=" bg-secondary/60 px-10 text-md font-semibold rounded-sm uppercase text-primary">
                       {item.title}
                     </p>

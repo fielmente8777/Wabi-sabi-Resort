@@ -3,9 +3,18 @@ import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";
 import Room1 from "../../../public/images/Room1.png";
+import Room2 from "../../../public/images/Room2.jpg"
 import HomeBackground from "../../../public/images/HomeBanner.png";
+import Flower from "../../../public/images/Flower.png"
+import Nearby1 from "../../../public/images/nearby4.png"
+import Nearby2 from "../../../public/images/nearby3.png"
+import Nearby3 from "../../../public/images/nearby2.png"
+import Nearby4 from "../../../public/images/nearby1.png"
 
-import { FoodService } from "@/icons/icons";
+import Activities1 from "../../../public/images/activiteis (1).png"
+import Activities2 from "../../../public/images/activiteis (2).png"
+
+import { BedService, Cloth, Cup, FoodService, Heater, Lotus, PlateWithSpoon, Verified, Wifi } from "@/icons/icons";
 import Events from "./components/events";
 import Nearby from "./components/nearby";
 import Makeroomforadventure from "./components/makeroomforadventure";
@@ -54,11 +63,35 @@ const RoomsAccomodationData = {
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <BedService />,
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
           isTrue: true,
         },
       ],
@@ -92,25 +125,49 @@ const RoomsAccomodationData = {
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <BedService />,
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
           isTrue: true,
         },
       ],
       images: [
         {
-          src: Room1,
+          src: Room2,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Room2,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Room2,
           alt: "document1",
         },
       ],
@@ -135,7 +192,7 @@ const EventsData = {
     href: "/",
   },
   image: {
-    src: Room1,
+    src: Flower,
     alt: "document",
   },
 
@@ -151,11 +208,11 @@ const EventsData = {
 
   items: [
     {
-      src: Room1,
+      src: Activities1,
       alt: "document",
     },
     {
-      src: Room1,
+      src: Activities2,
       alt: "document",
     },
   ],
@@ -167,28 +224,28 @@ const NearByData = {
     {
       title: "Lorem",
       image: {
-        src: Room1,
+        src: Nearby1,
         alt: "document",
       },
     },
     {
       title: "Lorem",
       image: {
-        src: Room1,
+        src: Nearby2,
         alt: "document",
       },
     },
     {
       title: "Lorem",
       image: {
-        src: Room1,
+        src: Nearby3,
         alt: "document",
       },
     },
     {
       title: "Lorem",
       image: {
-        src: Room1,
+        src: Nearby4,
         alt: "document",
       },
     },
