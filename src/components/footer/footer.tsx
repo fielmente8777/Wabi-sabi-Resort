@@ -1,0 +1,127 @@
+import { FooterProps } from "@/@types/types";
+import { FillMail, FillPhone, RightArrow } from "@/icons/icons";
+import Image from "next/image";
+import Link from "next/link";
+import React from "react";
+import facebook from "../../../public/images/facebook.png";
+import instagram from "../../../public/images/instagram.png";
+import tripadvisor from "../../../public/images/tripadvisor.png";
+
+function Footer({ logo, description, getInTouch }: FooterProps) {
+  return (
+    <footer className="bg-secondary">
+      <div className="grid lg:grid-cols-3 gap-6 max-w-7xl mx-auto p-6">
+        {/* logo and description**** */}
+        <div>
+          <div className="max-w-60 md:mx-0 mx-auto">
+            <div className="relative w-full aspect-[4/1.8]">
+              <Image
+                src={logo?.src}
+                alt={logo?.alt}
+                fill
+                className="object-contain"
+              />
+            </div>
+            <p className="text-center text-md mt-4">{description}</p>
+          </div>
+        </div>
+
+        {/* get in touch details***** */}
+        <div className="flex flex-col gap-5">
+          <h2 className="text-2xl font-bold text-primary">Get In Touch</h2>
+          <div className="flex flex-col gap-3">
+            <Link
+              href={getInTouch.address.href}
+              className="text-md flex items-center gap-2"
+            >
+              {getInTouch.address.label}
+            </Link>
+
+            <Link
+              href={getInTouch.address.href}
+              className="text-md flex items-center gap-2 hover:scale-110 duration-300 origin-left"
+            >
+              <FillMail width={25} />
+              {getInTouch.mail.label}
+            </Link>
+            <Link
+              href={getInTouch.address.href}
+              className="text-md flex items-center gap-2 hover:scale-110 duration-300 origin-left"
+            >
+              <FillPhone />
+              {getInTouch.contact.label}
+            </Link>
+          </div>
+        </div>
+
+        {/* newsletter and social links**** */}
+        <div className="flex flex-col gap-5">
+          <h2 className="text-2xl md:text-start text-center font-bold text-primary">
+            Subscribe Our Newsletter
+          </h2>
+
+          <div className="flex border rounded-sm shadow-md border-black/50">
+            <input
+              type="text"
+              className="w-full px-3 outline-none bg-transparent placeholder:text-primary"
+              placeholder="Your Email Address*"
+            />
+            <div>
+              <RightArrow />
+            </div>
+          </div>
+
+          <div className="flex justify-center gap-3 items-center">
+            <Link
+              href={"/"}
+              className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
+            >
+              <Image src={facebook} alt="facebook" width={35} height={40} />
+            </Link>
+            <Link
+              href={"/"}
+              className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
+            >
+              <Image src={instagram} alt="facebook" width={35} height={40} />
+            </Link>
+            <Link
+              href={"/"}
+              className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
+            >
+              <Image src={tripadvisor} alt="facebook" width={35} height={40} />
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      <div className="max-w-7xl mx-auto flex lg:flex-row flex-col gap-6 justify-between p-6 border-t border-t-black">
+        <div className="flex lg:flex-row items-center flex-col gap-4 lg:items-center text-sm lg:order-1 order-2">
+          <div className="flex items-center gap-3">
+            <p className="flex gap-3 text-center">
+              {" "}
+              &copy; 2024 Wabi Sabi Resort{" "}
+              <span className="lg:block hidden ">|</span>{" "}
+            </p>
+            <p className="flex gap-3 text-center">
+              All Rights Reserved <span className="lg:block hidden ">|</span>
+            </p>
+          </div>
+          <Link href={"https://www.eazotel.com"} target="_blank">
+            Developed By Eazotel.com
+          </Link>
+        </div>
+        <div className="flex lg:flex-row flex-col justify-center items-center gap-4 lg:items-center text-sm lg:order-2 order-1">
+          <Link href={"/privacy-policy"} className="flex gap-3">
+            Privacy Policy <span className="hidden lg:block">|</span>
+          </Link>
+          <Link href={"/terms-condition"} className="flex gap-3">
+            Terms & Conditions <span className="hidden lg:block">|</span>
+          </Link>
+          <Link href={"/refund-policy"}>Refund Policy</Link>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+export default Footer;

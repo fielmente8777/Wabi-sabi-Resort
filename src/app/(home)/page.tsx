@@ -1,0 +1,230 @@
+"use client";
+import Banner from "@/components/banner/banner";
+import Aboutus from "./components/aboutus";
+import Roomsandaccomodation from "./components/roomsandaccomodation";
+import Room1 from "../../../public/images/Room1.png";
+import HomeBackground from "../../../public/images/HomeBanner.png";
+
+import { FoodService } from "@/icons/icons";
+import Events from "./components/events";
+import Nearby from "./components/nearby";
+import Makeroomforadventure from "./components/makeroomforadventure";
+import Checkinout from "./components/check-in-out";
+
+import AboutImg from "../../../public/images/wabisabi-aboutus.png";
+
+const BannerData = {
+  // title: "EVENTS",
+  image: {
+    src: HomeBackground,
+    alt: "event-bg-image",
+  },
+};
+
+const AboutData = {
+  title: "Creating Happy and Everlasting Experiences!",
+  subtitle:
+    "A pleasant welcoming climate, undulating majestic mountains stretching to the horizon, misty mornings with foggy clouds rolling in, the faint sun, the chirping of splendid birds, colourful butterflies and insistent chatter of lovely creatures, the powerful throb of nature is the only clock you need here. Here’s a beautiful journey into the Nature’s wonderland – covered with green pastures and protected by huge mountains with about 500+ different species of plants and trees, Wabi-Sabi Resort lies in the amidst of Serene Igatpuri!",
+
+  link: {
+    label: "ABOUT US",
+    href: "/about",
+  },
+  images: [
+    {
+      src: AboutImg,
+      alt: "about-img",
+    },
+  ],
+};
+
+const RoomsAccomodationData = {
+  title: "Rooms and Accomodation",
+  subtitle:
+    "Wabi-Sabi has 12 Elegantly constructed and furnished spacious suites built such that each suite has a delightful view of the landscape garden, mountains and the dam offering a truly mesmerizing experience of living with nature. A well-designed and comfortable king size bed with all modern facilities and fully air-conditioned room adds to the relaxing ambience.",
+
+  items: [
+    {
+      title: "Premium Suite",
+      subtitle:
+        "Take a splash into the infinity pool right as you walk out of your room. Premium Suites have spacious living and bedroom space with full height glass windows and doors and three- side nature view. These suites have custom-made furniture, created for total comfort, handpicked flooring and matte finished sanitaryware that makes the entire space opulently cozy styling them for a delightful experience.",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+      ],
+      images: [
+        {
+          src: Room1,
+          alt: "document1",
+        },
+        {
+          src: Room1,
+          alt: "document1",
+        },
+        {
+          src: Room1,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Superior Suite",
+      subtitle:
+        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have great sit-out area with fully airconditioned bedroom and humungous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+      ],
+      images: [
+        {
+          src: Room1,
+          alt: "document1",
+        },
+        {
+          src: Room1,
+          alt: "document1",
+        },
+        {
+          src: Room1,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+  ],
+  button: true,
+};
+
+const EventsData = {
+  title: "Events",
+  subtitle:
+    "The very important day of your life needs to be best! Be it Birthday party or a Traditional event, witness a heavenly experience at Wabi-Sabi. While planning an event, convenience is the first thing that enters the check-list. Wabi-Sabi is nestled at a location close to Mumbai and Nashik, with good connectivity to the resort.",
+  description:
+    "Host your fun-filled affair with complete tailor-made arrangements, flexibly accommodate 75 guests and we would ensure flawless hospitality for your event to be a super remarkable memory.",
+  link: {
+    label: "Explore",
+    href: "/",
+  },
+  image: {
+    src: Room1,
+    alt: "document",
+  },
+
+  activities: {
+    title: "Activitise",
+    subtitle:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.",
+    link: {
+      label: "Book Now",
+      href: "/",
+    },
+  },
+
+  items: [
+    {
+      src: Room1,
+      alt: "document",
+    },
+    {
+      src: Room1,
+      alt: "document",
+    },
+  ],
+};
+
+const NearByData = {
+  title: "Nearby Places",
+  items: [
+    {
+      title: "Lorem",
+      image: {
+        src: Room1,
+        alt: "document",
+      },
+    },
+    {
+      title: "Lorem",
+      image: {
+        src: Room1,
+        alt: "document",
+      },
+    },
+    {
+      title: "Lorem",
+      image: {
+        src: Room1,
+        alt: "document",
+      },
+    },
+    {
+      title: "Lorem",
+      image: {
+        src: Room1,
+        alt: "document",
+      },
+    },
+  ],
+};
+
+export default function Home() {
+  return (
+    <main>
+      <div className="max-w-[1600px] mx-auto">
+        <Banner {...BannerData} />
+      </div>
+
+      <div className="md:py-12 py-6 px-4">
+        <Checkinout />
+      </div>
+
+      <div className="md:py-12 py-4">
+        <Aboutus {...AboutData} />
+      </div>
+
+      <div className="md:py-12 py-6">
+        <Roomsandaccomodation {...RoomsAccomodationData} />
+      </div>
+
+      <div className="md:py-12 py-6">
+        <Events {...EventsData} />
+      </div>
+
+      <div className="md:py-12 py-6">
+        <Nearby {...NearByData} />
+      </div>
+
+      <div className="md:py-12 py-6 px-4">
+        <Makeroomforadventure />
+      </div>
+    </main>
+  );
+}

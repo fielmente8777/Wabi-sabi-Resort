@@ -1,0 +1,255 @@
+import Banner from "@/components/banner/banner";
+import React from "react";
+import Events from "../(home)/components/events";
+import WeddingBackground from "../../../public/images/WeddingBackground.png";
+import FlowerImg from "../../../public/images/Flower.png";
+import Form from "../events/components/form";
+
+import PreweddingEvents from "../../../public/images/PreweddingEvents.png";
+import WeddingEvents from "./components/wedding-events";
+
+const BannerData = {
+  title: "DESTINATION WEDDING",
+  image: {
+    src: WeddingBackground,
+    alt: "event-bg-image",
+  },
+};
+
+const EventsData = {
+  title: "Weddings at Wabi Sabi Resorts Spa",
+  subtitle:
+    " Let Sahyadri Mountains be a backdrop of your wedding stage it is nothing less than a fairy-tale wedding.",
+  para: "We at Wabi Sabi take special care to make your fairy-tale wedding day the most memorable day of your life it has become an amazing destination wedding for those who are in love with nature, forest, Mountains & want to incorporate its special elements on their big day! We at Wabi Sabi take full responsibility of managing the event personalizing and customizing every event as per your dreams and wish so that you can simply sit back and enjoy the wedding.",
+  description:
+    "Nestled in the heart of Shayadri Mountains this place is a heaven for a destination wedding. Creating an ambiance of an inspirational, romantic and spiritual setting, Wabi Sabi has a plethora of rooms to make your guest feel warm and comfortable.  ",
+  link: {
+    label: "Get in touch",
+    href: "contact",
+  },
+  image: {
+    src: FlowerImg,
+    alt: "document",
+  },
+};
+
+const WeddingCardData = {
+  items: [
+    {
+      title: "Pre-Wedding Events",
+      subtitle:
+        "A pre-wedding is a private party that the bride and groom usually do the day before the wedding with the closest guests, the idea is that you stay with an intimate family and friends, or maybe just friends, it depends entirely on the idea that the couple has.",
+
+      images: [
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Engagement",
+      subtitle:
+        "Embark on your love story amidst the breathtaking landscapes of Wabi-Sabi Resort. Let the undulating mountains and serene surroundings set the stage for your enchanting engagement. Against this picturesque backdrop, declare your commitment surrounded by the beauty of nature. Our resort offers not just a venue but an immersive experience, ensuring your engagement is a magical affair that reflects the uniqueness of your love.",
+
+      images: [
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Tilak",
+      subtitle:
+        "Immerse yourself in the heart of tradition and love during the Tilak ceremony at Wabi-Sabi Resort. With the majestic mountains as your silent witnesses and the lush greenery as your audience, mark the beginning of a new chapter in the most sacred way. The tranquil ambiance and the genuine warmth of our surroundings add a unique touch, making your Tilak ceremony at the resort an intimate and memorable affair filled with blessings and joy.",
+
+      images: [
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Haldhi",
+      subtitle:
+        "Splash vibrant colors of joy against the canvas of Wabi-Sabi Resort during your Haldi ceremony. The lush greenery becomes the perfect backdrop for this lively and traditional pre-wedding ritual. As laughter and celebration fill the air, let the fragrant aromas of Haldi mix with the scents of nature, turning your Haldi ceremony into a lively and unforgettable experience filled with love, laughter, and blessings.",
+
+      images: [
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Mehendi",
+      subtitle:
+        "Dance beneath the stars and celebrate love during your Mehendi ceremony at Wabi-Sabi Resort. The infinity pool and landscaped gardens become the perfect stage for this cultural extravaganza. As the sun sets behind the mountains, the ambiance becomes magical, setting the tone for an evening filled with music, laughter, and the joyous anticipation of your union. Let the Mehendi ceremony be a reflection of the vibrant colors of your love story against the backdrop of nature’s beauty.",
+
+      images: [
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Sangeet",
+      subtitle:
+        "Continue the celebration with a Sangeet night that echoes with the melodies of love and joy. Wabi-Sabi Resort provides a stunning setting for this cultural celebration, with the backdrop of majestic mountains and the twinkling stars above. Dance, sing, and revel in the festivities as you create memories that will last a lifetime. The Sangeet night at our resort becomes a symphony of love and celebration under the open sky.",
+
+      images: [
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Wedding",
+      subtitle:
+        "Conclude your wedding festivities with a grand reception at Wabi-Sabi Resort, where elegance meets celebration. Whether indoors or under the open sky, our resort provides the perfect backdrop for a glamorous and joyous soirée. Bask in the love and cheers of your guests as you step into married life, with the enchanting embrace of Wabi-Sabi Resort marking the beginning of your happily ever after.",
+
+      images: [
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Reception",
+      subtitle:
+        "Conclude your wedding festivities with a grand reception at Wabi-Sabi Resort, where elegance meets celebration. Whether indoors or under the open sky, our resort provides the perfect backdrop for a glamorous and joyous soirée. Bask in the love and cheers of your guests as you step into married life, with the enchanting embrace of Wabi-Sabi Resort marking the beginning of your happily ever after.",
+
+      images: [
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+        {
+          src: PreweddingEvents,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+  ],
+};
+
+function page() {
+  return (
+    <section>
+      <div>
+        <Banner {...BannerData} />
+      </div>
+
+      <div className="md:py-12 py-6">
+        <Events {...EventsData} />
+      </div>
+
+      <div className="md:py-12 py-6">
+        <WeddingEvents {...WeddingCardData} />
+      </div>
+
+      <div className="md:py-12 py-6 px-6">
+        <Form />
+      </div>
+    </section>
+  );
+}
+
+export default page;
