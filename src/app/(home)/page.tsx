@@ -36,7 +36,7 @@ import CustomerReviews from "./components/customer-reviews";
 const BannerData = {
   // title: "EVENTS",
   video: {
-    src: HomeBackground,
+    src: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
     alt: "event-bg-image",
   },
 };
@@ -291,9 +291,9 @@ export default function Home() {
         <Banner {...BannerData} />
       </div>
 
-      <div className="md:py-12 py-6 px-4">
+      {/* <div className="md:py-12 py-6 px-4">
         <Checkinout />
-      </div>
+      </div> */}
 
       <div className="md:py-12 py-4">
         <Aboutus {...AboutData} />

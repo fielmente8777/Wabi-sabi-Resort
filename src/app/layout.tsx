@@ -87,11 +87,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <LenisLayout>
-          <Header {...HeaderData} />
-          {children}
-          <Footer {...FooterData} />
-        </LenisLayout>
+        {/* <LenisLayout> */}
+        <Header {...HeaderData} />
+        {children}
+        <Footer {...FooterData} />
+        {/* </LenisLayout> */}
       </body>
     </html>
   );
