@@ -8,6 +8,10 @@ import { PlayIcon } from "@/icons/icons";
 import ReactPlayer from 'react-player/youtube'
 
 export default function Banner({ title, image, video }: BannerProps) {
+
+
+  const url = typeof video?.src === 'string' ? video.src : undefined;
+
   return (
     <section className="max-w-[1600px] mx-auto">
       {image && (
@@ -55,7 +59,7 @@ export default function Banner({ title, image, video }: BannerProps) {
             width={"100%"}
             height={"100%"}
             // className="w-[1030px] max-md:w-full h-[100%]"
-            url={video?.src}
+            url={url}
             playing={true}
             loop={true}
             controls={true}
