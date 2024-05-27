@@ -84,7 +84,7 @@ function Aboutus({
           initial="initial"
           whileInView="show"
           viewport={{ once: true }}
-          className="flex flex-col gap-6"
+          className="flex flex-col gap-6 justify-center"
         >
           {title && (
             <motion.h2

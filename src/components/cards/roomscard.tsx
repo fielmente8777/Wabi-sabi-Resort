@@ -83,16 +83,15 @@ function Roomscard({
         viewport={{
           once: true,
         }}
-        className={`flex flex-col gap-6 px-4 py-6 ${
-          index! % 2 == 0 ? "md:order-1" : ""
-        }`}
+        className={`flex flex-col gap-6 px-4 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
+          }`}
       >
         <motion.h2
           variants={textVariant}
           viewport={{
             once: true,
           }}
-          className="text-3xl font-medium text-primary"
+          className="text-3xl font-semibold text-[#29422C]"
         >
           {title}
         </motion.h2>
@@ -102,7 +101,7 @@ function Roomscard({
           viewport={{
             once: true,
           }}
-          className="text-md"
+          className="text-md text-[#063333]"
         >
           {subtitle}
         </motion.p>

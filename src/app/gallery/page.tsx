@@ -4,7 +4,15 @@ import React from "react";
 import Galler1 from "../../../public/images/Gallery.png";
 import Galler2 from "../../../public/images/gallery2.png";
 import Galler3 from "../../../public/images/Gallery3.png";
+
+import HotelView1 from "../../../public/images/HotelView (1).png"
+import HotelView2 from "../../../public/images/HotelView (2).png"
+import HotelView3 from "../../../public/images/HotelView (3).png"
+
 import Banner from "@/components/banner/banner";
+import OutsideView1 from "../../../public/images/outsideview (1).png"
+import OutsideView2 from "../../../public/images/outsideview (2).png"
+import OutsideView3 from "../../../public/images/outsideview (3).png"
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -33,20 +41,13 @@ const GalleryData = [
   },
   {
     title: "Hotel Views",
-    images: [Galler1, Galler2, Galler3],
+    images: [HotelView1, HotelView2, HotelView3],
   },
   {
     title: "Hotel Views",
-    images: [Galler1, Galler2, Galler3],
+    images: [OutsideView1, OutsideView2, OutsideView3],
   },
-  {
-    title: "Hotel Views",
-    images: [Galler1, Galler2, Galler3],
-  },
-  {
-    title: "Hotel Views",
-    images: [Galler1, Galler2, Galler3],
-  },
+
 ];
 
 function gallery() {

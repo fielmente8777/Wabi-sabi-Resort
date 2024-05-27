@@ -2,8 +2,11 @@ import Banner from "@/components/banner/banner";
 import React from "react";
 import Roomsandaccomodation from "../(home)/components/roomsandaccomodation";
 
-import { FoodService, Parking } from "@/icons/icons";
+import { AirConditioning, BedService, CardCredit, Cloth, Cup, FoodService, FreeWifi, Heater, HotelFood, HouseKeeping, Jacuzzi, Lotus, MiniBaar, Parking, PlateWithSpoon, Verified, Wifi } from "@/icons/icons";
 import Room1 from "../../../public/images/Room1.png";
+import Room2 from "../../../public/images/Room2.jpg";
+import Room3 from "../../../public/images/room3.png";
+import Room4 from "../../../public/images/room4.png";
 import Hotelfacilities from "./components/hotelfacilities";
 
 import RoomBackground from "../../../public/images/RoomBackground.png";
@@ -32,11 +35,35 @@ const RoomsAccomodationData = {
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <BedService />,
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
           isTrue: true,
         },
       ],
@@ -70,25 +97,49 @@ const RoomsAccomodationData = {
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <BedService />,
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
           isTrue: true,
         },
       ],
       images: [
         {
-          src: Room1,
+          src: Room2,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Room2,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Room2,
           alt: "document1",
         },
       ],
@@ -108,25 +159,49 @@ const RoomsAccomodationData = {
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <BedService />,
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
           isTrue: true,
         },
       ],
       images: [
         {
-          src: Room1,
+          src: Room3,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Room3,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Room3,
           alt: "document1",
         },
       ],
@@ -146,25 +221,49 @@ const RoomsAccomodationData = {
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <BedService />,
           isTrue: true,
         },
         {
-          icon: <FoodService />,
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
           isTrue: true,
         },
       ],
       images: [
         {
-          src: Room1,
+          src: Room4,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Room4,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Room4,
           alt: "document1",
         },
       ],
@@ -186,45 +285,53 @@ const HotelfacilitiesData = {
       isTrue: true,
       icon: <Parking />,
     },
+
     {
-      title: "Private Parking",
+      title: "Room Service",
       isTrue: true,
-      icon: <FoodService />,
+      icon: <HotelFood />,
     },
     {
-      title: "Private Parking",
+      title: "House Keeping",
       isTrue: true,
-      icon: <FoodService />,
+      icon: <HouseKeeping />,
+    },
+
+    {
+      title: "Free Wifi",
+      isTrue: true,
+      icon: <FreeWifi />,
     },
     {
-      title: "Private Parking",
+      title: "Credit Card",
       isTrue: true,
-      icon: <FoodService />,
+      icon: <CardCredit />,
     },
     {
-      title: "Private Parking",
+      title: "Jacuzzi",
       isTrue: true,
-      icon: <FoodService />,
+      icon: <Jacuzzi />,
     },
     {
-      title: "Private Parking",
+      title: "Air Conditioning",
       isTrue: true,
-      icon: <FoodService />,
+      icon: <AirConditioning />,
     },
     {
-      title: "Private Parking",
+      title: "Mini Bar",
       isTrue: true,
-      icon: <FoodService />,
+      icon: <MiniBaar />,
     },
     {
-      title: "Private Parking",
+      title: "Accepts Card",
       isTrue: true,
-      icon: <FoodService />,
+      icon: <CardCredit />,
     },
+
     {
-      title: "Private Parking",
+      title: "Lorem Ipsum",
       isTrue: true,
-      icon: <FoodService />,
+      icon: <HotelFood />,
     },
   ],
 };

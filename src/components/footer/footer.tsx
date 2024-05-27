@@ -57,43 +57,46 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         </div>
 
         {/* newsletter and social links**** */}
-        <div className="flex flex-col gap-5">
-          <h2 className="text-2xl md:text-start text-center font-bold text-primary">
-            Subscribe Our Newsletter
-          </h2>
+        <div className="flex lg:justify-end gap-5">
+          <div className="flex flex-col gap-5">
+            <h2 className="text-2xl md:text-start text-center font-bold text-primary">
+              Subscribe Our Newsletter
+            </h2>
 
-          <div className="flex border rounded-sm shadow-md border-black/50">
-            <input
-              type="text"
-              className="w-full px-3 outline-none bg-transparent placeholder:text-primary"
-              placeholder="Your Email Address*"
-            />
-            <div>
-              <RightArrow />
+            <div className="flex border rounded-sm shadow-md border-black/50 ">
+              <input
+                type="text"
+                className="w-full px-3 outline-none bg-transparent placeholder:text-primary"
+                placeholder="Your Email Address*"
+              />
+              <div>
+                <RightArrow />
+              </div>
+            </div>
+
+            <div className="flex justify-start gap-3 items-center">
+              <Link
+                href={"/"}
+                className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
+              >
+                <Image src={facebook} alt="facebook" width={35} height={40} />
+              </Link>
+              <Link
+                href={"/"}
+                className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
+              >
+                <Image src={instagram} alt="facebook" width={35} height={40} />
+              </Link>
+              <Link
+                href={"/"}
+                className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
+              >
+                <Image src={tripadvisor} alt="facebook" width={35} height={40} />
+              </Link>
             </div>
           </div>
-
-          <div className="flex justify-center gap-3 items-center">
-            <Link
-              href={"/"}
-              className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
-            >
-              <Image src={facebook} alt="facebook" width={35} height={40} />
-            </Link>
-            <Link
-              href={"/"}
-              className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
-            >
-              <Image src={instagram} alt="facebook" width={35} height={40} />
-            </Link>
-            <Link
-              href={"/"}
-              className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
-            >
-              <Image src={tripadvisor} alt="facebook" width={35} height={40} />
-            </Link>
-          </div>
         </div>
+
       </div>
 
       <div className="max-w-7xl mx-auto flex lg:flex-row flex-col gap-6 justify-between p-6 border-t border-t-black">
