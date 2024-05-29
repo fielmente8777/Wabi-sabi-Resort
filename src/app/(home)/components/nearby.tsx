@@ -31,7 +31,7 @@ function Nearby({ items, title }: NearbyPlacesProps) {
           {items.map((item, index) => {
             return (
               <SwiperSlide key={index}>
-                <div className="relative" key={index}>
+                <div className="relative rounded-sm overflow-hidden" key={index}>
                   <div className="relative w-full aspect-[4/4]">
                     <Image
                       src={item.image.src}
@@ -42,7 +42,7 @@ function Nearby({ items, title }: NearbyPlacesProps) {
                   </div>
 
                   <div className="absolute bottom-5 left-0 flex justify-center w-full">
-                    <p className=" bg-secondary/60 px-10 text-md font-semibold rounded-sm uppercase text-primary">
+                    <p className=" bg-secondary/60 md:px-10 text-md font-semibold rounded-sm uppercase text-primary">
                       {item.title}
                     </p>
                   </div>

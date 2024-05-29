@@ -52,12 +52,12 @@ function page() {
     <section>
       <div
         className="bg-primary py-24 mt-4 relative"
-        // onMouseEnter={() => {
-        //   setShowCursor(true);
-        // }}
-        // onMouseLeave={() => {
-        //   setShowCursor(false);
-        // }}
+      // onMouseEnter={() => {
+      //   setShowCursor(true);
+      // }}
+      // onMouseLeave={() => {
+      //   setShowCursor(false);
+      // }}
       >
         <h2 className="uppercase md:text-6xl text-3xl font-bold text-secondary text-center relative z-10">
           Terms and Condition
@@ -72,9 +72,9 @@ function page() {
         /> */}
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-12 flex flex-col gap-10">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 py-12 flex flex-col gap-10">
         <div>
-          <h2 className="text-2xl font-medium text-black">
+          <h2 className="text-2xl font-semibold text-primary">
             Terms and Conditions
           </h2>
           <p className="text-md text-text-light mt-2">
@@ -106,7 +106,7 @@ function page() {
         </div>
 
         <div>
-          <h2 className="text-2xl font-medium text-black">Cookies</h2>
+          <h2 className="text-2xl font-semibold text-primary">Cookies</h2>
           <p className="text-md text-text-light mt-2">
             We employ the use of cookies. By accessing Wabi Sabi Resorts, you
             agreed to use cookies in agreement with the Wabi sabi’s Privacy
@@ -124,7 +124,7 @@ function page() {
 
         <div>
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">License</h2>
+            <h2 className="text-2xl font-semibold text-primary">License</h2>
             <p className="text-md text-text-light mt-2">
               Unless otherwise stated, Wabi sabi and/or its licensors own the
               intellectual property rights for all material on Wabi Sabi
@@ -185,7 +185,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-primary">
               Hyperlinking to our Content
             </h2>
             <p className="text-md text-text-light mt-2">
@@ -259,7 +259,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">iFrames</h2>
+            <h2 className="text-2xl font-semibold text-primary">iFrames</h2>
 
             <p className="text-md text-text-light mt-2">
               Without prior approval and written permission, you may not create
@@ -269,7 +269,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-primary">
               Content Liability
             </h2>
 
@@ -284,7 +284,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Your Privacy</h2>
+            <h2 className="text-2xl font-semibold text-primary">Your Privacy</h2>
 
             <p className="text-md text-text-light mt-2">
               Please read Privacy Policy
@@ -292,7 +292,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-primary">
               Reservation of Rights
             </h2>
 
@@ -307,7 +307,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-primary">
               Removal of links from our website
             </h2>
 
@@ -327,7 +327,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Disclaimer</h2>
+            <h2 className="text-2xl font-semibold text-primary">Disclaimer</h2>
 
             <p className="text-md text-text-light mt-2">
               To the maximum extent permitted by applicable law, we exclude all

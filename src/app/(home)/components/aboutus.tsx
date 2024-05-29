@@ -59,7 +59,7 @@ function Aboutus({
   return (
     <section>
       {sectionHeading && <Sectionheading title={sectionHeading} />}
-      <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-6 mt-8">
+      <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-6 mt-8 rounded-sm overflow-hidden">
         <motion.div
           transition={{
             duration: 5,
@@ -92,7 +92,7 @@ function Aboutus({
               viewport={{
                 once: true,
               }}
-              className="md:text-3xl text-2xl font-medium text-primary"
+              className="md:text-3xl text-2xl font-semibold text-primary"
             >
               {title}
             </motion.h2>

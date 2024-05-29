@@ -21,7 +21,7 @@ function Events({
     <div className="max-w-7xl mx-auto px-4">
       <Sectionheading title={title} subtitle={subtitle} para={para} />
 
-      <div className="relative w-full md:aspect-[4/1.5] aspect-[4/2.5] md:mt-10 mt-6 overflow-hidden ">
+      <div className="relative w-full md:aspect-[4/1.5] aspect-[4/2.5] md:mt-10 mt-6 overflow-hidden rounded-sm ">
         <Image
           src={image.src}
           alt={image.alt}
@@ -105,7 +105,7 @@ function Events({
                 },
               }}
               viewport={{ once: true }}
-              className="bg-secondary p-8 rounded-sm"
+              className="bg-secondary p-4 md:p-8 rounded-sm"
             >
               <div className="flex flex-col gap-4">
                 <h2 className="text-3xl font-semibold text-primary">

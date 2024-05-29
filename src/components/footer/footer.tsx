@@ -10,10 +10,10 @@ import tripadvisor from "../../../public/images/tripadvisor.png";
 function Footer({ logo, description, getInTouch }: FooterProps) {
   return (
     <footer className="bg-secondary">
-      <div className="grid lg:grid-cols-3 gap-6 max-w-7xl mx-auto p-6">
+      <div className="grid lg:grid-cols-3 gap-6 max-w-7xl mx-auto p-4 md:py-6">
         {/* logo and description**** */}
         <div>
-          <div className="max-w-60 md:mx-0 mx-auto">
+          <div className="max-w-60 md:mx-0 mx-auto text-primary">
             <div className="relative w-full aspect-[4/1.8]">
               <Link href={"/"}>
                 <Image
@@ -29,7 +29,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         </div>
 
         {/* get in touch details***** */}
-        <div className="flex flex-col gap-5">
+        <div className="flex flex-col gap-5 text-primary">
           <h2 className="text-2xl font-bold text-primary">Get In Touch</h2>
           <div className="flex flex-col gap-3">
             <Link
@@ -110,7 +110,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto flex lg:flex-row flex-col gap-6 justify-between p-6 border-t border-t-black">
+      <div className="max-w-7xl mx-auto flex lg:flex-row flex-col gap-6 font-medium text-primary justify-between p-6 border-t border-t-black">
         <div className="flex lg:flex-row items-center flex-col gap-4 lg:items-center text-sm lg:order-1 order-2">
           <div className="flex items-center gap-3">
             <p className="flex gap-3 text-center">

@@ -52,7 +52,7 @@ function Weddingcard({
 }: WeddingCardProps) {
   return (
     <div
-      className="grid lg:grid-cols-2 grid-cols-1 gap-6 bg-white items-center md:sticky rounded-lg shadow-2xl"
+      className="grid lg:grid-cols-2 grid-cols-1 gap-6 bg-white items-center md:sticky rounded-sm overflow-hidden shadow-2xl"
       style={{
         top: `${(index! + 1) * 0.8}%`,
       }}
@@ -88,9 +88,8 @@ function Weddingcard({
         viewport={{
           once: true,
         }}
-        className={`flex flex-col gap-6 px-4 py-6 ${
-          index! % 2 == 0 ? "md:order-1" : ""
-        }`}
+        className={`flex flex-col gap-6 px-4 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
+          }`}
       >
         <motion.h2
           variants={textVariant}

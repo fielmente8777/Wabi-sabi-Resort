@@ -252,7 +252,7 @@ function page() {
         <WeddingEvents {...WeddingCardData} />
       </div>
 
-      <div className="md:py-12 py-6 px-6">
+      <div className="md:py-12 py-6 px-4">
         <Form />
       </div>
     </section>

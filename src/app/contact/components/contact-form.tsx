@@ -48,35 +48,35 @@ function ContactForm() {
     }
   };
   return (
-    <div className="max-w-7xl mx-auto px-6">
+    <div className="max-w-7xl mx-auto px-4 md:px-6">
       <div className="grid gap-4 lg:grid-cols-5">
         <div className="lg:col-span-3">
           <div className="flex flex-col gap-3">
-            <h2 className="text-primary md:text-3xl text-2xl font-medium">
+            <h2 className="text-primary md:text-3xl text-2xl font-semibold">
               Contact Details
             </h2>
-            <p className="text-md text-text-light font-normal">
+            <p className="flex gap-5 text-md text-text-light font-normal">
               For Booking Enquiry:{" "}
-              <Link href={"tel:+918908916363"}>8908916363</Link>
+              <Link href={"tel:+918908916363"} className="text-primary">8908916363</Link>
             </p>
-            <p className="text-md text-text-light font-normal">
+            <p className="flex gap-5 text-md text-text-light font-normal">
               For Front Office:{" "}
-              <Link href={"tel:+918908917373"}>8908917373</Link>
+              <Link href={"tel:+918908917373"} className="text-primary">8908917373</Link>
             </p>
-            <p className="text-md text-text-light font-normal">
+            <p className="flex gap-5 text-md text-text-light font-normal">
               Email:
-              <Link href={"mailto:resortwabisabi@gmail.com"}>
+              <Link href={"mailto:resortwabisabi@gmail.com"} className="text-primary">
                 resortwabisabi@gmail.com
               </Link>
             </p>
           </div>
 
           <div className="flex flex-col gap-4 mt-8">
-            <h2 className="text-primary md:text-3xl text-2xl font-medium">
+            <h2 className="text-primary md:text-3xl text-2xl font-semibold">
               Address
             </h2>
             <p className="text-md text-text-light">
-              <Link href={"/"}>
+              <Link href={"/"} className="text-primary">
                 Wabi-Sabi Resort, Gat - 853, Murambi Gaon, Wadiware Right Turn
                 from Wadiware-avarii Road, Wadiware, Tal - Igatpuri, Dist,
                 Nashik, Maharashtra 422403
@@ -85,8 +85,8 @@ function ContactForm() {
           </div>
         </div>
         <div className="lg:col-span-2">
-          <form onSubmit={handleSubmit} className="p-5 bg-secondary">
-            <h2 className="text-2xl font-bold text-black capitalize ">
+          <form onSubmit={handleSubmit} className="p-4 md:p-5 bg-secondary rounded-sm">
+            <h2 className="text-2xl font-bold text-primary capitalize ">
               Get in Touch
             </h2>
             <div className="mt-5 flex flex-col gap-5">

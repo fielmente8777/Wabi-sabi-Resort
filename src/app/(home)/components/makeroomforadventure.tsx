@@ -3,8 +3,8 @@ import React from "react";
 
 function Makeroomforadventure() {
   return (
-    <div className="max-w-5xl mx-auto bg-primary p-10 rounded-sm">
-      <div className="grid lg:grid-cols-6 gap-6 items-center">
+    <div className="max-w-5xl mx-auto bg-primary p-4 md:p-10 rounded-sm">
+      <div className="grid lg:grid-cols-6 gap-6 items-center py-4">
         <div className="md:col-span-4 flex flex-col gap-2">
           <h2 className="text-secondary md:text-start text-center text-3xl font-bold">
             Make room for adventure.
@@ -14,11 +14,11 @@ function Makeroomforadventure() {
             discoveries and experiences with Wabi Sabi.
           </p>
         </div>
-        <div className="flex justify-center mt-6 md:col-span-2">
+        <div className="flex justify-center mt-4 md:col-span-2">
           <Link
             // href={link.href}
             href={"/"}
-            className="border border-secondary bg-secondary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-white duration-300 active:scale-75 hover:scale-105"
+            className="border border-secondary text-primary bg-secondary text-md px-8 py-2 rounded-sm hover:bg-transparent hover:text-white duration-300 active:scale-75 hover:scale-105"
           >
             {/* {link.label} */}
             Book Now

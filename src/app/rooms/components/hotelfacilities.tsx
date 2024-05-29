@@ -15,7 +15,7 @@ function Hotelfacilities({ title, items }: HotelFacilitiesProps) {
         {items.map((item, index) => (
           <div className="flex flex-col items-center gap-6" key={index}>
             <div>{item.icon}</div>
-            <p className="text-md uppercase font-semibold">{item.title}</p>
+            <p className="text-md uppercase font-semibold text-[#54647B]">{item.title}</p>
           </div>
         ))}
       </div>

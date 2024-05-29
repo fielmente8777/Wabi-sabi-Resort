@@ -9,15 +9,14 @@ import Sectionheading from "@/components/sectionheading/sectionheading";
 
 function Ourservices({ items }: OurServicesProps) {
   return (
-    <div className="max-w-7xl mx-auto px-6">
+    <div className="max-w-7xl mx-auto px-4 md:px-6">
       <Sectionheading title="Our Services " />
-      <div className="hidden md:grid grid-cols-3 gap-4 mt-6">
+      <div className="hidden md:grid grid-cols-3 gap-4 mt-6 overflow-hidden rounded-sm">
         {items.map((item, index) => (
           <div
             key={index}
-            className={`${
-              index == 0 && "row-span-2"
-            } w-full relative overflow-hidden hover:-translate-y-2 duration-300`}
+            className={`${index == 0 && "row-span-2"
+              } w-full relative overflow-hidden hover:-translate-y-2 duration-300`}
           >
             <Image
               src={item.image.src}

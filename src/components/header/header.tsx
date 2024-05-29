@@ -34,10 +34,10 @@ function Header({ links, contact, logo }: HeaderProps) {
                     x: 0,
                     y: 11,
                   }}
-                  className="w-8 h-[0.2rem] bg-black"
+                  className="w-8 h-[0.2rem] bg-primary"
                 ></motion.span>
                 <motion.span
-                  className="w8  h-[0.2rem] bg-black"
+                  className="w8  h-[0.2rem] bg-primary"
                   initial={{
                     rotate: 0,
                   }}
@@ -48,15 +48,15 @@ function Header({ links, contact, logo }: HeaderProps) {
               </>
             ) : (
               <>
-                <motion.span className="w-8 h-[0.2rem] bg-black"></motion.span>
-                <motion.span className="w-8 h-[0.2rem] bg-black"></motion.span>
+                <motion.span className="w-8 h-[0.2rem] bg-primary"></motion.span>
+                <motion.span className="w-8 h-[0.2rem] bg-primary"></motion.span>
               </>
             )}
           </div>
 
           <div className="hidden lg:flex items-center gap-2">
-            <FillPhone />
-            <Link href={contact.href}>{contact.label}</Link>
+            <FillPhone color="#063333" />
+            <Link href={contact.href} className="font-medium text-primary">{contact.label}</Link>
           </div>
 
           <Link href={"/"} className="relative max-w-64 w-full aspect-[4/1.45]">
@@ -71,7 +71,7 @@ function Header({ links, contact, logo }: HeaderProps) {
           <div className="hidden lg:block">
             <Link
               href={"/contact"}
-              className="bg-primary px-6 py-2 text-white text-md hover:bg-transparent hover:text-primary duration-300 border border-primary "
+              className="bg-primary rounded-sm px-6 py-2 text-white text-md hover:bg-transparent hover:text-primary duration-300 border border-primary "
             >
               Book Now
             </Link>
@@ -93,7 +93,7 @@ function Header({ links, contact, logo }: HeaderProps) {
               <li
                 key={index}
                 className={`${pathname == item.href && "bg-secondary"
-                  } relative px-3 py-1 uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}
+                  } rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}
               >
                 <Link href={item.href}>{item.label}</Link>
               </li>

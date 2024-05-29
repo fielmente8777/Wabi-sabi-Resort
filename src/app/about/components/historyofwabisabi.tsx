@@ -14,10 +14,10 @@ function Historyofwabisabi({
   link,
 }: HistoryProps) {
   return (
-    <div className="max-w-7xl mx-auto px-6">
+    <div className="max-w-7xl mx-auto px-4">
       <Sectionheading title={title} subtitle={subtitle} />
 
-      <div className="relative w-full aspect-[4/2.5] mt-6 overflow-hidden ">
+      <div className="relative w-full aspect-[4/2.5] mt-6 overflow-hidden rounded-sm ">
         <Image
           src={image.src}
           alt={image.alt}

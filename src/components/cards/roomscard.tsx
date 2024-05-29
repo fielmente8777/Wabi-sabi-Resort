@@ -47,7 +47,7 @@ function Roomscard({
 }: RoomsCardProps) {
   return (
     <div
-      className="grid lg:grid-cols-2 grid-cols-1 gap-6 bg-secondary items-center md:sticky rounded-lg shadow-inner"
+      className="grid lg:grid-cols-2 grid-cols-1 gap-6 bg-secondary items-center overflow-hidden md:sticky rounded-sm shadow-inner"
       style={{
         top: `${(index! + 1) * 0.8}%`,
       }}
@@ -83,9 +83,8 @@ function Roomscard({
         viewport={{
           once: true,
         }}
-        className={`flex flex-col gap-6 px-4 py-6 ${
-          index! % 2 == 0 ? "md:order-1" : ""
-        }`}
+        className={`flex flex-col gap-6 px-4 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
+          }`}
       >
         <motion.h2
           variants={textVariant}

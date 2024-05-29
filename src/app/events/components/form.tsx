@@ -3,7 +3,7 @@ import React from "react";
 
 function Form() {
   return (
-    <div className="max-w-7xl mx-auto px-6 bg-primary rounded-sm">
+    <div className="max-w-7xl mx-auto px-4 md:px-6 bg-primary rounded-sm">
       <div className="md:p-8 py-8">
         <h2 className="md:text-3xl text-2xl text-secondary font-semibold">
           Your Next Event Starts Here!

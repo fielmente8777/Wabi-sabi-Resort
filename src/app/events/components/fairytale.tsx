@@ -11,7 +11,7 @@ function Fairytale({ title, subtitle, image, link }: FairytaleProps) {
       style={{
         backgroundImage: `url(${image.src})`,
       }}
-      className="flex justify-center items-center bg-no-repeat bg-cover min-h-[520px] px-6"
+      className="flex justify-center items-center bg-no-repeat bg-cover min-h-[520px] px-4 md:px-6"
     >
       <motion.div
         initial={{ opacity: 0, y: 200 }}
@@ -28,7 +28,7 @@ function Fairytale({ title, subtitle, image, link }: FairytaleProps) {
         viewport={{
           once: true,
         }}
-        className="bg-secondary/85 p-6 max-w-4xl mx-auto rounded-md flex flex-col gap-4"
+        className="bg-secondary/85 p-4 md:p-6 max-w-4xl mx-auto rounded-md flex flex-col gap-4"
       >
         <h2 className="text-center text-primary md:text-3xl text-2xl font-bold">
           {title}

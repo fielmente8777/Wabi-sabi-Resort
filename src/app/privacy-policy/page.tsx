@@ -32,7 +32,7 @@ const UsageDatalList = [
 
 const TrackingList = [
   "  Cookies or Browser Cookies. A cookie is a small file placed on Your Device. You can instruct Your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if You do not accept Cookies, You may not be able to use some parts of our Service. Unless you have adjusted Your browser setting so that it will refuse Cookies, our Service may use Cookies.",
-  " Flash Cookies. Certain features of our Service may use local stored objects (or Flash Cookies) to collect and store information about Your preferences or Your activity on our Service. Flash Cookies are not managed by the same browser settings as those used for Browser Cookies. For more information on how You can delete Flash Cookies, please read “Where can I change the settings for disabling, or deleting local shared objects?” available at https://helpx.adobe.com/flash-player/kb/disable-local-shared-objects-flash.html#main_Where_can_I_change_the_settings_for_disabling__or_deleting_local_shared_objects_",
+  " Flash Cookies. Certain features of our Service may use local stored objects (or Flash Cookies) to collect and store information about Your preferences or Your activity on our Service. Flash Cookies are not managed by the same browser settings as those used for Browser Cookies. For more information on how You can delete Flash Cookies, please read “Where can I change the settings for disabling, or deleting local shared objects?”",
   "  Web Beacons. Certain sections of our Service and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixel tags, and single-pixel gifs) that permit the Company, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity).",
 ];
 
@@ -77,12 +77,12 @@ function page() {
     <section>
       <div
         className="bg-primary py-24 mt-4 relative"
-        // onMouseEnter={() => {
-        //   setShowCursor(true);
-        // }}
-        // onMouseLeave={() => {
-        //   setShowCursor(false);
-        // }}
+      // onMouseEnter={() => {
+      //   setShowCursor(true);
+      // }}
+      // onMouseLeave={() => {
+      //   setShowCursor(false);
+      // }}
       >
         <h2 className="uppercase md:text-6xl text-3xl font-bold text-secondary text-center relative z-10">
           PRIVACY POLICY
@@ -97,13 +97,13 @@ function page() {
         /> */}
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-12 flex flex-col gap-10">
-        <h2 className="text-3xl font-normal capitalize text-black">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 py-12 flex flex-col gap-10">
+        <h2 className="text-3xl font-semibold capitalize text-[#063333]">
           Interpretation and Definitions
         </h2>
 
         <div>
-          <h2 className="text-2xl font-medium text-black">Interpretation</h2>
+          <h2 className="text-2xl font-semibold text-[#063333]">Interpretation</h2>
           <p className="text-md text-text-light mt-2">
             The words of which the initial letter is capitalized have meanings
             defined under the following conditions. The following definitions
@@ -113,7 +113,7 @@ function page() {
         </div>
 
         <div>
-          <h2 className="text-2xl font-medium text-black">Definitions</h2>
+          <h2 className="text-2xl font-semibold text-[#063333]">Definitions</h2>
           <p className="text-md text-text-light mt-2">
             For the purposes of this Privacy Policy:
           </p>
@@ -128,12 +128,12 @@ function page() {
         </div>
 
         <div>
-          <h2 className="text-3xl font-normal capitalize text-black">
+          <h2 className="text-3xl font-semibold capitalize text-[#063333]">
             Collecting and Using Your Personal Data
           </h2>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Personal Data</h2>
+            <h2 className="text-2xl font-semibold text-[#063333]">Personal Data</h2>
             <ul className="mt-2 flex flex-col gap-1 list-disc ml-6">
               {PersonalList.map((item, index) => (
                 <li className="text-text-light text-md" key={index}>
@@ -144,7 +144,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Usage Data</h2>
+            <h2 className="text-2xl font-semibold text-[#063333]">Usage Data</h2>
             <ul className="mt-2 flex flex-col gap-1 list-disc ml-6">
               {UsageDatalList.map((item, index) => (
                 <li className="text-text-light text-md" key={index}>
@@ -155,7 +155,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Tracking Technologies and Cookies
             </h2>
 
@@ -199,7 +199,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Use of Your Personal Data
             </h2>
 
@@ -226,7 +226,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Retention of Your Personal Data
             </h2>
 
@@ -249,7 +249,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Transfer of Your Personal Data
             </h2>
 
@@ -280,12 +280,12 @@ function page() {
         </div>
 
         <div>
-          <h2 className="text-3xl font-normal capitalize text-black">
+          <h2 className="text-3xl font-semibold capitalize text-[#063333]">
             Disclosure of Your Personal Data
           </h2>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Business Transactions
             </h2>
 
@@ -298,7 +298,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Other legal requirements
             </h2>
 
@@ -317,7 +317,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Security of Your Personal Data
             </h2>
 
@@ -331,7 +331,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Links to Other Websites
             </h2>
 
@@ -350,7 +350,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-[#063333]">
               Changes to this Privacy Policy
             </h2>
 
@@ -372,7 +372,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Contact Us</h2>
+            <h2 className="text-2xl font-semibold text-[#063333]">Contact Us</h2>
 
             <p className="text-md text-text-light mt-2">
               If you have any questions about this Privacy Policy, You can

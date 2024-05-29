@@ -38,12 +38,12 @@ function page() {
     <section>
       <div
         className="bg-primary py-24 mt-4 relative"
-        // onMouseEnter={() => {
-        //   setShowCursor(true);
-        // }}
-        // onMouseLeave={() => {
-        //   setShowCursor(false);
-        // }}
+      // onMouseEnter={() => {
+      //   setShowCursor(true);
+      // }}
+      // onMouseLeave={() => {
+      //   setShowCursor(false);
+      // }}
       >
         <h2 className="uppercase md:text-6xl text-3xl font-bold text-secondary text-center relative z-10">
           Return and Refund Policy
@@ -58,13 +58,13 @@ function page() {
         /> */}
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-12 flex flex-col gap-10">
-        <h2 className="text-3xl font-medium capitalize text-black">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 py-12 flex flex-col gap-10">
+        <h2 className="text-3xl font-semibold capitalize text-primary">
           Interpretation and Definitions
         </h2>
 
         <div>
-          <h2 className="text-2xl font-medium text-black">Interpretation</h2>
+          <h2 className="text-2xl font-semibold text-primary">Interpretation</h2>
           <p className="text-md text-text-light mt-2">
             The words of which the initial letter is capitalized have meanings
             defined under the following conditions. The following definitions
@@ -74,7 +74,7 @@ function page() {
         </div>
 
         <div>
-          <h2 className="text-2xl font-medium text-black">Definitions</h2>
+          <h2 className="text-2xl font-semibold text-primary">Definitions</h2>
           <p className="text-md text-text-light mt-2">
             For the purposes of this Privacy Policy:
           </p>
@@ -90,7 +90,7 @@ function page() {
 
         <div>
           <div className="mt-6">
-            <h2 className="text-3xl  font-semibold text-black">
+            <h2 className="text-3xl  font-semibold text-primary">
               Your Order Cancellation Rights
             </h2>
             <p className="text-md text-text-light mt-2">
@@ -127,7 +127,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-primary">
               Conditions for Returns
             </h2>
             <p className="text-md text-text-light mt-2">
@@ -167,7 +167,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-primary">
               Your Order Cancellation Rights
             </h2>
 
@@ -203,7 +203,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">
+            <h2 className="text-2xl font-semibold text-primary">
               Conditions for Returns
             </h2>
             <p className="text-md text-text-light mt-2">
@@ -243,7 +243,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Returning Goods</h2>
+            <h2 className="text-2xl font-semibold text-primary">Returning Goods</h2>
 
             <p className="text-md text-text-light mt-2">
               You are responsible for the cost and risk of returning the Goods
@@ -260,7 +260,7 @@ function page() {
           </div>
 
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Gifts</h2>
+            <h2 className="text-2xl font-semibold text-primary">Gifts</h2>
 
             <p className="text-md text-text-light mt-2">
               If the Goods were marked as a gift when purchased and then shipped
@@ -279,7 +279,7 @@ function page() {
 
         <div>
           <div className="mt-6">
-            <h2 className="text-2xl font-medium text-black">Contact Us</h2>
+            <h2 className="text-2xl font-semibold text-primary">Contact Us</h2>
             <p className="text-md text-text-light mt-2">
               If you have any questions about our Returns and Refunds Policy,
               please contact us:

@@ -21,7 +21,7 @@ function page() {
         <ContactForm />
       </div>
 
-      <div className="py-12 px-6">
+      <div className="py-12">
         <Makeroomforadventure />
       </div>
     </section>

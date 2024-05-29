@@ -56,13 +56,13 @@ function gallery() {
       <div>
         <Banner {...BannerData} />
       </div>
-      <div className="max-w-7xl mx-auto px-6 flex flex-col md:gap-16 gap-6 py-12">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:gap-16 gap-6 py-12">
         {GalleryData.map((item, index) => (
           <div key={index}>
             <h2 className="md:text-3xl text-2xl text-center text-primary font-bold">
               {item.title}
             </h2>
-            <div className="md:mt-10 mt-4">
+            <div className="md:mt-10 mt-4 overflow-hidden rounded-sm">
               <Swiper
                 spaceBetween={10}
                 slidesPerView={1}
