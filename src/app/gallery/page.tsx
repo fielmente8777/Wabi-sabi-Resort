@@ -99,7 +99,7 @@ function gallery() {
               </Swiper>
             </div>
 
-            <div className="mt-4 flex justify-center gap-4">
+            {/* <div className="mt-4 flex justify-center gap-4">
               <div
                 className={`active:scale-50 duration-300 cursor-pointer prev-${index}`}
               >
@@ -110,7 +110,7 @@ function gallery() {
               >
                 <CircleRightArrow />
               </div>
-            </div>
+            </div> */}
           </div>
         ))}
       </div>
