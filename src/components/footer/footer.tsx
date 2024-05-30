@@ -77,7 +77,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
 
             <div className="flex justify-start gap-3 items-center">
               <Link
-                href={"https://www.instagram.com/wabisabi.resort/?hl=en"}
+                href={"/"}
                 target="_blank"
                 rel="noreferrer"
                 className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
@@ -85,7 +85,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 <Image src={facebook} alt="facebook" width={35} height={40} />
               </Link>
               <Link
-                href={"/"}
+                href={"https://www.instagram.com/wabisabi.resort/?hl=en"}
                 target="_blank"
                 rel="noreferrer"
                 className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
@@ -93,7 +93,9 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 <Image src={instagram} alt="facebook" width={35} height={40} />
               </Link>
               <Link
-                href={"https://www.tripadvisor.in/Hotel_Review-g1156428-d23758399-Reviews-Wabi_Sabi_Resort_Igatpuri-Igatpuri_Nashik_District_Maharashtra.html"}
+                href={
+                  "https://www.tripadvisor.in/Hotel_Review-g1156428-d23758399-Reviews-Wabi_Sabi_Resort_Igatpuri-Igatpuri_Nashik_District_Maharashtra.html"
+                }
                 target="_blank"
                 rel="noreferrer"
                 className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"

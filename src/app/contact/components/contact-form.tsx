@@ -55,20 +55,26 @@ function ContactForm() {
             <h2 className="text-primary md:text-3xl text-2xl font-semibold">
               Contact Details
             </h2>
-            <p className="flex gap-5 text-md text-text-light font-normal">
-              For Booking Enquiry:{" "}
-              <Link href={"tel:+918908916363"} className="text-primary">8908916363</Link>
-            </p>
-            <p className="flex gap-5 text-md text-text-light font-normal">
-              For Front Office:{" "}
-              <Link href={"tel:+918908917373"} className="text-primary">8908917373</Link>
-            </p>
-            <p className="flex gap-5 text-md text-text-light font-normal">
+
+            <Link
+              href={"tel:+918908916363"}
+              className="flex gap-5 text-md text-text-light font-normal"
+            >
+              For Booking Enquiry: <span>8908916363</span>
+            </Link>
+            <Link
+              href={"tel:+918908917373"}
+              className="flex gap-5 text-md text-text-light font-normal"
+            >
+              For Front Office: <span className="text-primary">8908917373</span>
+            </Link>
+            <Link
+              href={"mailto:resortwabisabi@gmail.com"}
+              className="flex gap-5 text-md text-text-light font-normal"
+            >
               Email:
-              <Link href={"mailto:resortwabisabi@gmail.com"} className="text-primary">
-                resortwabisabi@gmail.com
-              </Link>
-            </p>
+              <span className="text-primary">resortwabisabi@gmail.com</span>
+            </Link>
           </div>
 
           <div className="flex flex-col gap-4 mt-8">
@@ -85,7 +91,10 @@ function ContactForm() {
           </div>
         </div>
         <div className="lg:col-span-2">
-          <form onSubmit={handleSubmit} className="p-4 md:p-5 bg-secondary rounded-sm">
+          <form
+            onSubmit={handleSubmit}
+            className="p-4 md:p-5 bg-secondary rounded-sm"
+          >
             <h2 className="text-2xl font-bold text-primary capitalize ">
               Get in Touch
             </h2>
