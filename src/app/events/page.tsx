@@ -2,8 +2,8 @@ import React from "react";
 import Banner from "@/components/banner/banner";
 import Events from "../(home)/components/events";
 
-import EventBackground from "../../../public/images/Event.png";
-import FlowerImg from "../../../public/images/Flower.png";
+import EventBackground from "../../../public/images/Event_13_11zon.png";
+import FlowerImg from "../../../public/images/Flower_15_11zon.png";
 
 import ServiceImg1 from "../../../public/images/ServiceImg1.png";
 import ServiceImg2 from "../../../public/images/ServiceImg2.png";

@@ -70,7 +70,7 @@ function Form() {
 
           <div className="flex md:flex-row flex-col items-center gap-5 ">
             <div className="flex  gap-2 border border-secondary w-full px-3">
-              <div className="mt-3">
+              <div className="mt-4">
                 <FillMessage />
               </div>
               <textarea

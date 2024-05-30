@@ -3,13 +3,13 @@ import React from "react";
 import Roomsandaccomodation from "../(home)/components/roomsandaccomodation";
 
 import { AirConditioning, BedService, CardCredit, Cloth, Cup, FoodService, FreeWifi, Heater, HotelFood, HouseKeeping, Jacuzzi, Lotus, MiniBaar, Parking, PlateWithSpoon, Verified, Wifi } from "@/icons/icons";
-import Room1 from "../../../public/images/Room1.png";
-import Room2 from "../../../public/images/Room2.jpg";
-import Room3 from "../../../public/images/room3.png";
-import Room4 from "../../../public/images/room4.png";
+import Room1 from "../../../public/images/Room1_34_11zon.png";
+import Room2 from "../../../public/images/Room2_35_11zon.jpg";
+import Room3 from "../../../public/images/room3_36_11zon.png";
+import Room4 from "../../../public/images/room4_37_11zon.png";
 import Hotelfacilities from "./components/hotelfacilities";
 
-import RoomBackground from "../../../public/images/RoomBackground.png";
+import RoomBackground from "../../../public/images/RoomBackground_11zon.png";
 
 const BannerData = {
   title: "OUR ROOMS",

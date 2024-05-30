@@ -1,17 +1,17 @@
 import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";
-import Room1 from "../../../public/images/Room1.png";
-import Room2 from "../../../public/images/Room2.jpg";
+import Room1 from "../../../public/images/Room1_34_11zon.png";
+import Room2 from "../../../public/images/Room2_35_11zon.jpg";
 import HomeBackground from "../../../public/images/HomeBackground.png";
-import Flower from "../../../public/images/Flower.png";
-import Nearby1 from "../../../public/images/nearby4.png";
-import Nearby2 from "../../../public/images/nearby3.png";
-import Nearby3 from "../../../public/images/nearby2.png";
-import Nearby4 from "../../../public/images/nearby1.png";
+import Flower from "../../../public/images/Flower_15_11zon.png";
+import Nearby1 from "../../../public/images/nearby4_30_11zon.png";
+import Nearby2 from "../../../public/images/nearby3_29_11zon.png";
+import Nearby3 from "../../../public/images/nearby2_28_11zon.png";
+import Nearby4 from "../../../public/images/nearby1_27_11zon.png";
 
-import Activities1 from "../../../public/images/activiteis (1).png";
-import Activities2 from "../../../public/images/activiteis (2).png";
+import Activities1 from "../../../public/images/activiteis (1)_10_11zon.png";
+import Activities2 from "../../../public/images/activiteis (2)_11_11zon.png";
 
 import {
   BedService,
@@ -207,9 +207,9 @@ const EventsData = {
   },
 
   activities: {
-    title: "Activitise",
+    title: "Activities",
     subtitle:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.",
+      "At Wabi-Sabi, we offer a diverse range of activities designed to suit all ages and interests. Enjoy roller skating along our scenic pathways, explore the beautiful surroundings with guided nature walks, or engage in outdoor games on our expansive lawns. Participate in creative workshops such as painting, crafting, and photography, or relax with wellness programs including yoga sessions and guided meditation. Discover the perfect activity to make your visit unforgettable.",
     link: {
       label: "Book Now",
       href: "/",

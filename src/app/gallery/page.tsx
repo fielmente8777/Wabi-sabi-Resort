@@ -1,18 +1,18 @@
 "use client";
 
 import React from "react";
-import Galler1 from "../../../public/images/Gallery.png";
-import Galler2 from "../../../public/images/gallery2.png";
-import Galler3 from "../../../public/images/Gallery3.png";
+import Galler1 from "../../../public/images/Gallery_16_11zon.png";
+import Galler2 from "../../../public/images/gallery2_17_11zon.png";
+import Galler3 from "../../../public/images/Gallery3_18_11zon.png";
 
-import HotelView1 from "../../../public/images/HotelView (1).png";
-import HotelView2 from "../../../public/images/HotelView (2).png";
-import HotelView3 from "../../../public/images/HotelView (3).png";
+import HotelView1 from "../../../public/images/HotelView (1)_22_11zon.png";
+import HotelView2 from "../../../public/images/HotelView (2)_23_11zon.png";
+import HotelView3 from "../../../public/images/HotelView (3)_24_11zon.png";
 
 import Banner from "@/components/banner/banner";
-import OutsideView1 from "../../../public/images/outsideview (1).png";
-import OutsideView2 from "../../../public/images/outsideview (2).png";
-import OutsideView3 from "../../../public/images/outsideview (3).png";
+import OutsideView1 from "../../../public/images/outsideview (1)_31_11zon.png";
+import OutsideView2 from "../../../public/images/outsideview (2)_32_11zon.png";
+import OutsideView3 from "../../../public/images/outsideview (3)_33_11zon.png";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -23,7 +23,7 @@ import Image from "next/image";
 import { Autoplay, Navigation } from "swiper/modules";
 import { motion } from "framer-motion";
 
-import GalleryBackground from "../../../public/images/GalleryBackground.png";
+import GalleryBackground from "../../../public/images/GalleryBackground_19_11zon.png";
 import { CircleLeftArrow, CircleRightArrow, RightArrow } from "@/icons/icons";
 
 const BannerData = {
