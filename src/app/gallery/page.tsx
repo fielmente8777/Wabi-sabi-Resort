@@ -5,14 +5,14 @@ import Galler1 from "../../../public/images/Gallery.png";
 import Galler2 from "../../../public/images/gallery2.png";
 import Galler3 from "../../../public/images/Gallery3.png";
 
-import HotelView1 from "../../../public/images/HotelView (1).png"
-import HotelView2 from "../../../public/images/HotelView (2).png"
-import HotelView3 from "../../../public/images/HotelView (3).png"
+import HotelView1 from "../../../public/images/HotelView (1).png";
+import HotelView2 from "../../../public/images/HotelView (2).png";
+import HotelView3 from "../../../public/images/HotelView (3).png";
 
 import Banner from "@/components/banner/banner";
-import OutsideView1 from "../../../public/images/outsideview (1).png"
-import OutsideView2 from "../../../public/images/outsideview (2).png"
-import OutsideView3 from "../../../public/images/outsideview (3).png"
+import OutsideView1 from "../../../public/images/outsideview (1).png";
+import OutsideView2 from "../../../public/images/outsideview (2).png";
+import OutsideView3 from "../../../public/images/outsideview (3).png";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -47,7 +47,6 @@ const GalleryData = [
     title: "Hotel Views",
     images: [OutsideView1, OutsideView2, OutsideView3],
   },
-
 ];
 
 function gallery() {
@@ -86,29 +85,14 @@ function gallery() {
                 {item.images.map((itm, index) => {
                   return (
                     <SwiperSlide key={index}>
-                      <motion.div
-                        initial={{
-                          opacity: 0,
-                          y: -40,
-                        }}
-                        whileInView={{
-                          opacity: 1,
-                          y: 0,
-                          transition: {
-                            delay: 0.25 * index,
-                            duration: 0.5,
-                          },
-                        }}
-                        viewport={{ once: true }}
-                        className="relative w-full aspect-[4/3.5]"
-                      >
+                      <div className="relative w-full aspect-[4/3.5]">
                         <Image
                           src={itm}
                           alt="image"
                           fill
                           className="object-cover"
                         />
-                      </motion.div>
+                      </div>
                     </SwiperSlide>
                   );
                 })}

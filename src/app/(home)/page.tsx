@@ -1,4 +1,3 @@
-"use client";
 import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";

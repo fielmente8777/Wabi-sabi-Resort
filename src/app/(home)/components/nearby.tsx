@@ -1,3 +1,5 @@
+"use client";
+
 import { NearbyPlacesProps } from "@/@types/types";
 import Sectionheading from "@/components/sectionheading/sectionheading";
 import Image from "next/image";
@@ -31,7 +33,10 @@ function Nearby({ items, title }: NearbyPlacesProps) {
           {items.map((item, index) => {
             return (
               <SwiperSlide key={index}>
-                <div className="relative rounded-sm overflow-hidden" key={index}>
+                <div
+                  className="relative rounded-sm overflow-hidden"
+                  key={index}
+                >
                   <div className="relative w-full aspect-[4/4]">
                     <Image
                       src={item.image.src}

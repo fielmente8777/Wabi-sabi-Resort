@@ -51,12 +51,7 @@ function Weddingcard({
   index,
 }: WeddingCardProps) {
   return (
-    <div
-      className="grid lg:grid-cols-2 grid-cols-1 gap-6 bg-white items-center md:sticky rounded-sm overflow-hidden shadow-2xl"
-      style={{
-        top: `${(index! + 1) * 0.8}%`,
-      }}
-    >
+    <div className="grid lg:grid-cols-2 grid-cols-1 gap-6 bg-white items-center rounded-sm overflow-hidden shadow-2xl">
       <div className={`${index! % 2 != 0 ? "md:order-2" : ""} h-full`}>
         <Swiper
           spaceBetween={10}
@@ -81,51 +76,24 @@ function Weddingcard({
         </Swiper>
       </div>
 
-      <motion.div
-        variants={textContainerVariant}
-        initial="initial"
-        whileInView="show"
-        viewport={{
-          once: true,
-        }}
-        className={`flex flex-col gap-6 px-4 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
-          }`}
+      <div
+        className={`flex flex-col gap-6 px-4 py-6 ${
+          index! % 2 == 0 ? "md:order-1" : ""
+        }`}
       >
-        <motion.h2
-          variants={textVariant}
-          viewport={{
-            once: true,
-          }}
-          className="text-3xl font-medium text-primary"
-        >
-          {title}
-        </motion.h2>
+        <h2 className="text-3xl font-medium text-primary">{title}</h2>
 
-        <motion.p
-          variants={textVariant}
-          viewport={{
-            once: true,
-          }}
-          className="text-md"
-        >
-          {subtitle}
-        </motion.p>
+        <p className="text-md">{subtitle}</p>
 
-        <motion.div
-          variants={textVariant}
-          viewport={{
-            once: true,
-          }}
-          className="flex"
-        >
+        <div className="flex">
           <Link
             href={link.href}
             className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
           >
             {link.label}
           </Link>
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
     </div>
   );
 }

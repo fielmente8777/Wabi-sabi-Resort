@@ -34,52 +34,19 @@ function Events({
         <p className="text-center text-md mt-6">{description}</p>
       </div>
 
-      <motion.div
-        initial={{
-          opacity: 0,
-          y: 20,
-        }}
-        whileInView={{
-          opacity: 1,
-          y: 0,
-
-          transition: {
-            duration: 0.5,
-          },
-        }}
-        viewport={{
-          once: true,
-        }}
-        className="flex justify-center mt-6"
-      >
+      <div className="flex justify-center mt-6">
         <Link
           href={link.href}
           className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
         >
           {link.label}
         </Link>
-      </motion.div>
+      </div>
 
       {items && (
         <div className="grid lg:grid-cols-3 md:grid-cols-2 gap-6 mt-10 ">
           {items.map((item, index) => (
-            <motion.div
-              initial={{
-                opacity: 0,
-                y: -40,
-              }}
-              whileInView={{
-                opacity: 1,
-                y: 0,
-                transition: {
-                  delay: 0.6 * index,
-                  duration: 0.5,
-                },
-              }}
-              key={index}
-              viewport={{ once: true }}
-              className="w-full"
-            >
+            <div key={index} className="w-full">
               <div className="w-full h-full">
                 <Image
                   src={item.src}
@@ -87,26 +54,11 @@ function Events({
                   className="object-cover rounded-sm w-full h-full"
                 />
               </div>
-            </motion.div>
+            </div>
           ))}
 
           {activities && (
-            <motion.div
-              initial={{
-                opacity: 0,
-                y: -40,
-              }}
-              whileInView={{
-                opacity: 1,
-                y: 0,
-                transition: {
-                  delay: 0.6 * 2,
-                  duration: 0.5,
-                },
-              }}
-              viewport={{ once: true }}
-              className="bg-secondary p-4 md:p-8 rounded-sm"
-            >
+            <div className="bg-secondary p-4 md:p-8 rounded-sm">
               <div className="flex flex-col gap-4">
                 <h2 className="text-3xl font-semibold text-primary">
                   {activities.title}
@@ -123,7 +75,7 @@ function Events({
                   </Link>
                 </div>
               </div>
-            </motion.div>
+            </div>
           )}
         </div>
       )}

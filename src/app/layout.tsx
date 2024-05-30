@@ -6,7 +6,6 @@ import WabiSabiLogo from "../../public/images/WabiSabiLogo.png";
 import WabiSabiLogoFooter from "../../public/images/WabiSabiFooterLogo.png";
 
 import Footer from "@/components/footer/footer";
-import LenisLayout from "./LenisLayout";
 
 const inter = Inter({ subsets: ["latin"] });
 

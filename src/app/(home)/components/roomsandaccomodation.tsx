@@ -25,31 +25,14 @@ function Roomsandaccomodation({
         </div>
 
         {button && (
-          <motion.div
-            initial={{
-              opacity: 0,
-              y: 20,
-            }}
-            whileInView={{
-              opacity: 1,
-              y: 0,
-
-              transition: {
-                duration: 0.5,
-              },
-            }}
-            viewport={{
-              once: true,
-            }}
-            className="flex justify-center mt-10 "
-          >
+          <div className="flex justify-center mt-10 ">
             <Link
               href={"/rooms"}
               className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
             >
               VIEW ALL ROOMS
             </Link>
-          </motion.div>
+          </div>
         )}
       </div>
     </section>

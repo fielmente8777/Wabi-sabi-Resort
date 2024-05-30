@@ -1,9 +1,9 @@
-"use client";
+// "use client";
 
-import { ReactLenis } from "lenis/react";
+// import { ReactLenis } from "lenis/react";
 
-function LenisLayout({ children }: { children: React.ReactNode }) {
-  return <ReactLenis root>{children}</ReactLenis>;
-}
+// function LenisLayout({ children }: { children: React.ReactNode }) {
+//   return <ReactLenis root>{children}</ReactLenis>;
+// }
 
-export default LenisLayout;
+// export default LenisLayout;

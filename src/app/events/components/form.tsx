@@ -1,4 +1,11 @@
-import { FillPhone } from "@/icons/icons";
+import {
+  FillFoodService,
+  FillLocation,
+  FillMail,
+  FillMessage,
+  FillPhone,
+  FillUser,
+} from "@/icons/icons";
 import React from "react";
 
 function Form() {
@@ -11,7 +18,7 @@ function Form() {
         <form className="mt-6 flex flex-col gap-6">
           <div className="flex md:flex-row flex-col items-center gap-5 ">
             <div className="flex items-center gap-2 border border-secondary w-full px-3">
-              <FillPhone color="#D1BA97" />
+              <FillUser />
               <input
                 type="text"
                 placeholder="Your Name*"
@@ -30,7 +37,7 @@ function Form() {
 
           <div className="flex md:flex-row flex-col items-center gap-5 ">
             <div className="flex items-center gap-2 border border-secondary w-full px-3">
-              <FillPhone color="#D1BA97" />
+              <FillMail color="#D1BA97" width={20} />
               <input
                 type="email"
                 required
@@ -39,7 +46,7 @@ function Form() {
               />
             </div>
             <div className="flex items-center gap-2 border border-secondary w-full px-3">
-              <FillPhone color="#D1BA97" />
+              <FillLocation />
               <input
                 type="text"
                 required
@@ -51,11 +58,11 @@ function Form() {
 
           <div className="flex md:flex-row flex-col items-center gap-5 ">
             <div className="flex items-center gap-2 border border-secondary w-full px-3">
-              <FillPhone color="#D1BA97" />
+              <FillFoodService />
               <input
                 type="email"
                 required
-                placeholder="Your Email"
+                placeholder="Select Service"
                 className="w-full bg-transparent rounded-sm outline-none py-3 placeholder:text-secondary text-secondary"
               />
             </div>
@@ -64,7 +71,7 @@ function Form() {
           <div className="flex md:flex-row flex-col items-center gap-5 ">
             <div className="flex  gap-2 border border-secondary w-full px-3">
               <div className="mt-3">
-                <FillPhone color="#D1BA97" />
+                <FillMessage />
               </div>
               <textarea
                 rows={6}
