@@ -1,7 +1,7 @@
 import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";
-import Room1 from "../../../public/images/Room1_34_11zon.png";
+import Room1 from "../../../public/images/pre/Room1_34_11zon.png";
 import Room2 from "../../../public/images/Room2_35_11zon.jpg";
 import HomeBackground from "../../../public/images/HomeBackground.png";
 import Flower from "../../../public/images/Flower_15_11zon.png";
@@ -266,19 +266,19 @@ const CustomerReviewsData = {
   title: "Customer Reviews",
   items: [
     {
-      heading: "Lorem Ipsum",
+      heading: "Mansi M",
       subheading:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Our true in- person experiences and genuine feedback is being hidden on social media platforms by Wabi Sabi resort hence we are putting this review to help more people and show their true colours",
     },
     {
-      heading: "Lorem Ipsum",
+      heading: "Prasad Sathe",
       subheading:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "We celebrated my daughter's first birthday here with my entire family. Overall, it was memorable. Food quite expensive. If you have small kids, take care in balcony area. The grill is spacious and can pass through.",
     },
     {
-      heading: "Lorem Ipsum",
+      heading: "Amit Rana",
       subheading:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "Having amazing stay with family at Wabi Sabi.. Good to have place like this which not only keeps you away from city noise and pollution but you can experience a very peaceful and memorable stay.",
     },
   ],
 };

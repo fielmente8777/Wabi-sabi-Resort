@@ -36,7 +36,7 @@ const BannerData = {
 
 const GalleryData = [
   {
-    title: "Hotel Views",
+    title: "OutSide Views",
     images: [Galler1, Galler2, Galler3],
   },
   {
@@ -44,7 +44,7 @@ const GalleryData = [
     images: [HotelView1, HotelView2, HotelView3],
   },
   {
-    title: "Hotel Views",
+    title: "Games Area",
     images: [OutsideView1, OutsideView2, OutsideView3],
   },
 ];

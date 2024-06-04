@@ -5,6 +5,14 @@ import WabiSabi from "../../../public/images/wabisabi-aboutus.png";
 import AboutBackground from "../../../public/images/AboutBackground_9_11zon.png";
 import Makeroomforadventure from "../(home)/components/makeroomforadventure";
 import Img from "../../../public/images/HomeBanner.png";
+import { Metadata } from "next";
+
+
+
+export const metadata: Metadata = {
+  title: "About us - Wabi Sabi Resorts",
+  description: "Wabi Sabi Resorts is the luxury resort near Mumbai Nashik Highway. Enjoy and thrill your life with us amazing experince with amazing view.",
+};
 
 const BannerData = {
   title: "About Wabi-Sabi",

@@ -8,6 +8,8 @@ import FlowerImg from "../../../public/images/Flower_15_11zon.png";
 import ServiceImg1 from "../../../public/images/ServiceImg1.png";
 import ServiceImg2 from "../../../public/images/ServiceImg2.png";
 import ServiceImg3 from "../../../public/images/ServiceImg3.png";
+import ServiceImg4 from "../../../public/images/Corporate.png";
+import ServiceImg5 from "../../../public/images/datenight.png"
 import Ourservices from "./components/ourservices";
 import Aboutus from "../(home)/components/aboutus";
 import Fairytale from "./components/fairytale";
@@ -69,30 +71,32 @@ const OurServicesData = {
       },
     },
     {
-      title: "Birthday Party",
+      title: "Anniversary",
       image: {
         src: ServiceImg2,
         alt: "birhtday-party",
       },
     },
+
     {
-      title: "Birthday Party",
+      title: "Date Night",
       image: {
         src: ServiceImg3,
         alt: "birhtday-party",
       },
     },
     {
-      title: "Birthday Party",
+      title: "Corporate Event",
       image: {
-        src: ServiceImg2,
+        src: ServiceImg4,
         alt: "birhtday-party",
       },
     },
+
     {
-      title: "Birthday Party",
+      title: "Bachelorette Parties",
       image: {
-        src: ServiceImg3,
+        src: ServiceImg5,
         alt: "birhtday-party",
       },
     },

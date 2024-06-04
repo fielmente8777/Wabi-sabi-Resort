@@ -77,7 +77,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
 
             <div className="flex justify-start gap-3 items-center">
               <Link
-                href={"/"}
+                href={"https://www.facebook.com/wabisabiresort/"}
                 target="_blank"
                 rel="noreferrer"
                 className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"

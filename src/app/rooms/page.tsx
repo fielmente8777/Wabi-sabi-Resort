@@ -3,11 +3,28 @@ import React from "react";
 import Roomsandaccomodation from "../(home)/components/roomsandaccomodation";
 
 import { AirConditioning, BedService, CardCredit, Cloth, Cup, FoodService, FreeWifi, Heater, HotelFood, HouseKeeping, Jacuzzi, Lotus, MiniBaar, Parking, PlateWithSpoon, Verified, Wifi } from "@/icons/icons";
-import Room1 from "../../../public/images/Room1_34_11zon.png";
+import Room0 from "../../../public/images/king.png"
 import Room2 from "../../../public/images/Room2_35_11zon.jpg";
 import Room3 from "../../../public/images/room3_36_11zon.png";
-import Room4 from "../../../public/images/room4_37_11zon.png";
 import Hotelfacilities from "./components/hotelfacilities";
+
+import Sup1 from "../../../public/images/Sup/sup1_11zon.jpg"
+import Sup2 from "../../../public/images/Sup/sup2_11zon.jpg"
+import Sup3 from "../../../public/images/Sup/sup3_11zon.jpg"
+
+import Yama0 from "../../../public/images/yama/yama0.png"
+import Yama1 from "../../../public/images/yama/yama1_11zon.jpg"
+import Yama2 from "../../../public/images/yama/yama2_11zon.jpg"
+import Yama3 from "../../../public/images/yama/yama3_11zon.jpg"
+
+
+import Pre0 from "../../../public/images/pre/Room1_34_11zon.png";
+import Pre1 from "../../../public/images/pre/pre1_11zon.jpg"
+import Pre2 from "../../../public/images/pre/pre2_11zon.jpg"
+import Pre3 from "../../../public/images/pre/pre3_11zon.jpg"
+
+
+
 
 import RoomBackground from "../../../public/images/RoomBackground_11zon.png";
 
@@ -25,6 +42,131 @@ const RoomsAccomodationData = {
     "Wabi-Sabi has 12 Elegantly constructed and furnished spacious suites built such that each suite has a delightful view of the landscape garden, mountains and the dam offering a truly mesmerizing experience of living with nature. A well-designed and comfortable king size bed with all modern facilities and fully air-conditioned room adds to the relaxing ambience.",
 
   items: [
+
+    {
+      title: "King Room",
+      subtitle:
+        "",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <BedService />,
+          isTrue: true,
+        },
+        {
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
+          isTrue: true,
+        },
+      ],
+      images: [
+        {
+          src: Room0,
+          alt: "document1",
+        },
+        {
+          src: Room0,
+          alt: "document1",
+        },
+        {
+          src: Room0,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Swiss Ac Tents",
+      subtitle:
+        "Enjoy a truly unique experience by staying in our beautifully crafted Swiss tents at Wabi-Sabi Resort. Each tent is meticulously designed, featuring an attached washroom and a balcony sit-out with a breathtaking view of the surrounding mountains. Relax in nature’s embrace and experience the perfect combination of Swiss Tent and natural beauty.",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <BedService />,
+          isTrue: true,
+        },
+        {
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
+          isTrue: true,
+        },
+      ],
+      images: [
+        {
+          src: Room3,
+          alt: "document1",
+        },
+        {
+          src: Room3,
+          alt: "document1",
+        },
+        {
+          src: Room3,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
     {
       title: "Premium Suite",
       subtitle:
@@ -69,15 +211,147 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Room1,
+          src: Pre0,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Pre1,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Pre2,
+          alt: "document1",
+        },
+        {
+          src: Pre3,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+
+    {
+      title: "Yama Suite",
+      subtitle:
+        "For agroup of friends and family, our 4BHK Villa has everything covered for an exclusive and memorable vacation. To compliment the environment, we have full height glass windows, airconditioned cozy and well equipped Villa Suites. Splash into the private jacuzzi pool and enjoy dinner at the private sit-out in the Nature’s paradise.",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <BedService />,
+          isTrue: true,
+        },
+        {
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
+          isTrue: true,
+        },
+      ],
+      images: [
+        {
+          src: Yama0,
+          alt: "document1",
+        },
+        {
+          src: Yama1,
+          alt: "document1",
+        },
+        {
+          src: Yama2,
+          alt: "document1",
+        },
+        {
+          src: Yama3,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Royal Suite",
+      subtitle: "",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <BedService />,
+          isTrue: true,
+        },
+        {
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
+          isTrue: true,
+        },
+      ],
+      images: [
+        {
+          src: Room3,
+          alt: "document1",
+        },
+        {
+          src: Room3,
+          alt: "document1",
+        },
+        {
+          src: Room3,
           alt: "document1",
         },
       ],
@@ -131,139 +405,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Room2,
+          src: Sup1,
           alt: "document1",
         },
         {
-          src: Room2,
+          src: Sup2,
           alt: "document1",
         },
         {
-          src: Room2,
-          alt: "document1",
-        },
-      ],
-
-      link: {
-        label: "Book now",
-        href: "/",
-      },
-    },
-    {
-      title: "Premium Suite",
-      subtitle:
-        "Take a splash into the infinity pool right as you walk out of your room. Premium Suites have spacious living and bedroom space with full height glass windows and doors and three- side nature view. These suites have custom-made furniture, created for total comfort, handpicked flooring and matte finished sanitaryware that makes the entire space opulently cozy styling them for a delightful experience.",
-      accomodation: [
-        {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
-          icon: <BedService />,
-          isTrue: true,
-        },
-        {
-          icon: <Verified />,
-          isTrue: true,
-        },
-        {
-          icon: <Lotus />,
-          isTrue: true,
-        },
-        {
-          icon: <Cup />,
-          isTrue: true,
-        },
-        {
-          icon: <Wifi />,
-          isTrue: true,
-        },
-        {
-          icon: <Heater />,
-          isTrue: true,
-        },
-        {
-          icon: <PlateWithSpoon />,
-          isTrue: true,
-        },
-        {
-          icon: <Cloth />,
-          isTrue: true,
-        },
-      ],
-      images: [
-        {
-          src: Room3,
-          alt: "document1",
-        },
-        {
-          src: Room3,
-          alt: "document1",
-        },
-        {
-          src: Room3,
-          alt: "document1",
-        },
-      ],
-
-      link: {
-        label: "Book now",
-        href: "/",
-      },
-    },
-    {
-      title: "Superior Suite",
-      subtitle:
-        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have great sit-out area with fully airconditioned bedroom and humungous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
-      accomodation: [
-        {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
-          icon: <BedService />,
-          isTrue: true,
-        },
-        {
-          icon: <Verified />,
-          isTrue: true,
-        },
-        {
-          icon: <Lotus />,
-          isTrue: true,
-        },
-        {
-          icon: <Cup />,
-          isTrue: true,
-        },
-        {
-          icon: <Wifi />,
-          isTrue: true,
-        },
-        {
-          icon: <Heater />,
-          isTrue: true,
-        },
-        {
-          icon: <PlateWithSpoon />,
-          isTrue: true,
-        },
-        {
-          icon: <Cloth />,
-          isTrue: true,
-        },
-      ],
-      images: [
-        {
-          src: Room4,
-          alt: "document1",
-        },
-        {
-          src: Room4,
-          alt: "document1",
-        },
-        {
-          src: Room4,
+          src: Sup3,
           alt: "document1",
         },
       ],
