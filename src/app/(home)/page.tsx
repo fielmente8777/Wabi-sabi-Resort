@@ -232,30 +232,30 @@ const NearByData = {
   title: "Nearby Places",
   items: [
     {
-      title: "Lorem",
+      title: "Vaitarna Dam",
       image: {
-        src: Nearby1,
+        src: "https://media-cdn.tripadvisor.com/media/photo-s/11/94/00/7d/vaitarna-dam.jpg",
         alt: "document",
       },
     },
     {
-      title: "Lorem",
+      title: "Brahmagiri Hill",
       image: {
-        src: Nearby2,
+        src: "https://media-cdn.tripadvisor.com/media/photo-s/09/84/34/21/p-20150727-172844-largejpg.jpg",
         alt: "document",
       },
     },
     {
-      title: "Lorem",
+      title: "Durga Bhandar",
       image: {
-        src: Nearby3,
+        src: "https://media-cdn.tripadvisor.com/media/photo-s/1f/60/02/d3/hi.jpg",
         alt: "document",
       },
     },
     {
-      title: "Lorem",
+      title: "Pandav Leni",
       image: {
-        src: Nearby4,
+        src: "https://media-cdn.tripadvisor.com/media/photo-s/11/d6/c1/40/complete-view-of-the.jpg",
         alt: "document",
       },
     },
