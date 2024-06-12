@@ -46,7 +46,7 @@ const RoomsAccomodationData = {
     {
       title: "King Room",
       subtitle:
-        "",
+        "Escape to luxury with our King Rooms at Wabi-Sabi Resort. Experience unparalleled comfort and sophistication with lavish furnishings, an ensuite bathroom, and a private balcony showcasing stunning views. Embrace indulgence and relaxation in every moment of your stay with us.",
       accomodation: [
         {
           icon: <FoodService />,
@@ -302,7 +302,7 @@ const RoomsAccomodationData = {
     },
     {
       title: "Royal Suite",
-      subtitle: "",
+      subtitle: "Indulge in the pinnacle of opulence with our Royal Suites at Wabi-Sabi Resort. With every detail meticulously crafted to perfection, including a luxurious ensuite bathroom, your stay in our Royal Suites promises a truly unforgettable experience of luxury and indulgence.",
       accomodation: [
         {
           icon: <FoodService />,
