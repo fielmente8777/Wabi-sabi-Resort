@@ -44,7 +44,7 @@ const GalleryData = [
     images: [HotelView1, HotelView2, HotelView3],
   },
   {
-    title: "Games Area",
+    title: "Activities Area",
     images: [OutsideView1, OutsideView2, OutsideView3],
   },
 ];
