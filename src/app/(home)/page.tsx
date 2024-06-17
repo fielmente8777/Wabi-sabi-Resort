@@ -1,14 +1,26 @@
 import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";
-import Room1 from "../../../public/images/pre/Room1_34_11zon.png";
-import Room2 from "../../../public/images/Room2_35_11zon.jpg";
+// import Room2 from "../../../public/images/Room2_35_11zon.jpg";
 import HomeBackground from "../../../public/images/HomeBackground.png";
 import Flower from "../../../public/images/Flower_15_11zon.png";
 import Nearby1 from "../../../public/images/nearby4_30_11zon.png";
 import Nearby2 from "../../../public/images/nearby3_29_11zon.png";
 import Nearby3 from "../../../public/images/nearby2_28_11zon.png";
 import Nearby4 from "../../../public/images/nearby1_27_11zon.png";
+
+
+// sup
+import Pre0 from "../../../public/images/pre/Room1_34_11zon.png";
+import Pre1 from "../../../public/images/pre/pre1_11zon.jpg"
+import Pre2 from "../../../public/images/pre/pre2_11zon.jpg"
+// import Pre3 from "../../../public/images/pre/pre3_11zon.jpg"
+
+// pre
+import Sup1 from "../../../public/images/Sup/sup1_11zon.jpg"
+import Sup2 from "../../../public/images/Sup/sup2_11zon.jpg"
+import Sup3 from "../../../public/images/Sup/sup3_11zon.jpg"
+
 
 import Activities1 from "../../../public/images/activiteis (1)_10_11zon.png";
 import Activities2 from "../../../public/images/activiteis (2)_11_11zon.png";
@@ -29,7 +41,7 @@ import Nearby from "./components/nearby";
 import Makeroomforadventure from "./components/makeroomforadventure";
 import Checkinout from "./components/check-in-out";
 
-import AboutImg from "../../../public/images/wabisabi-aboutus.png";
+import AboutImg from "../../../public/images/wabisabi-aboutus.jpg";
 import CustomerReviews from "./components/customer-reviews";
 
 const BannerData = {
@@ -107,15 +119,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Room1,
+          src: Sup3,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Sup2,
           alt: "document1",
         },
         {
-          src: Room1,
+          src: Sup1,
           alt: "document1",
         },
       ],
@@ -169,17 +181,21 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Room2,
+          src: Pre0,
           alt: "document1",
         },
         {
-          src: Room2,
+          src: Pre1,
           alt: "document1",
         },
         {
-          src: Room2,
+          src: Pre2,
           alt: "document1",
         },
+        // {
+        //   src: Pre3,
+        //   alt: "document1",
+        // },
       ],
 
       link: {

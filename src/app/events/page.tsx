@@ -16,7 +16,7 @@ import Fairytale from "./components/fairytale";
 import Wedding from "../../../public/images/Wedding.png";
 import Form from "./components/form";
 
-import AboutImg from "../../../public/images/wabisabi-aboutus.png";
+import AboutImg from "../../../public/images/wabisabi-aboutus.jpg";
 
 const BannerData = {
   title: "EVENTS",

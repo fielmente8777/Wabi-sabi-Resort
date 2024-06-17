@@ -1,5 +1,6 @@
 import { FooterProps } from "@/@types/types";
 import { FillMail, FillPhone, RightArrow } from "@/icons/icons";
+import { FaPhone, FaWhatsapp } from "react-icons/fa";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -138,6 +139,25 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
           <Link href={"/refund-policy"}>Refund Policy</Link>
         </div>
       </div>
+
+
+
+      <Link
+        href={`tel:${getInTouch.contact.href}`}
+        target="_blank"
+        className="max-md:hidden whatsapp-button inline-block fixed bottom-[25px] left-[20px] w-[50px] h-[50px] bg-[#D1BA97] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
+      >
+        <span className="sr-only">what's app</span> <FaPhone className="transform rotate-[100deg]" />
+      </Link >
+
+      {/* Whats app******** */}
+      <Link
+        href={`https://wa.me/${getInTouch.contact.href}`}
+        target="_blank"
+        className="whatsapp-button inline-block fixed bottom-[20px] right-[20px] w-[50px] h-[50px] bg-[#4DC251] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
+      >
+        <span className="sr-only">what's app</span> <FaWhatsapp />
+      </Link >
     </footer>
   );
 }

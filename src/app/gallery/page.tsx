@@ -1,18 +1,18 @@
 "use client";
 
 import React from "react";
-import Galler1 from "../../../public/images/Gallery_16_11zon.png";
-import Galler2 from "../../../public/images/gallery2_17_11zon.png";
-import Galler3 from "../../../public/images/Gallery3_18_11zon.png";
+import Galler2 from "../../../public/images/galleryview (1).jpg";
+import Galler1 from "../../../public/images/galleryview (2).jpg";
+import Galler3 from "../../../public/images/outsideview.jpg";
 
-import HotelView1 from "../../../public/images/HotelView (1)_22_11zon.png";
+import HotelView1 from "../../../public/images/hotelViews.jpg";
 import HotelView2 from "../../../public/images/HotelView (2)_23_11zon.png";
 import HotelView3 from "../../../public/images/HotelView (3)_24_11zon.png";
 
 import Banner from "@/components/banner/banner";
-import OutsideView1 from "../../../public/images/outsideview (1)_31_11zon.png";
+import OutsideView1 from "../../../public/images/activities (1).jpg";
 import OutsideView2 from "../../../public/images/outsideview (2)_32_11zon.png";
-import OutsideView3 from "../../../public/images/outsideview (3)_33_11zon.png";
+import OutsideView3 from "../../../public/images/activities (2).jpg";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";

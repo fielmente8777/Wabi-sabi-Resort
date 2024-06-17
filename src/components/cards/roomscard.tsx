@@ -7,6 +7,9 @@ import Image from "next/image";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
+import { Autoplay, Pagination, Navigation } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/pagination";
 
 function Roomscard({
   title,
@@ -17,12 +20,24 @@ function Roomscard({
   index,
 }: RoomsCardProps) {
   return (
-    <div className="grid lg:grid-cols-2 grid-cols-1 gap-6 bg-secondary items-center overflow-hidden rounded-sm shadow-inner">
+    <div className="grid lg:grid-cols-2 grid-cols-1 bg-secondary items-center overflow-hidden rounded-sm shadow-inner">
       <div className={`${index! % 2 != 0 ? "md:order-2" : ""} h-full`}>
         <Swiper
-          spaceBetween={10}
+          loop={true}
+          autoplay={{
+            delay: 2000,
+          }}
+          pagination={{
+            el: "#bullets-Portfolio",
+          }}
           slidesPerView={1}
-          speed={900}
+          spaceBetween={20}
+          navigation={{
+            prevEl: ".prev-btn",
+            nextEl: ".next-btn",
+          }}
+          modules={[Pagination, Autoplay, Navigation]}
+
           className="w-full h-full"
         >
           {images.map((item, index) => {
@@ -43,9 +58,8 @@ function Roomscard({
       </div>
 
       <div
-        className={`flex flex-col gap-6 px-4 py-6 ${
-          index! % 2 == 0 ? "md:order-1" : ""
-        }`}
+        className={`flex flex-col gap-6 px-6 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
+          }`}
       >
         <h2 className="text-3xl font-semibold text-[#29422C]">{title}</h2>
 

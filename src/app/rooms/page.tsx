@@ -1,18 +1,29 @@
 import Banner from "@/components/banner/banner";
 import React from "react";
 import Roomsandaccomodation from "../(home)/components/roomsandaccomodation";
+import Hotelfacilities from "./components/hotelfacilities";
 
 import { AirConditioning, BedService, CardCredit, Cloth, Cup, FoodService, FreeWifi, Heater, HotelFood, HouseKeeping, Jacuzzi, Lotus, MiniBaar, Parking, PlateWithSpoon, Verified, Wifi } from "@/icons/icons";
-import Room0 from "../../../public/images/king.png"
-import Room2 from "../../../public/images/Room2_35_11zon.jpg";
-import Room3 from "../../../public/images/room3_36_11zon.png";
-import Hotelfacilities from "./components/hotelfacilities";
+
+import King1 from "../../../public/images/king/king (1)_11zon.jpg"
+import King2 from "../../../public/images/king/king (2)_11zon.jpg"
+import King3 from "../../../public/images/king/king (3)_11zon.jpg"
+
+import Royal1 from "../../../public/images/royal/royal (1)_11zon.jpg"
+import Royal2 from "../../../public/images/royal/royal (2)_11zon.jpg"
+import Royal3 from "../../../public/images/royal/royal (3)_11zon.jpg"
+
+
+import tents1 from "../../../public/images/tents/tents (1).jpg"
+import tents2 from "../../../public/images/tents/tents (2).jpg"
+import tents3 from "../../../public/images/tents/tents (3).png"
+
 
 import Sup1 from "../../../public/images/Sup/sup1_11zon.jpg"
 import Sup2 from "../../../public/images/Sup/sup2_11zon.jpg"
 import Sup3 from "../../../public/images/Sup/sup3_11zon.jpg"
 
-import Yama0 from "../../../public/images/yama/yama0.png"
+import Yama0 from "../../../public/images/yama/yama4.jpg"
 import Yama1 from "../../../public/images/yama/yama1_11zon.jpg"
 import Yama2 from "../../../public/images/yama/yama2_11zon.jpg"
 import Yama3 from "../../../public/images/yama/yama3_11zon.jpg"
@@ -87,15 +98,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Room0,
+          src: King1,
           alt: "document1",
         },
         {
-          src: Room0,
+          src: King2,
           alt: "document1",
         },
         {
-          src: Room0,
+          src: King3,
           alt: "document1",
         },
       ],
@@ -149,15 +160,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Room3,
+          src: tents1,
           alt: "document1",
         },
         {
-          src: Room3,
+          src: tents2,
           alt: "document1",
         },
         {
-          src: Room3,
+          src: tents3,
           alt: "document1",
         },
       ],
@@ -211,19 +222,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Pre0,
+          src: Sup3,
           alt: "document1",
         },
         {
-          src: Pre1,
+          src: Sup2,
           alt: "document1",
         },
         {
-          src: Pre2,
-          alt: "document1",
-        },
-        {
-          src: Pre3,
+          src: Sup1,
           alt: "document1",
         },
       ],
@@ -235,7 +242,7 @@ const RoomsAccomodationData = {
     },
 
     {
-      title: "Yama Suite",
+      title: "Yama Villa",
       subtitle:
         "For agroup of friends and family, our 4BHK Villa has everything covered for an exclusive and memorable vacation. To compliment the environment, we have full height glass windows, airconditioned cozy and well equipped Villa Suites. Splash into the private jacuzzi pool and enjoy dinner at the private sit-out in the Nature’s paradise.",
       accomodation: [
@@ -277,6 +284,14 @@ const RoomsAccomodationData = {
         },
       ],
       images: [
+        // {
+        //   src: Yama0,
+        //   alt: "document1",
+        // },
+        {
+          src: Yama3,
+          alt: "document1",
+        },
         {
           src: Yama0,
           alt: "document1",
@@ -289,10 +304,7 @@ const RoomsAccomodationData = {
           src: Yama2,
           alt: "document1",
         },
-        {
-          src: Yama3,
-          alt: "document1",
-        },
+
       ],
 
       link: {
@@ -343,15 +355,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Room3,
+          src: Royal1,
           alt: "document1",
         },
         {
-          src: Room3,
+          src: Royal2,
           alt: "document1",
         },
         {
-          src: Room3,
+          src: Royal3,
           alt: "document1",
         },
       ],
@@ -403,19 +415,24 @@ const RoomsAccomodationData = {
           isTrue: true,
         },
       ],
+
       images: [
         {
-          src: Sup1,
+          src: Pre0,
           alt: "document1",
         },
         {
-          src: Sup2,
+          src: Pre1,
           alt: "document1",
         },
         {
-          src: Sup3,
+          src: Pre2,
           alt: "document1",
         },
+        // {
+        //   src: Pre3,
+        //   alt: "document1",
+        // },
       ],
 
       link: {
@@ -479,7 +496,7 @@ const HotelfacilitiesData = {
     },
 
     {
-      title: "Lorem Ipsum",
+      title: "Room Dining",
       isTrue: true,
       icon: <HotelFood />,
     },
