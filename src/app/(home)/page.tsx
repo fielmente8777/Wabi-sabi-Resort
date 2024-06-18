@@ -72,7 +72,7 @@ const AboutData = {
 const RoomsAccomodationData = {
   title: "Rooms and Accomodation",
   subtitle:
-    "Wabi-Sabi has 12 Elegantly constructed and furnished spacious suites built such that each suite has a delightful view of the landscape garden, mountains and the dam offering a truly mesmerizing experience of living with nature. A well-designed and comfortable king size bed with all modern facilities and fully air-conditioned room adds to the relaxing ambience.",
+    "Wabi-Sabi has 45 rooms ranging from tents to private villas built such that each suite has a delightful view of the landscape garden, mountains and the dam offering a truly mesmerizing experience of living with nature. A well-designed and comfortable king size bed with all modern facilities and fully air-conditioned room adds to the relaxing ambience.",
 
   items: [
     {
@@ -215,7 +215,7 @@ const EventsData = {
     "Host your fun-filled affair with complete tailor-made arrangements, flexibly accommodate 75 guests and we would ensure flawless hospitality for your event to be a super remarkable memory.",
   link: {
     label: "Explore",
-    href: "/",
+    href: "/events",
   },
   image: {
     src: Flower,

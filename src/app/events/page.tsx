@@ -19,7 +19,7 @@ import Form from "./components/form";
 import AboutImg from "../../../public/images/wabisabi-aboutus.jpg";
 
 const BannerData = {
-  title: "EVENTS",
+  title: "",
   image: {
     src: EventBackground,
     alt: "event-bg-image",
@@ -48,7 +48,7 @@ const AboutData = {
 const EventsData = {
   title: "End to End Celebration",
   subtitle:
-    "The very important day of your life needs to be best! Be it Birthday party or a Traditional event, witness a heavenly experience at Wabi-Sabi. While planning an event, convenience is the first thing that enters the check-list. Wabi-Sabi is nestled at a location close to Mumbai and Nashik, with good connectivity to the resort.",
+    "The most important day of your life needs to be the best! Be it a birthday party or any traditional event, witness a heavenly experience at Wabi-Sabi. While planning an event, convenience is the first thing that comes to mind. Wabi-Sabi is nestled at a location that is close to Mumbai and Nashik, with good connectivity to the resort.",
   description:
     "Host your fun-filled affair with complete tailor-made arrangements, flexibly accommodate 75 guests and we would ensure flawless hospitality for your event to be a super remarkable memory.",
   link: {

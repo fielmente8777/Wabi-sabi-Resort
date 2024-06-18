@@ -3,15 +3,15 @@ import React from "react";
 import Roomsandaccomodation from "../(home)/components/roomsandaccomodation";
 import Hotelfacilities from "./components/hotelfacilities";
 
-import { AirConditioning, BedService, CardCredit, Cloth, Cup, FoodService, FreeWifi, Heater, HotelFood, HouseKeeping, Jacuzzi, Lotus, MiniBaar, Parking, PlateWithSpoon, Verified, Wifi } from "@/icons/icons";
+import { AirConditioning, BedService, CardCredit, Cloth, Cup, FoodService, FreeWifi, Heater, HotelFood, HouseKeeping, Jacuzzi, Lotus, MiniBaar, Parking, PlateWithSpoon, RoomDining, Verified, Wifi } from "@/icons/icons";
 
 import King1 from "../../../public/images/king/king (1)_11zon.jpg"
 import King2 from "../../../public/images/king/king (2)_11zon.jpg"
 import King3 from "../../../public/images/king/king (3)_11zon.jpg"
 
-import Royal1 from "../../../public/images/royal/royal (1)_11zon.jpg"
-import Royal2 from "../../../public/images/royal/royal (2)_11zon.jpg"
-import Royal3 from "../../../public/images/royal/royal (3)_11zon.jpg"
+import Royal1 from "../../../public/images/royal/royal (1).jpg"
+import Royal2 from "../../../public/images/royal/royal (2).jpg"
+import Royal3 from "../../../public/images/royal/royal (3).jpg"
 
 
 import tents1 from "../../../public/images/tents/tents (1).jpg"
@@ -34,13 +34,16 @@ import Pre1 from "../../../public/images/pre/pre1_11zon.jpg"
 import Pre2 from "../../../public/images/pre/pre2_11zon.jpg"
 import Pre3 from "../../../public/images/pre/pre3_11zon.jpg"
 
+import { Ri24HoursFill } from "react-icons/ri";
+import { PiGameController } from "react-icons/pi";
+
 
 
 
 import RoomBackground from "../../../public/images/RoomBackground_11zon.png";
 
 const BannerData = {
-  title: "OUR ROOMS",
+  title: "",
   image: {
     src: RoomBackground,
     alt: "room-bg-image",
@@ -50,7 +53,7 @@ const BannerData = {
 const RoomsAccomodationData = {
   title: "Rooms and Accomodation",
   subtitle:
-    "Wabi-Sabi has 12 Elegantly constructed and furnished spacious suites built such that each suite has a delightful view of the landscape garden, mountains and the dam offering a truly mesmerizing experience of living with nature. A well-designed and comfortable king size bed with all modern facilities and fully air-conditioned room adds to the relaxing ambience.",
+    "Wabi-Sabi has 45 rooms ranging from tents to private villas built such that each suite has a delightful view of the landscape garden, mountains and the dam offering a truly mesmerizing experience of living with nature. A well-designed and comfortable king size bed with all modern facilities and fully air-conditioned room adds to the relaxing ambience.",
 
   items: [
 
@@ -107,68 +110,6 @@ const RoomsAccomodationData = {
         },
         {
           src: King3,
-          alt: "document1",
-        },
-      ],
-
-      link: {
-        label: "Book now",
-        href: "/",
-      },
-    },
-    {
-      title: "Swiss Ac Tents",
-      subtitle:
-        "Enjoy a truly unique experience by staying in our beautifully crafted Swiss tents at Wabi-Sabi Resort. Each tent is meticulously designed, featuring an attached washroom and a balcony sit-out with a breathtaking view of the surrounding mountains. Relax in nature’s embrace and experience the perfect combination of Swiss Tent and natural beauty.",
-      accomodation: [
-        {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
-          icon: <BedService />,
-          isTrue: true,
-        },
-        {
-          icon: <Verified />,
-          isTrue: true,
-        },
-        {
-          icon: <Lotus />,
-          isTrue: true,
-        },
-        {
-          icon: <Cup />,
-          isTrue: true,
-        },
-        {
-          icon: <Wifi />,
-          isTrue: true,
-        },
-        {
-          icon: <Heater />,
-          isTrue: true,
-        },
-        {
-          icon: <PlateWithSpoon />,
-          isTrue: true,
-        },
-        {
-          icon: <Cloth />,
-          isTrue: true,
-        },
-      ],
-      images: [
-        {
-          src: tents1,
-          alt: "document1",
-        },
-        {
-          src: tents2,
-          alt: "document1",
-        },
-        {
-          src: tents3,
           alt: "document1",
         },
       ],
@@ -240,6 +181,200 @@ const RoomsAccomodationData = {
         href: "/",
       },
     },
+    {
+      title: "Superior Suite",
+      subtitle:
+        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have great sit-out area with fully airconditioned bedroom and humungous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <BedService />,
+          isTrue: true,
+        },
+        {
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
+          isTrue: true,
+        },
+      ],
+
+      images: [
+
+
+        {
+          src: Pre1,
+          alt: "document1",
+        },
+        {
+          src: Pre2,
+          alt: "document1",
+        },
+        {
+          src: Pre0,
+          alt: "document1",
+        },
+
+        // {
+        //   src: Pre3,
+        //   alt: "document1",
+        // },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Royal Suite",
+      subtitle: "Indulge in the pinnacle of opulence with our Royal Suites at Wabi-Sabi Resort. With every detail meticulously crafted to perfection, including a luxurious ensuite bathroom, your stay in our Royal Suites promises a truly unforgettable experience of luxury and indulgence.",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <BedService />,
+          isTrue: true,
+        },
+        {
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
+          isTrue: true,
+        },
+      ],
+      images: [
+        {
+          src: Royal1,
+          alt: "document1",
+        },
+        {
+          src: Royal2,
+          alt: "document1",
+        },
+        {
+          src: Royal3,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+    {
+      title: "Swiss Ac Tents",
+      subtitle:
+        "Enjoy a truly unique experience by staying in our beautifully crafted Swiss tents at Wabi-Sabi Resort. Each tent is meticulously designed, featuring an attached washroom and a balcony sit-out with a breathtaking view of the surrounding mountains. Relax in nature’s embrace and experience the perfect combination of Swiss Tent and natural beauty.",
+      accomodation: [
+        {
+          icon: <FoodService />,
+          isTrue: true,
+        },
+        {
+          icon: <BedService />,
+          isTrue: true,
+        },
+        {
+          icon: <Verified />,
+          isTrue: true,
+        },
+        {
+          icon: <Lotus />,
+          isTrue: true,
+        },
+        {
+          icon: <Cup />,
+          isTrue: true,
+        },
+        {
+          icon: <Wifi />,
+          isTrue: true,
+        },
+        {
+          icon: <Heater />,
+          isTrue: true,
+        },
+        {
+          icon: <PlateWithSpoon />,
+          isTrue: true,
+        },
+        {
+          icon: <Cloth />,
+          isTrue: true,
+        },
+      ],
+      images: [
+        {
+          src: tents1,
+          alt: "document1",
+        },
+        {
+          src: tents2,
+          alt: "document1",
+        },
+        {
+          src: tents3,
+          alt: "document1",
+        },
+      ],
+
+      link: {
+        label: "Book now",
+        href: "/",
+      },
+    },
+
 
     {
       title: "Yama Villa",
@@ -312,134 +447,8 @@ const RoomsAccomodationData = {
         href: "/",
       },
     },
-    {
-      title: "Royal Suite",
-      subtitle: "Indulge in the pinnacle of opulence with our Royal Suites at Wabi-Sabi Resort. With every detail meticulously crafted to perfection, including a luxurious ensuite bathroom, your stay in our Royal Suites promises a truly unforgettable experience of luxury and indulgence.",
-      accomodation: [
-        {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
-          icon: <BedService />,
-          isTrue: true,
-        },
-        {
-          icon: <Verified />,
-          isTrue: true,
-        },
-        {
-          icon: <Lotus />,
-          isTrue: true,
-        },
-        {
-          icon: <Cup />,
-          isTrue: true,
-        },
-        {
-          icon: <Wifi />,
-          isTrue: true,
-        },
-        {
-          icon: <Heater />,
-          isTrue: true,
-        },
-        {
-          icon: <PlateWithSpoon />,
-          isTrue: true,
-        },
-        {
-          icon: <Cloth />,
-          isTrue: true,
-        },
-      ],
-      images: [
-        {
-          src: Royal1,
-          alt: "document1",
-        },
-        {
-          src: Royal2,
-          alt: "document1",
-        },
-        {
-          src: Royal3,
-          alt: "document1",
-        },
-      ],
 
-      link: {
-        label: "Book now",
-        href: "/",
-      },
-    },
-    {
-      title: "Superior Suite",
-      subtitle:
-        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have great sit-out area with fully airconditioned bedroom and humungous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
-      accomodation: [
-        {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
-          icon: <BedService />,
-          isTrue: true,
-        },
-        {
-          icon: <Verified />,
-          isTrue: true,
-        },
-        {
-          icon: <Lotus />,
-          isTrue: true,
-        },
-        {
-          icon: <Cup />,
-          isTrue: true,
-        },
-        {
-          icon: <Wifi />,
-          isTrue: true,
-        },
-        {
-          icon: <Heater />,
-          isTrue: true,
-        },
-        {
-          icon: <PlateWithSpoon />,
-          isTrue: true,
-        },
-        {
-          icon: <Cloth />,
-          isTrue: true,
-        },
-      ],
 
-      images: [
-        {
-          src: Pre0,
-          alt: "document1",
-        },
-        {
-          src: Pre1,
-          alt: "document1",
-        },
-        {
-          src: Pre2,
-          alt: "document1",
-        },
-        // {
-        //   src: Pre3,
-        //   alt: "document1",
-        // },
-      ],
-
-      link: {
-        label: "Book now",
-        href: "/",
-      },
-    },
   ],
 };
 
@@ -456,7 +465,7 @@ const HotelfacilitiesData = {
     {
       title: "Room Service",
       isTrue: true,
-      icon: <HotelFood />,
+      icon: <RoomDining />,
     },
     {
       title: "House Keeping",
@@ -470,9 +479,9 @@ const HotelfacilitiesData = {
       icon: <FreeWifi />,
     },
     {
-      title: "Credit Card",
+      title: "24 X 7",
       isTrue: true,
-      icon: <CardCredit />,
+      icon: <Ri24HoursFill color="#D1BA97" size={64} />,
     },
     {
       title: "Jacuzzi",
@@ -496,9 +505,9 @@ const HotelfacilitiesData = {
     },
 
     {
-      title: "Room Dining",
+      title: "Game Zone",
       isTrue: true,
-      icon: <HotelFood />,
+      icon: <PiGameController color="#D1BA97" size={64} />,
     },
   ],
 };

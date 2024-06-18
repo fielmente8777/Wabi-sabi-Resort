@@ -16,7 +16,7 @@ import Wedding from "../../../public/images/1 1289507550_2_11zon.png";
 import Reception from "../../../public/images/2 1160819415_5_11zon.png"
 
 const BannerData = {
-  title: "DESTINATION WEDDING",
+  title: "",
   image: {
     src: WeddingBackground,
     alt: "event-bg-image",
@@ -24,12 +24,12 @@ const BannerData = {
 };
 
 const EventsData = {
-  title: "Weddings at Wabi Sabi Resorts Spa",
+  title: "Weddings at the Wabi Sabi Resort",
   subtitle:
-    " Let Sahyadri Mountains be a backdrop of your wedding stage it is nothing less than a fairy-tale wedding.",
-  para: "We at Wabi Sabi take special care to make your fairy-tale wedding day the most memorable day of your life it has become an amazing destination wedding for those who are in love with nature, forest, Mountains & want to incorporate its special elements on their big day! We at Wabi Sabi take full responsibility of managing the event personalizing and customizing every event as per your dreams and wish so that you can simply sit back and enjoy the wedding.",
+    "Let Sahyadri Mountains be the backdrop of your wedding stage. It is nothing less than a fairy-tale wedding!",
+  para: "We at Wabi Sabi take special care to make your fairy-tale wedding day the most memorable day of your life. We have become an amazing destination wedding venue for those who are in love with nature, the forest, mountains and want to incorporate these special elements on their big day! We at Wabi Sabi take full responsibility of managing the event, personalising and customising every aspect as per your dreams and wishes so that you can simply sit back and enjoy the wedding.",
   description:
-    "Nestled in the heart of Shayadri Mountains this place is a heaven for a destination wedding. Creating an ambiance of an inspirational, romantic and spiritual setting, Wabi Sabi has a plethora of rooms to make your guest feel warm and comfortable.  ",
+    "Nestled in the heart of Shayadri Mountains, this place is a heaven for a destination wedding. Creating an ambiance of an inspirational, romantic and spiritual setting, Wabi Sabi has a plethora of rooms to make your guests feel warm and comfortable.",
   link: {
     label: "Get in touch",
     href: "contact",

@@ -62,7 +62,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         <div className="flex lg:justify-end gap-5">
           <div className="flex flex-col gap-5">
             <h2 className="text-2xl md:text-start text-center font-bold text-primary">
-              Subscribe Our Newsletter
+              Subscribe to our newsletter
             </h2>
 
             <div className="flex border rounded-sm shadow-md border-black/50 ">
@@ -147,7 +147,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         target="_blank"
         className="max-md:hidden whatsapp-button inline-block fixed bottom-[25px] left-[20px] w-[50px] h-[50px] bg-[#D1BA97] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
       >
-        <span className="sr-only">what's app</span> <FaPhone className="transform rotate-[100deg]" />
+        <span className="sr-only">whats app</span> <FaPhone className="transform rotate-[100deg]" />
       </Link >
 
       {/* Whats app******** */}
@@ -156,7 +156,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         target="_blank"
         className="whatsapp-button inline-block fixed bottom-[20px] right-[20px] w-[50px] h-[50px] bg-[#4DC251] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
       >
-        <span className="sr-only">what's app</span> <FaWhatsapp />
+        <span className="sr-only">whats app</span> <FaWhatsapp />
       </Link >
     </footer>
   );

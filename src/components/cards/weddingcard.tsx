@@ -51,7 +51,7 @@ function Weddingcard({
   index,
 }: WeddingCardProps) {
   return (
-    <div className="grid lg:grid-cols-2 grid-cols-1 gap-6 bg-white items-center rounded-sm overflow-hidden shadow-2xl">
+    <div className="grid lg:grid-cols-2 grid-cols-1 bg-white items-center rounded-sm overflow-hidden shadow-2xl">
       <div className={`${index! % 2 != 0 ? "md:order-2" : ""} h-full`}>
         <Swiper
           spaceBetween={10}
@@ -77,9 +77,8 @@ function Weddingcard({
       </div>
 
       <div
-        className={`flex flex-col gap-6 px-4 py-6 ${
-          index! % 2 == 0 ? "md:order-1" : ""
-        }`}
+        className={`flex flex-col gap-6 px-6 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
+          }`}
       >
         <h2 className="text-3xl font-medium text-primary">{title}</h2>
 

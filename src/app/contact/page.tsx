@@ -1,6 +1,6 @@
 import React from "react";
 import Banner from "@/components/banner/banner";
-import ContactBackground from "../../../public/images/ContactBackground_12_11zon.png";
+import ContactBackground from "../../../public/images/facade.png";
 import ContactForm from "./components/contact-form";
 import Makeroomforadventure from "../(home)/components/makeroomforadventure";
 import { Metadata } from "next";
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const BannerData = {
-  title: "contact",
+  title: "",
   image: {
     src: ContactBackground,
     alt: "event-bg-image",

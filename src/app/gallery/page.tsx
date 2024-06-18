@@ -1,18 +1,37 @@
 "use client";
 
 import React from "react";
-import Galler2 from "../../../public/images/galleryview (1).jpg";
-import Galler1 from "../../../public/images/galleryview (2).jpg";
+// import Galler2 from "../../../public/images/galleryview (1).jpg";
+import Galler1 from "../../../public/images/outsideViews.jpg";
+import Galler2 from "../../../public/images/galleryview (2).jpg";
 import Galler3 from "../../../public/images/outsideview.jpg";
+import Galler4 from "../../../public/images/outside.jpg";
+
 
 import HotelView1 from "../../../public/images/hotelViews.jpg";
 import HotelView2 from "../../../public/images/HotelView (2)_23_11zon.png";
 import HotelView3 from "../../../public/images/HotelView (3)_24_11zon.png";
+import HotelView4 from "../../../public/images/hotelview.jpg";
 
 import Banner from "@/components/banner/banner";
 import OutsideView1 from "../../../public/images/activities (1).jpg";
 import OutsideView2 from "../../../public/images/outsideview (2)_32_11zon.png";
 import OutsideView3 from "../../../public/images/activities (2).jpg";
+import OutsideView4 from "../../../public/images/OutsideView4.jpg"
+
+
+import Room1 from "../../../public/images/royal/royal (1)_11zon.jpg"
+import Room2 from "../../../public/images/tents/tents (3).png"
+import Room3 from "../../../public/images/Sup/sup1_11zon.jpg"
+import Room4 from "../../../public/images/yama/yama3_11zon.jpg"
+import Room5 from "../../../public/images/pre/Room1_34_11zon.png";
+
+
+import rest1 from "../../../public/images/rest (1).jpg"
+import rest2 from "../../../public/images/rest (2).jpg"
+import rest3 from "../../../public/images/rest (3).jpg"
+import rest4 from "../../../public/images/rest (4).jpg"
+
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
@@ -27,7 +46,7 @@ import GalleryBackground from "../../../public/images/GalleryBackground_19_11zon
 import { CircleLeftArrow, CircleRightArrow, RightArrow } from "@/icons/icons";
 
 const BannerData = {
-  title: "OUR GALLERY",
+  title: "",
   image: {
     src: GalleryBackground,
     alt: "event-bg-image",
@@ -36,17 +55,36 @@ const BannerData = {
 
 const GalleryData = [
   {
-    title: "OutSide Views",
-    images: [Galler1, Galler2, Galler3],
+    title: "Room Views",
+    images: [Room1, Room2, Room3, Room4, Room5],
   },
+
   {
     title: "Hotel Views",
-    images: [HotelView1, HotelView2, HotelView3],
+    images: [HotelView1, HotelView2, HotelView3, HotelView4],
+  },
+  {
+    title: "OutSide Views",
+    images: [Galler2, Galler1, Galler3, Galler4],
+  },
+  {
+    title: "Restaurant Views",
+    images: [rest1, rest2, rest3, rest4],
   },
   {
     title: "Activities Area",
-    images: [OutsideView1, OutsideView2, OutsideView3],
+    images: [OutsideView1, OutsideView2, OutsideView3, OutsideView4],
   },
+  {
+    title: "Nearby Area",
+    images: [
+      "https://media-cdn.tripadvisor.com/media/photo-s/11/94/00/7d/vaitarna-dam.jpg",
+      "https://media-cdn.tripadvisor.com/media/photo-s/09/84/34/21/p-20150727-172844-largejpg.jpg",
+      "https://media-cdn.tripadvisor.com/media/photo-s/1f/60/02/d3/hi.jpg",
+      "https://media-cdn.tripadvisor.com/media/photo-s/11/d6/c1/40/complete-view-of-the.jpg"
+    ]
+  },
+
 ];
 
 function gallery() {
@@ -72,7 +110,7 @@ function gallery() {
                   prevEl: `.prev-${index}`,
                 }}
                 autoplay={{
-                  delay: 1000 * (index + 1),
+                  delay: 1000,
                 }}
                 modules={[Autoplay, Navigation]}
                 breakpoints={{

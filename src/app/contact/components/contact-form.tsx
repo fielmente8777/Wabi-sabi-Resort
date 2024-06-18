@@ -18,7 +18,7 @@ function ContactForm() {
       const { data } = await axios.post(
         `https://nexon.eazotel.com/eazotel/addcontacts`,
         {
-          Domain: "bijliwala", // Replace with your actual domain value
+          Domain: "wabisabiresort", // Replace with your actual domain value
           email: userEmail,
           Name: userName,
           Contact: userPhone,
