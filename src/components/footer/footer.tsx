@@ -1,14 +1,48 @@
+"use client"
 import { FooterProps } from "@/@types/types";
 import { FillMail, FillPhone, RightArrow } from "@/icons/icons";
 import { FaPhone, FaWhatsapp } from "react-icons/fa";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
+import React, { useState } from "react";
 import facebook from "../../../public/images/facebook.png";
 import instagram from "../../../public/images/instagram.png";
 import tripadvisor from "../../../public/images/tripadvisor.png";
 
 function Footer({ logo, description, getInTouch }: FooterProps) {
+
+
+  const host = "https://eazotel.eazotel.com/api/dashboard/editnewsletter"
+
+  const [email, setEmail] = useState("");
+
+  const handleNewsletter = async () => {
+
+    const data = {
+      "Domain": 'wabisabiresort',
+      "email": email,
+    }
+    try {
+      const response = await fetch(host, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+
+        },
+        body: JSON.stringify(data)
+      });
+
+    } catch (error) {
+      console.log(error);
+    };
+
+    setEmail("");
+  }
+
+
+
+
+
   return (
     <footer className="bg-secondary">
       <div className="grid lg:grid-cols-3 gap-6 max-w-7xl mx-auto p-4 md:py-6">
@@ -67,11 +101,13 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
 
             <div className="flex border rounded-sm shadow-md border-black/50 ">
               <input
-                type="text"
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
                 className="w-full px-3 outline-none bg-transparent placeholder:text-primary"
                 placeholder="Your Email Address*"
               />
-              <div>
+              <div onClick={handleNewsletter} className="cursor-pointer">
                 <RightArrow />
               </div>
             </div>
@@ -145,7 +181,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
       <Link
         href={`tel:${getInTouch.contact.href}`}
         target="_blank"
-        className="max-md:hidden whatsapp-button inline-block fixed bottom-[25px] left-[20px] w-[50px] h-[50px] bg-[#D1BA97] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
+        className="whatsapp-button inline-block fixed bottom-[25px] left-[20px] w-[50px] h-[50px] bg-[#D1BA97] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
       >
         <span className="sr-only">whats app</span> <FaPhone className="transform rotate-[100deg]" />
       </Link >

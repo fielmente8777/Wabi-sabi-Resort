@@ -8,12 +8,37 @@ import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import Mobilenav from "./mobile-nav";
 import { usePathname } from "next/navigation";
+import { useRouter } from 'next/navigation'
+
 
 function Header({ links, contact, logo }: HeaderProps) {
+
+  const router = useRouter()
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
   useEffect(() => { }, [pathname]);
+
+  const [openDropdown, setOpenDropdown] = useState(false);
+
+
+
+  const handleClick = (href: any) => {
+    if (href === "mice") {
+      setOpenDropdown(true);
+    }
+
+    else {
+      setOpenDropdown(!setOpenDropdown);
+      router.push(`/${href}`); // Use template literal for paths
+    }
+
+  }
+  const handleCloseClick = () => {
+    setOpenDropdown(!setOpenDropdown);
+  }
+
+
   return (
     <header>
       <nav className="py-2">
@@ -94,16 +119,47 @@ function Header({ links, contact, logo }: HeaderProps) {
         {/* bottom navbar**** */}
         <div className="hidden lg:flex justify-center mt-2">
           <ul className="flex gap-6 list-disc list-inside">
-            {links.map((item, index) => (
-              <li
-                key={index}
-                className={`${pathname == item.href && "bg-secondary"
-                  } rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}
-              >
-                <Link href={item.href}>{item.label}</Link>
-              </li>
-            ))}
+            <Link href="/" onClick={handleCloseClick} className={`${pathname == "/" && "bg-secondary"} flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}>
+              <li></li>
+              <span >Home</span>
+            </Link>
+            <Link href="/about" onClick={handleCloseClick} className={`${pathname == "/about" && "bg-secondary"} flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}><li></li>
+              <span>About Us</span>
+            </Link>
+            <Link href="/rooms" onClick={handleCloseClick} className={`${pathname == "/rooms" && "bg-secondary"} flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}>
+              <li></li>
+              <span>Rooms</span>
+            </Link>
+            <Link href="/gallery" onClick={handleCloseClick} className={`${pathname == "/gallery" && "bg-secondary"} flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}>
+              <li></li>
+              <span>Gallery</span>
+            </Link>
+            <div className={`${pathname == "/mice" && "bg-secondary"} cursor-pointer flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium `}>
+              <li></li>
+              <span onClick={() => handleClick("mice")}>Mice</span>
+              {openDropdown && <div className=" w-[200px] z-30 bg-white absolute top-14 rounded-bl-sm rounded-br-sm p-4 left-0">
+                <ul className="flex flex-col gap-6">
+                  <div onClick={() => handleClick("events")} className={`${pathname == "/events" && "bg-secondary"} flex rounded-sm relative px-3 py-1 text-primary  uppercase font-medium before:content-[''] before:bg-secondary  before:-z-10 before:absolute before:w-0 before:h-full before:top-0 before:left-0  hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}>
+                    <li></li>
+                    <span >Events</span>
+                  </div>
+                  <div onClick={() => handleClick("wedding")} className={`${pathname == "/wedding" && "bg-secondary"} flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:-z-10  before:absolute before:w-0 before:h-full before:top-0 before:left-0 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}><li></li>
+                    <span>Weddings</span>
+                  </div>
+                  <div onClick={() => handleClick("corporate")} className={`${pathname == "/corporate" && "bg-secondary"} flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:-z-10  before:absolute before:w-0 before:h-full before:top-0 before:left-0 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}><li></li>
+                    <span>CORPORATE VISIT</span>
+                  </div>
+                </ul>
+              </div>}
+
+            </div>
+            <Link href="/contact" onClick={handleCloseClick} className={`${pathname == "/contact" && "bg-secondary"} flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}>
+              <li></li>
+              <span>Contact</span>
+            </Link>
+
           </ul>
+
         </div>
 
         {/* mobile navbar**** */}

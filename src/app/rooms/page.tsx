@@ -53,7 +53,7 @@ const BannerData = {
 const RoomsAccomodationData = {
   title: "Rooms and Accomodation",
   subtitle:
-    "Wabi-Sabi has 45 rooms ranging from tents to private villas built such that each suite has a delightful view of the landscape garden, mountains and the dam offering a truly mesmerizing experience of living with nature. A well-designed and comfortable king size bed with all modern facilities and fully air-conditioned room adds to the relaxing ambience.",
+    "Wabi-Sabi features 45 accommodations, including tents and private villas, each offering breathtaking views of the landscaped gardens, mountains, and the dam. Experience the tranquillity of nature in luxurious comfort, with well-designed, air-conditioned suites that include modern amenities and plush king-size beds for a truly relaxing stay.",
 
   items: [
 

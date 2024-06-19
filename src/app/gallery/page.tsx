@@ -25,6 +25,10 @@ import Room2 from "../../../public/images/tents/tents (3).png"
 import Room3 from "../../../public/images/Sup/sup1_11zon.jpg"
 import Room4 from "../../../public/images/yama/yama3_11zon.jpg"
 import Room5 from "../../../public/images/pre/Room1_34_11zon.png";
+import Room6 from "../../../public/images/royal/royal (2).jpg"
+import Room7 from "../../../public/images/Sup/sup2_11zon.jpg"
+import Room8 from "../../../public/images/pre/pre2_11zon.jpg"
+import Room9 from "../../../public/images/yama/yama1_11zon.jpg"
 
 
 import rest1 from "../../../public/images/rest (1).jpg"
@@ -56,7 +60,7 @@ const BannerData = {
 const GalleryData = [
   {
     title: "Room Views",
-    images: [Room1, Room2, Room3, Room4, Room5],
+    images: [Room1, Room2, Room3, Room4, Room5, Room7, Room6, Room8, Room9],
   },
 
   {
@@ -76,7 +80,7 @@ const GalleryData = [
     images: [OutsideView1, OutsideView2, OutsideView3, OutsideView4],
   },
   {
-    title: "Nearby Area",
+    title: "Nearby Areas",
     images: [
       "https://media-cdn.tripadvisor.com/media/photo-s/11/94/00/7d/vaitarna-dam.jpg",
       "https://media-cdn.tripadvisor.com/media/photo-s/09/84/34/21/p-20150727-172844-largejpg.jpg",

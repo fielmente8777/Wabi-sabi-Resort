@@ -56,25 +56,38 @@ function ContactForm() {
               Contact Details
             </h2>
 
-            <Link
-              href={"tel:+918908916363"}
-              className="flex gap-5 text-md text-text-light font-normal"
-            >
-              For Booking Enquiry: <span>8908916363</span>
-            </Link>
-            <Link
-              href={"tel:+918908917373"}
-              className="flex gap-5 text-md text-text-light font-normal"
-            >
-              For Front Office: <span className="text-primary">8908917373</span>
-            </Link>
-            <Link
-              href={"mailto:resortwabisabi@gmail.com"}
-              className="flex gap-5 text-md text-text-light font-normal"
-            >
+            <div className="grid grid-cols-2 text-text-light md:grid-cols-3 lg:grid-cols-4">
+              For Booking Enquiry:
+              <Link
+                href={"tel:+918908916363"}
+                className="flex gap-5 text-md text-text-light font-normal"
+              >
+                <span className="text-primary">8908916363</span>
+              </Link>
+            </div>
+            <div className="grid grid-cols-2 text-text-light md:grid-cols-3 lg:grid-cols-4 ">
+              For Front Office:
+              <Link
+                href={"tel:+918908917373"}
+                className="flex gap-5 text-md text-text-light font-normal"
+              >
+                <span className="text-primary">8908917373</span>
+              </Link>
+            </div>
+            <div className="grid grid-cols-2 text-text-light md:grid-cols-3 lg:grid-cols-4 ">
               Email:
-              <span className="text-primary">resortwabisabi@gmail.com</span>
-            </Link>
+              <Link
+                href={"mailto:resortwabisabi@gmail.com"}
+                className="flex gap-5 text-md text-text-light font-normal"
+              >
+
+                <span className="text-primary">resortwabisabi@gmail.com</span>
+              </Link>
+            </div>
+
+
+
+
           </div>
 
           <div className="flex flex-col gap-4 mt-8">
