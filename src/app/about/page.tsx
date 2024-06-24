@@ -39,7 +39,7 @@ const HistoryData = {
     alt: "wabi-sabi-img",
   },
   paraone:
-    "Elegant, exclusive and in its essence, set at a majestic height with infinity pool, landscape garden and breath-taking views, Wabi-Sabi resort is just 4.5kms from Mumbai-Nashik Highway. The Idyllic location into the laps of nature combining modern luxury is renowned for its relaxation and quite seclusion. The mesmerising peaceful surroundings with comfort, ample of amenities and the delectable dishes created by our celebrated chefs and serve to make your stay with us joyful.",
+    "Elegant and exclusive, Wabi-Sabi Resort is set at a majestic height, featuring an infinity pool, landscaped garden, and breathtaking views, just 4.5 km from the Mumbai-Nashik Highway. Nestled in nature's lap, our resort combines modern luxury with renowned relaxation and quiet seclusion. Enjoy mesmerising, peaceful surroundings, ample amenities, and delectable dishes crafted by our celebrated chefs, ensuring your stay with us is truly joyful.There's no better way to experience the thrills and joys of Igatpuri than at Wabi-Sabi Resort. Indulge in our astonishing space and return feeling relaxed, happy, and re-energized!",
 
   paratwo:
     "There is no better way to experience thrills and joys of Igatpuri that with at Wabi-Sabi Resort. Allow yourself to indulge in the most astonishing space and go back relaxed, happy and energetic!",

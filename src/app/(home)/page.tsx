@@ -140,7 +140,7 @@ const RoomsAccomodationData = {
     {
       title: "Superior Suite",
       subtitle:
-        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have great sit-out area with fully airconditioned bedroom and humungous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
+        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have a great sit-out area with a fully air-conditioned bedroom and humongous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
       accomodation: [
         {
           icon: <FoodService />,
@@ -210,9 +210,9 @@ const RoomsAccomodationData = {
 const EventsData = {
   title: "Events",
   subtitle:
-    "The very important day of your life needs to be best! Be it Birthday party or a Traditional event, witness a heavenly experience at Wabi-Sabi. While planning an event, convenience is the first thing that enters the check-list. Wabi-Sabi is nestled at a location close to Mumbai and Nashik, with good connectivity to the resort.",
+    "The most important day of your life needs to be the best! Be it a birthday party or any traditional event, witness a heavenly experience at Wabi-Sabi. While planning an event, convenience is the first thing that comes to mind. Wabi-Sabi is nestled at a location that is close to Mumbai and Nashik, with good connectivity to the resort.",
   description:
-    "Host your fun-filled affair with complete tailor-made arrangements, flexibly accommodate 75 guests and we would ensure flawless hospitality for your event to be a super remarkable memory.",
+    "Host your fun-filled event with fully customised arrangements. Our venue comfortably accommodates up to 75 guests, ensuring flawless hospitality to make your occasion an unforgettable memory.",
   link: {
     label: "Explore",
     href: "/events",

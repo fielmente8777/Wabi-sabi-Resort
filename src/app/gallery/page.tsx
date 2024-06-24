@@ -9,7 +9,7 @@ import Galler4 from "../../../public/images/outside.jpg";
 
 
 import HotelView1 from "../../../public/images/hotelViews.jpg";
-import HotelView2 from "../../../public/images/HotelView (2)_23_11zon.png";
+import HotelView2 from "../../../public/images/deck.png";
 import HotelView3 from "../../../public/images/HotelView (3)_24_11zon.png";
 import HotelView4 from "../../../public/images/hotelview.jpg";
 
@@ -68,7 +68,7 @@ const GalleryData = [
     images: [HotelView1, HotelView2, HotelView3, HotelView4],
   },
   {
-    title: "OutSide Views",
+    title: "Exterior views",
     images: [Galler2, Galler1, Galler3, Galler4],
   },
   {

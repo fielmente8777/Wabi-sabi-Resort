@@ -28,7 +28,7 @@ const BannerData = {
 
 const AboutData = {
   sectionHeading: "Our Events",
-  title: "About Our Events",
+  title: "",
   subtitle: "In a world of hustle and bustle, where do you go to find peace?",
   para: "WabiSabi is the answer. Each is a celebration of the human experience. Every event is an opportunity to share joy and happiness with your dearest friends and family, or to see your favorite artists perform live. It’s not just a place where you can get away from the stress of life; it’s a place where you can celebrate all your best movements in joy.",
   paraTwo:

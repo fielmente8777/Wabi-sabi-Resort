@@ -184,7 +184,7 @@ const RoomsAccomodationData = {
     {
       title: "Superior Suite",
       subtitle:
-        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have great sit-out area with fully airconditioned bedroom and humungous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
+        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have a great sit-out area with a fully air-conditioned bedroom and humongous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
       accomodation: [
         {
           icon: <FoodService />,
@@ -313,7 +313,7 @@ const RoomsAccomodationData = {
       },
     },
     {
-      title: "Swiss Ac Tents",
+      title: "Swiss AC Tents",
       subtitle:
         "Enjoy a truly unique experience by staying in our beautifully crafted Swiss tents at Wabi-Sabi Resort. Each tent is meticulously designed, featuring an attached washroom and a balcony sit-out with a breathtaking view of the surrounding mountains. Relax in nature’s embrace and experience the perfect combination of Swiss Tent and natural beauty.",
       accomodation: [
@@ -374,8 +374,6 @@ const RoomsAccomodationData = {
         href: "/",
       },
     },
-
-
     {
       title: "Yama Villa",
       subtitle:
@@ -465,7 +463,7 @@ const HotelfacilitiesData = {
     {
       title: "Room Service",
       isTrue: true,
-      icon: <RoomDining />,
+      icon: <HotelFood />,
     },
     {
       title: "House Keeping",
@@ -479,7 +477,7 @@ const HotelfacilitiesData = {
       icon: <FreeWifi />,
     },
     {
-      title: "24 X 7",
+      title: "24 X 7 Front Desk",
       isTrue: true,
       icon: <Ri24HoursFill color="#D1BA97" size={64} />,
     },
