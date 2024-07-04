@@ -82,6 +82,7 @@ function Roomscard({
         <div className="flex">
           <Link
             href={link.href}
+            target="_blank"
             className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
           >
             {link.label}

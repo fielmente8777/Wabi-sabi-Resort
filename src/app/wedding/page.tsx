@@ -56,7 +56,7 @@ const WeddingCardData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -81,7 +81,7 @@ const WeddingCardData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -106,7 +106,7 @@ const WeddingCardData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -131,7 +131,7 @@ const WeddingCardData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -156,7 +156,7 @@ const WeddingCardData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -181,7 +181,7 @@ const WeddingCardData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -206,7 +206,7 @@ const WeddingCardData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -231,7 +231,7 @@ const WeddingCardData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
   ],

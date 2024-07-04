@@ -20,7 +20,7 @@ import OutsideView3 from "../../../public/images/activities (2).jpg";
 import OutsideView4 from "../../../public/images/OutsideView4.jpg"
 
 
-import Room1 from "../../../public/images/royal/royal (1)_11zon.jpg"
+import Room1 from "../../../public/images/royal/royal (1).jpg"
 import Room2 from "../../../public/images/tents/tents (3).png"
 import Room3 from "../../../public/images/Sup/sup1_11zon.jpg"
 import Room4 from "../../../public/images/yama/yama3_11zon.jpg"
@@ -29,6 +29,10 @@ import Room6 from "../../../public/images/royal/royal (2).jpg"
 import Room7 from "../../../public/images/Sup/sup2_11zon.jpg"
 import Room8 from "../../../public/images/pre/pre2_11zon.jpg"
 import Room9 from "../../../public/images/yama/yama1_11zon.jpg"
+import Room10 from "../../../public/images/royal/royal (3).jpg"
+import Room11 from "../../../public/images/royal/royal (4).jpg"
+import Room12 from "../../../public/images/royal/royal (5).jpg"
+
 
 
 import rest1 from "../../../public/images/rest (1).jpg"
@@ -60,7 +64,7 @@ const BannerData = {
 const GalleryData = [
   {
     title: "Room Views",
-    images: [Room1, Room2, Room3, Room4, Room5, Room7, Room6, Room8, Room9],
+    images: [Room1, Room2, Room3, Room4, Room5, Room7, Room6, Room8, Room9, Room10, Room11, Room12,],
   },
 
   {

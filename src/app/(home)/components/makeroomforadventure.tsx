@@ -17,7 +17,8 @@ function Makeroomforadventure() {
         <div className="flex justify-center mt-4 md:col-span-2">
           <Link
             // href={link.href}
-            href={"/"}
+            href={"https://live.ipms247.com/booking/book-rooms-wabisabiresort"}
+            target="_blank"
             className="border border-secondary text-primary bg-secondary text-md px-8 py-2 rounded-sm hover:bg-transparent hover:text-white duration-300 active:scale-75 hover:scale-105"
           >
             {/* {link.label} */}

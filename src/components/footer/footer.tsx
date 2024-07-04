@@ -48,14 +48,14 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
       <div className="grid lg:grid-cols-3 gap-6 max-w-7xl mx-auto p-4 md:py-6">
         {/* logo and description**** */}
         <div>
-          <div className="max-w-60 md:mx-0 mx-auto text-primary">
-            <div className="relative w-full aspect-[4/1.8]">
+          <div className="max-w-60 md:-mr-20 md:mx-0 mx-auto text-primary">
+            <div className="relative w-full  aspect-[4/1.8]">
               <Link href={"/"}>
                 <Image
                   src={logo?.src}
                   alt={logo?.alt}
                   fill
-                  className="object-contain"
+                  className="object-contain md:-ml-10"
                 />
               </Link>
             </div>
@@ -172,7 +172,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
           <Link href={"/terms-condition"} className="flex gap-3">
             Terms & Conditions <span className="hidden lg:block">|</span>
           </Link>
-          <Link href={"/refund-policy"}>Refund Policy</Link>
+          <Link href={"/refund-policy"}>Cancellation & Refund Policy</Link>
         </div>
       </div>
 

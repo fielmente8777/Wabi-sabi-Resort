@@ -116,7 +116,7 @@ const RoomsAccomodationData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -178,7 +178,7 @@ const RoomsAccomodationData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -248,7 +248,7 @@ const RoomsAccomodationData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -309,7 +309,7 @@ const RoomsAccomodationData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -371,7 +371,7 @@ const RoomsAccomodationData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -442,7 +442,7 @@ const RoomsAccomodationData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
 

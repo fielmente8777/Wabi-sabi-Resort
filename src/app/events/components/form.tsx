@@ -102,7 +102,7 @@ function Form() {
               <input
                 type="email"
                 required
-                placeholder="Your Email"
+                placeholder="Your Email*"
                 className="w-full bg-transparent rounded-sm outline-none py-3 placeholder:text-secondary text-secondary"
                 value={userEmail}
                 onChange={(e) => {
@@ -131,7 +131,7 @@ function Form() {
               <input
                 type="text"
                 required
-                placeholder="Select Service"
+                placeholder="Service"
                 className="w-full bg-transparent rounded-sm outline-none py-3 placeholder:text-secondary text-secondary"
                 value={service}
                 onChange={(e) => { setService(e.target.value) }}
@@ -157,11 +157,15 @@ function Form() {
             </div>
           </div>
 
-          <div>
-            <button className="bg-secondary border border-secondary px-6 py-2 rounded-sm text-md font-medium uppercase hover:bg-transparent duration-300 hover:text-white active:scale-90">
-              Submit
+          {formRes ? (
+            <button className="border  text-center justify-center self-center border-secondary bg-secondary text-md px-8 py-2 text-primary font-semibold rounded-sm hover:bg-transparent hover:text-secondary duration-300 active:scale-75 hover:scale-105">
+              Loading.....
             </button>
-          </div>
+          ) : (
+            <button className="border text-center justify-center self-center border-secondary bg-secondary text-md px-8 py-2 text-primary font-semibold rounded-sm hover:bg-transparent hover:text-secondary duration-300 active:scale-75 hover:scale-105">
+              SUBMIT
+            </button>
+          )}
         </form>
       </div>
     </div>

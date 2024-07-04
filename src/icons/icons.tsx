@@ -42,7 +42,7 @@ export const FillMail = ({
   return (
     <svg
       width={width}
-      height="26"
+      height="18"
       viewBox="0 0 33 26"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"

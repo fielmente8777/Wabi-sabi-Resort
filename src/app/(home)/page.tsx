@@ -134,7 +134,7 @@ const RoomsAccomodationData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
     {
@@ -200,7 +200,7 @@ const RoomsAccomodationData = {
 
       link: {
         label: "Book now",
-        href: "/",
+        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
   ],
@@ -228,7 +228,7 @@ const EventsData = {
       "At Wabi-Sabi, we offer a diverse range of activities designed to suit all ages and interests. Enjoy roller skating along our scenic pathways, explore the beautiful surroundings with guided nature walks, or engage in outdoor games on our expansive lawns. Participate in creative workshops such as painting, crafting, and photography, or relax with wellness programs including yoga sessions and guided meditation. Discover the perfect activity to make your visit unforgettable.",
     link: {
       label: "Book Now",
-      href: "/",
+      href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
     },
   },
 
