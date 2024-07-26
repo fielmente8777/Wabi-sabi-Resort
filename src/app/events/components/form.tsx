@@ -1,5 +1,6 @@
 "use client"
 import {
+  FillCalendar,
   FillFoodService,
   FillLocation,
   FillMail,
@@ -111,7 +112,7 @@ function Form() {
               />
             </div>
             <div className="flex items-center gap-2 border border-secondary w-full px-3">
-              <FillLocation />
+              <FillCalendar />
               <input
                 type="text"
                 required
