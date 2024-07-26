@@ -40,6 +40,7 @@ import GalleryBackground from "../../../public/images/GalleryBackground_19_11zon
 import { CircleLeftArrow, CircleRightArrow, RightArrow } from "@/icons/icons";
 import Link from "next/link";
 import GallerySlider from "./components/GallerySlider";
+import Image from "next/image";
 
 const BannerData = {
   title: "OUR GALLERY",
@@ -148,15 +149,18 @@ function gallery() {
         {/* </div>
         ))} */}
         {/* desktop view */}
-        <div className="lg:grid grid-cols-5 auto-rows-[224px] grid-flow-row gap-3 hidden">
+        <div className="lg:grid grid-cols-5 auto-rows-[224px] grid-flow-row gap-[.55rem] hidden">
           {GalleryData2.map((item, index) => (
             <div
               key={index}
-              className={`${item.className} overflow-hidden hover:shadow-3xl shadow-2xl hover:-translate-y-1 hover:shadow-gray-600 duration-500 transition ease-in-out`}
+              className={`${item.className} overflow-hidden hover:shadow-3xl shadow-2xl hover:-translate-y-1 hover:shadow-gray-600 duration-500 transition ease-in-out
+                relative `}
             >
-              <div
-                className="bg-cover bg-no-repeat bg-current w-full h-full object-cover hover:scale-110 duration-1000 transition ease-in-out"
-                style={{ backgroundImage: `url(${item.url})` }}
+              <Image
+                src={item.url}
+                alt="view"
+                fill
+                className="w-full h-full object-cover hover:scale-110 duration-1000 transition ease-in-out"
               />
             </div>
           ))}
