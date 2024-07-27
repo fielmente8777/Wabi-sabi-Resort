@@ -50,6 +50,17 @@ const BannerData = {
   },
 };
 
+const gridPattern = [
+  "col-span-2 row-span-2",
+  "col-span-1 row-span-2",
+  "col-span-2 row-span-2",
+  "col-span-3 row-span-3 -me-[5.3rem]",
+  "col-span-2 row-span-2 ms-[5.3rem]",
+  "col-span-2 row-span-1 ms-[5.3rem]",
+  "col-span-2 row-span-2",
+  "col-span-3 row-span-2",
+];
+
 // const GalleryData = [
 //   {
 //     title: "Room Views",
@@ -149,18 +160,20 @@ function gallery() {
         {/* </div>
         ))} */}
         {/* desktop view */}
+
         <div className="lg:grid grid-cols-5 auto-rows-[224px] grid-flow-row gap-[.55rem] hidden">
-          {GalleryData2.map((item, index) => (
+          {GalleryData2.map((src, index) => (
             <div
               key={index}
-              className={`${item.className} overflow-hidden hover:shadow-3xl shadow-2xl hover:-translate-y-1 hover:shadow-gray-600 duration-500 transition ease-in-out
-                relative `}
+              className={`${
+                gridPattern[index % gridPattern.length]
+              } overflow-hidden hover:border-4 border-white hover:shadow-3xl shadow-2xl hover:-translate-y-1 hover:shadow-gray-600 duration-1000 transition ease-in-out relative aspect-auto`}
             >
               <Image
-                src={item.url}
+                src={src}
                 alt="view"
                 fill
-                className="w-full h-full object-cover hover:scale-110 duration-1000 transition ease-in-out"
+                className="w-full h-full object-cover hover:scale-110 duration-1000 transition ease-linear"
               />
             </div>
           ))}
@@ -184,106 +197,29 @@ function gallery() {
 
 export default gallery;
 
-interface Gallery2Props {
-  url: string;
-  className?: string;
-}
-
-export const GalleryData2: Gallery2Props[] = [
-  {
-    url: "/images/gallery/1.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/2.png",
-    className: "col-span-1 row-span-2",
-  },
-  {
-    url: "/images/gallery/3.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/4.png",
-    className: "col-span-3 row-span-3 -me-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/5.png",
-    className: "col-span-2 row-span-2 ms-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/6.png",
-    className: "col-span-2 row-span-1 ms-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/7.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/8.png",
-    className: "col-span-3 row-span-2",
-  },
-  {
-    url: "/images/gallery/1.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/2.png",
-    className: "col-span-1 row-span-2",
-  },
-  {
-    url: "/images/gallery/3.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/4.png",
-    className: "col-span-3 row-span-3 -me-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/5.png",
-    className: "col-span-2 row-span-2 ms-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/6.png",
-    className: "col-span-2 row-span-1 ms-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/7.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/8.png",
-    className: "col-span-3 row-span-2",
-  },
-  {
-    url: "/images/gallery/1.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/2.png",
-    className: "col-span-1 row-span-2",
-  },
-  {
-    url: "/images/gallery/3.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/4.png",
-    className: "col-span-3 row-span-3 -me-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/5.png",
-    className: "col-span-2 row-span-2 ms-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/6.png",
-    className: "col-span-2 row-span-1 ms-[5.3rem]",
-  },
-  {
-    url: "/images/gallery/7.png",
-    className: "col-span-2 row-span-2",
-  },
-  {
-    url: "/images/gallery/8.png",
-    className: "col-span-3 row-span-2",
-  },
+export const GalleryData2: string[] = [
+  "/images/gallery/1.png",
+  "/images/gallery/2.png",
+  "/images/gallery/3.png",
+  "/images/gallery/4.png",
+  "/images/gallery/5.png",
+  "/images/gallery/6.png",
+  "/images/gallery/7.png",
+  "/images/gallery/8.png",
+  "/images/gallery/1.png",
+  "/images/gallery/2.png",
+  "/images/gallery/3.png",
+  "/images/gallery/4.png",
+  "/images/gallery/5.png",
+  "/images/gallery/6.png",
+  "/images/gallery/7.png",
+  "/images/gallery/8.png",
+  "/images/gallery/1.png",
+  "/images/gallery/2.png",
+  "/images/gallery/3.png",
+  "/images/gallery/4.png",
+  "/images/gallery/5.png",
+  "/images/gallery/6.png",
+  "/images/gallery/7.png",
+  "/images/gallery/8.png",
 ];
