@@ -59,30 +59,30 @@ const gridPattern = [
 ];
 
 const gDatas = [
-  { src: "/images/gallery/1.png" },
-  { src: "/images/gallery/2.png" },
-  { src: "/images/gallery/3.png" },
-  { src: "/images/gallery/4.png" },
-  { src: "/images/gallery/5.png" },
-  { src: "/images/gallery/6.png" },
-  { src: "/images/gallery/7.png" },
-  { src: "/images/gallery/8.png" },
-  { src: "/images/gallery/1.png" },
-  { src: "/images/gallery/2.png" },
-  { src: "/images/gallery/3.png" },
-  { src: "/images/gallery/4.png" },
-  { src: "/images/gallery/5.png" },
-  { src: "/images/gallery/6.png" },
-  { src: "/images/gallery/7.png" },
-  { src: "/images/gallery/8.png" },
-  { src: "/images/gallery/1.png" },
-  { src: "/images/gallery/2.png" },
-  { src: "/images/gallery/3.png" },
-  { src: "/images/gallery/4.png" },
-  { src: "/images/gallery/5.png" },
-  { src: "/images/gallery/6.png" },
-  { src: "/images/gallery/7.png" },
-  { src: "/images/gallery/8.png" },
+  { src: Galler1 },
+  { src: Galler2 },
+  { src: Galler3 },
+  { src: Galler4 },
+  { src: OutsideView1 },
+  { src: OutsideView2 },
+  { src: OutsideView3 },
+  { src: OutsideView4 },
+  { src: Room1 },
+  { src: Room2 },
+  { src: Room3 },
+  { src: Room4 },
+  { src: Room5 },
+  { src: Room6 },
+  { src: Room7 },
+  { src: Room8 },
+  { src: Room9 },
+  { src: Room10 },
+  { src: Room11 },
+  { src: Room12 },
+  { src: rest1 },
+  { src: rest2 },
+  { src: rest3 },
+  { src: rest4 },
 ];
 
 function gallery() {
@@ -97,9 +97,8 @@ function gallery() {
           {gDatas.map((src, index) => (
             <div
               key={index}
-              className={`${
-                gridPattern[index % gridPattern.length]
-              } overflow-hidden hover:border-4 border-white hover:shadow-3xl shadow-2xl hover:-translate-y-1 hover:shadow-gray-600 duration-1000 transition ease-in-out relative aspect-auto`}
+              className={`${gridPattern[index % gridPattern.length]
+                } overflow-hidden hover:border-4 border-white hover:shadow-3xl shadow-2xl hover:-translate-y-1 hover:shadow-gray-600 duration-1000 transition ease-in-out relative aspect-auto`}
             >
               <Image
                 src={src.src}
