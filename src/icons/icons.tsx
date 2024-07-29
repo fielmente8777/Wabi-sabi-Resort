@@ -118,19 +118,10 @@ export const FillMessage = () => {
 
 export const RightArrow = () => {
   return (
-    <svg
-      width="55"
-      height="53"
-      viewBox="0 0 48 46"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <rect width="48" height="46" fill="#063333" />
-      <path
-        d="M37.7071 23.7071C38.0976 23.3166 38.0976 22.6834 37.7071 22.2929L31.3431 15.9289C30.9526 15.5384 30.3195 15.5384 29.9289 15.9289C29.5384 16.3195 29.5384 16.9526 29.9289 17.3431L35.5858 23L29.9289 28.6569C29.5384 29.0474 29.5384 29.6805 29.9289 30.0711C30.3195 30.4616 30.9526 30.4616 31.3431 30.0711L37.7071 23.7071ZM11 24H37V22H11V24Z"
-        fill="white"
-      />
+    <svg width="48" height="47" viewBox="0 0 48 47" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect y="0.238281" width="48" height="46" fill="white" />
     </svg>
+
   );
 };
 
