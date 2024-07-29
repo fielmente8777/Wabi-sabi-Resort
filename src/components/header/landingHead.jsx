@@ -1,7 +1,7 @@
 import { FillMail, FillPhone } from "@/icons/icons"
 import Image from "next/image"
 import Link from "next/link"
-import { FaMailBulk } from "react-icons/fa"
+// import { FaMailBulk } from "react-icons/fa"
 
 const landingHead = ({ img, Alt, phone }) => {
     return (

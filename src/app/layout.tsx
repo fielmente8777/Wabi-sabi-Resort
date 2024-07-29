@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "./globals.css";
+import "./globals.scss";
 import Header from "@/components/header/header";
 import WabiSabiLogo from "../../public/images/WabiSabiLogo.png";
 import WabiSabiLogoFooter from "../../public/images/4 1.png";

@@ -7,9 +7,8 @@ import "swiper/css/navigation";
 
 import Image from "next/image";
 import { Autoplay, Navigation } from "swiper/modules";
-import { GalleryData2 } from "../page";
 
-const GallerySlider: React.FC = () => {
+const GallerySlider: React.FC<{ gDatas: { src: string }[] }> = ({ gDatas }) => {
   return (
     <div className="lg:hidden block gallery_slider">
       <Swiper
@@ -22,13 +21,12 @@ const GallerySlider: React.FC = () => {
         speed={1000}
         loop
         modules={[Autoplay, Navigation]}
-        
         className="mySwiper"
       >
-        {GalleryData2.map((item, index) => (
+        {gDatas.map((item, index) => (
           <SwiperSlide key={index}>
             <div className="relative w-full aspect-[4/3.5]">
-              <Image src={item} alt="image" fill className="object-cover" />
+              <Image src={item.src} alt="image" fill className="object-cover" />
             </div>
           </SwiperSlide>
         ))}
