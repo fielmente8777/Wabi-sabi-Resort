@@ -22,3 +22,11 @@ body::-webkit-scrollbar {
 textarea::-webkit-scrollbar {
   display: none;
 }
+
+.gallery_slider .swiper-button-prev, .gallery_slider .swiper-button-next {
+  color: white;
+  /* width: 40px;
+  height: 40px;
+  padding: 10px; */
+}
+

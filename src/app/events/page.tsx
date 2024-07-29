@@ -9,7 +9,7 @@ import ServiceImg1 from "../../../public/images/ServiceImg1.png";
 import ServiceImg2 from "../../../public/images/ServiceImg2.png";
 import ServiceImg3 from "../../../public/images/ServiceImg3.png";
 import ServiceImg4 from "../../../public/images/Corporate.png";
-import ServiceImg5 from "../../../public/images/datenight.png"
+import ServiceImg5 from "../../../public/images/datenight.png";
 import Ourservices from "./components/ourservices";
 import Aboutus from "../(home)/components/aboutus";
 import Fairytale from "./components/fairytale";
@@ -17,9 +17,18 @@ import Wedding from "../../../public/images/Wedding.png";
 import Form from "./components/form";
 
 import AboutImg from "../../../public/images/wabisabi-aboutus.jpg";
+import {
+  Anniversary,
+  BacheloretteParty,
+  BirthdayParty,
+  CorporateEvent,
+  DateNight,
+  FarewellParty,
+} from "@/icons/icons";
+import { title } from "process";
 
 const BannerData = {
-  title: "",
+  title: "EVENTS",
   image: {
     src: EventBackground,
     alt: "event-bg-image",
@@ -28,7 +37,7 @@ const BannerData = {
 
 const AboutData = {
   sectionHeading: "Our Events",
-  title: "",
+  title: "About Our Events",
   subtitle: "In a world of hustle and bustle, where do you go to find peace?",
   para: "WabiSabi is the answer. Each is a celebration of the human experience. Every event is an opportunity to share joy and happiness with your dearest friends and family, or to see your favorite artists perform live. It’s not just a place where you can get away from the stress of life; it’s a place where you can celebrate all your best movements in joy.",
   paraTwo:
@@ -61,44 +70,73 @@ const EventsData = {
   },
 };
 
+// const OurServicesData = {
+//   items: [
+//     {
+//       title: "Birthday Party",
+//       image: {
+//         src: ServiceImg1,
+//         alt: "birhtday-party",
+//       },
+//     },
+//     {
+//       title: "Anniversary",
+//       image: {
+//         src: ServiceImg2,
+//         alt: "birhtday-party",
+//       },
+//     },
+
+//     {
+//       title: "Date Night",
+//       image: {
+//         src: ServiceImg3,
+//         alt: "birhtday-party",
+//       },
+//     },
+//     {
+//       title: "Corporate Event",
+//       image: {
+//         src: ServiceImg4,
+//         alt: "birhtday-party",
+//       },
+//     },
+
+//     {
+//       title: "Bachelorette Parties",
+//       image: {
+//         src: ServiceImg5,
+//         alt: "birhtday-party",
+//       },
+//     },
+//   ],
+// };
+
 const OurServicesData = {
   items: [
     {
+      icon: <BirthdayParty />,
       title: "Birthday Party",
-      image: {
-        src: ServiceImg1,
-        alt: "birhtday-party",
-      },
     },
     {
+      icon: <BacheloretteParty />,
+      title: "Bachelorette Party",
+    },
+    {
+      icon: <Anniversary />,
       title: "Anniversary",
-      image: {
-        src: ServiceImg2,
-        alt: "birhtday-party",
-      },
-    },
-
-    {
-      title: "Date Night",
-      image: {
-        src: ServiceImg3,
-        alt: "birhtday-party",
-      },
     },
     {
+      icon: <CorporateEvent />,
       title: "Corporate Event",
-      image: {
-        src: ServiceImg4,
-        alt: "birhtday-party",
-      },
     },
-
     {
-      title: "Bachelorette Parties",
-      image: {
-        src: ServiceImg5,
-        alt: "birhtday-party",
-      },
+      icon: <DateNight />,
+      title: "Date Night",
+    },
+    {
+      icon: <FarewellParty />,
+      title: "Farewell Party",
     },
   ],
 };
@@ -128,7 +166,7 @@ function page() {
         <Events {...EventsData} />
       </div>
 
-      <div className="md:py-12 py-6">
+      <div className="md:py-12 py-6 bg-[#FFFCF8]">
         <Ourservices {...OurServicesData} />
       </div>
 

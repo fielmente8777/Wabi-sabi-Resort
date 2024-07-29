@@ -189,6 +189,13 @@ export interface OurServicesProps {
   }[];
 }
 
+export interface OurServicesCardProps2 {
+  items: {
+    title: string;
+    icon: React.ReactNode;
+  }[];
+};
+
 // @fairytale types***
 export interface FairytaleProps {
   title: string;
