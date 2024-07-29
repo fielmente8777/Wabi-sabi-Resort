@@ -28,7 +28,7 @@ const GallerySlider: React.FC = () => {
         {GalleryData2.map((item, index) => (
           <SwiperSlide key={index}>
             <div className="relative w-full aspect-[4/3.5]">
-              <Image src={item.url} alt="image" fill className="object-cover" />
+              <Image src={item} alt="image" fill className="object-cover" />
             </div>
           </SwiperSlide>
         ))}

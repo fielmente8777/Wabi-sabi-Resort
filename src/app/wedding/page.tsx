@@ -11,15 +11,23 @@ import Engagement from "../../../public/images/11 1_6_11zon.png";
 import Tilak from "../../../public/images/2 1160819414_4_11zon.png";
 import Haldi from "../../../public/images/22 1 (1)_8_11zon.png";
 import Mehandi from "../../../public/images/1 1289507551_3_11zon.png";
-import Sangeet from "../../../public/images/11 2_7_11zon.png"
+import Sangeet from "../../../public/images/11 2_7_11zon.png";
 import Wedding from "../../../public/images/1 1289507550_2_11zon.png";
-import Reception from "../../../public/images/2 1160819415_5_11zon.png"
+import Reception from "../../../public/images/2 1160819415_5_11zon.png";
+import WeOffer from "./components/Weoffer";
 
 const BannerData = {
-  title: "",
+  title: "DESTINATION WEDDING",
   image: {
     src: WeddingBackground,
     alt: "event-bg-image",
+  },
+};
+
+const BannerDataTwo = {
+  video: {
+    src: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
+    alt: "bg-image",
   },
 };
 
@@ -248,10 +256,19 @@ function page() {
         <Events {...EventsData} />
       </div>
 
-      <div className="md:py-12 py-6">
+      {/* <div className="md:py-12 py-6">
         <WeddingEvents {...WeddingCardData} />
-      </div>
+      </div> */}
 
+      <div className="md:py-12 py-6">
+        <WeOffer />
+      </div>
+      <div className="md:py-12 py-6 px-4">
+        <div className="max-w-7xl mx-auto">
+        <Banner {...BannerDataTwo} />
+
+        </div>
+      </div>
       <div className="md:py-12 py-6 px-4">
         <Form />
       </div>
