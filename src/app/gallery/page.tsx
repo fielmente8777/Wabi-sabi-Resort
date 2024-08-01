@@ -37,7 +37,8 @@ import GalleryBackground from "../../../public/images/GalleryBackground_19_11zon
 import { CircleLeftArrow, CircleRightArrow } from "@/icons/icons";
 import Link from "next/link";
 import GallerySlider from "./components/GallerySlider";
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
+import Grid from "./components/Grid";
 
 const BannerData = {
   title: "OUR GALLERY",
@@ -58,31 +59,31 @@ const gridPattern = [
   "col-span-3 row-span-2",
 ];
 
-const gDatas = [
-  { src: Galler1 },
-  { src: Galler2 },
-  { src: Galler3 },
-  { src: Galler4 },
-  { src: OutsideView1 },
-  { src: OutsideView2 },
-  { src: OutsideView3 },
-  { src: OutsideView4 },
-  { src: Room1 },
-  { src: Room2 },
-  { src: Room3 },
-  { src: Room4 },
-  { src: Room5 },
-  { src: Room6 },
-  { src: Room7 },
-  { src: Room8 },
-  { src: Room9 },
-  { src: Room10 },
-  { src: Room11 },
-  { src: Room12 },
-  { src: rest1 },
-  { src: rest2 },
-  { src: rest3 },
-  { src: rest4 },
+const gDatas: string[] | StaticImageData[] = [
+  Galler1,
+  Galler2,
+  Galler3,
+  Galler4,
+  OutsideView1,
+  OutsideView2,
+  OutsideView3,
+  OutsideView4,
+  Room1,
+  Room2,
+  Room3,
+  Room4,
+  Room5,
+  Room6,
+  Room7,
+  Room8,
+  Room9,
+  Room10,
+  Room11,
+  Room12,
+  rest1,
+  rest2,
+  rest3,
+  rest4,
 ];
 
 function gallery() {
@@ -93,22 +94,7 @@ function gallery() {
       </div>
       <div className="max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:gap-16 gap-6 py-12">
         {/* desktop view */}
-        <div className="lg:grid grid-cols-5 auto-rows-[224px] grid-flow-row gap-[.55rem] hidden">
-          {gDatas.map((src, index) => (
-            <div
-              key={index}
-              className={`${gridPattern[index % gridPattern.length]
-                } overflow-hidden hover:border-4 border-white hover:shadow-3xl shadow-2xl hover:-translate-y-1 hover:shadow-gray-600 duration-1000 transition ease-in-out relative aspect-auto`}
-            >
-              <Image
-                src={src.src}
-                alt="view"
-                fill
-                className="w-full h-full object-cover hover:scale-110 duration-1000 transition ease-linear"
-              />
-            </div>
-          ))}
-        </div>
+        <Grid gridPattern={gridPattern} gDatas={gDatas} />
         {/* mobile view */}
         <GallerySlider gDatas={gDatas} />
         <div className="lg:flex justify-center items-center lg:-mt-10 hidden">

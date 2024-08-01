@@ -63,3 +63,16 @@ textarea::-webkit-scrollbar {
     height: .5rem;
   }
 }
+.show{
+  display: none;
+}
+
+.image-container:hover{
+  .show{
+    display: block;
+  }
+}
+.nav{
+  @apply list-disc list-inside;
+  
+}
