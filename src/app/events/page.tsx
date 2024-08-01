@@ -36,12 +36,12 @@ const BannerData = {
 };
 
 const AboutData = {
-  sectionHeading: "Our Events",
-  title: "About Our Events",
-  subtitle: "In a world of hustle and bustle, where do you go to find peace?",
-  para: "WabiSabi is the answer. Each is a celebration of the human experience. Every event is an opportunity to share joy and happiness with your dearest friends and family, or to see your favorite artists perform live. It’s not just a place where you can get away from the stress of life; it’s a place where you can celebrate all your best movements in joy.",
+  sectionHeading: "",
+  title: "Our Events",
+  subtitle: "n a world of hustle and bustle, where do you go to find peace?",
+  para: "Wabi-Sabi Resort is the answer. Each stay is a celebration of the human experience, offering opportunities to share joy and happiness with your loved ones or see your favorite artists perform live. It's not just a getaway from life's stresses; it's a place to celebrate your best moments in joy",
   paraTwo:
-    "Every event is managed very nicely by our staff, so you can totally rely on us and we’ll make sure your day is something that will be worth remembering.",
+    "Our staff meticulously manages every event, ensuring your day is memorable and worth cherishing. Trust us to make your experience unforgettable",
   link: {
     label: "Contact Us",
     href: "/contact",
@@ -55,7 +55,7 @@ const AboutData = {
 };
 
 const EventsData = {
-  title: "End to End Celebration",
+  title: "Unforgettable Celebrations",
   subtitle:
     "The most important day of your life needs to be the best! Be it a birthday party or any traditional event, witness a heavenly experience at Wabi-Sabi. While planning an event, convenience is the first thing that comes to mind. Wabi-Sabi is nestled at a location that is close to Mumbai and Nashik, with good connectivity to the resort.",
   description:

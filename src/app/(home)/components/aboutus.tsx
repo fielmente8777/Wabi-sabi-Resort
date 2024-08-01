@@ -29,7 +29,7 @@ function Aboutus({
       <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-6 mt-8 rounded-sm overflow-hidden">
         <div
           ref={imgContainer}
-          className="relative w-full aspect-[4/2.6] overflow-hidden shadow-xl"
+          className="relative w-full  overflow-hidden shadow-xl"
         >
           <Image
             src={images[0].src}

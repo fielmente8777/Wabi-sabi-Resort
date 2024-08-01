@@ -6,6 +6,7 @@ import Image from "next/image";
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import bgImage from "../../../../public/images/q 1.png"
 
 function Events({
   title,
@@ -18,10 +19,13 @@ function Events({
   activities,
 }: EventsProps) {
   return (
-    <div className="max-w-7xl mx-auto px-4">
-      <Sectionheading title={title} subtitle={subtitle} para={para} />
+    <div className="">
+      <div className="max-w-7xl px-4 mx-auto">
+        <Sectionheading title={title} subtitle={subtitle} para={para} />
 
-      <div className="relative w-full md:aspect-[4/1.5] aspect-[4/2.5] md:mt-10 mt-6 overflow-hidden rounded-sm ">
+      </div>
+
+      <div className="px-4 max-w-7xl mx-auto relative w-full md:aspect-[4/1.5] aspect-[4/2.5] md:mt-10 mt-6 overflow-hidden rounded-sm ">
         <Image
           src={image.src}
           alt={image.alt}
@@ -30,11 +34,11 @@ function Events({
         />
       </div>
 
-      <div>
+      <div className="max-w-7xl px-4 mx-auto">
         <p className="text-center text-md mt-6">{description}</p>
       </div>
 
-      <div className="flex justify-center mt-6">
+      <div className="flex px-4 justify-center mt-6">
         <Link
           href={link.href}
           className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
@@ -43,8 +47,11 @@ function Events({
         </Link>
       </div>
 
+      <div className=" mx-auto !px-0 mt-10">
+        <Image src={bgImage} alt="bg" height={500} className="w-full" />
+      </div>
       {items && (
-        <div className="grid lg:grid-cols-3 md:grid-cols-2 gap-6 mt-10 ">
+        <div className="max-w-7xl px-4 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-6 mt-10 ">
           {items.map((item, index) => (
             <div key={index} className="w-full">
               <div className="w-full h-full">

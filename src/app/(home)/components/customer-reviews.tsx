@@ -19,6 +19,7 @@ function CustomerReviews({ title, items }: CustomerReviewsProps) {
         <Swiper
           spaceBetween={10}
           slidesPerView={1}
+          loop={true}
           speed={900}
           autoplay={{
             delay: 4000,

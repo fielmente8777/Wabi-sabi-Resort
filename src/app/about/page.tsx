@@ -30,9 +30,9 @@ const BannerDataTwo = {
 };
 
 const HistoryData = {
-  title: "A Brief History of Wabi-Sabi",
+  title: "Who We Are: Your Gateway to Unforgettable Stays!",
   subtitle:
-    "A pleasant welcoming climate, undulating majestic mountains stretching to the horizon, misty mornings with foggy clouds rolling in, the faint sun, the chirping of splendid birds, colorful butterflies and insistent chatter of lovely creatures, the powerful throb of nature is the only clock you need here. Here’s a beautiful journey into the Nature’s wonderland – covered with green pastures and protected by huge mountains with about 500+ different species of plants and trees, Wabi-Sabi Resort lies in the amidst of Serene Igatpuri.",
+    "Welcome to Wabi-Sabi Resort, where every moment is crafted to create lasting memories. Nestled in the serene beauty of Igatpuri, our resort offers a tranquil escape surrounded by majestic mountains that stretch to the horizon. Enjoy misty mornings with fog rolling in, a gentle sun, and the melodious chirping of splendid birds. Discover colourful butterflies and the delightful chatter of nature's creatures, where the only clock you need is the rhythm of the natural world. Embark on a beautiful journey into nature's wonderland, featuring lush green pastures and towering mountains. Wabi-Sabi Resort is home to over 500 species of plants and trees, creating a haven of peace and natural beauty. Come and immerse yourself in the tranquil embrace of Igatpuri's stunning landscape at Wabi-Sabi Resort.",
 
   image: {
     src: WabiSabi,

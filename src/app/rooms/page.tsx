@@ -60,7 +60,7 @@ const RoomsAccomodationData = {
     {
       title: "King Room",
       subtitle:
-        "Escape to luxury with our King Rooms at Wabi-Sabi Resort. Experience unparalleled comfort and sophistication with lavish furnishings, an ensuite bathroom, and a private balcony showcasing stunning views. Embrace indulgence and relaxation in every moment of your stay with us.",
+        "Escape to luxury in our King Rooms at Wabi-Sabi Resort. Experience unparalleled comfort and sophistication with lavish furnishings, an ensuite bathroom, and a private balcony offering stunning views. Indulge in relaxation at every moment of your stay with us",
       accomodation: [
         {
           icon: <FoodService />,
@@ -122,7 +122,7 @@ const RoomsAccomodationData = {
     {
       title: "Premium Suite",
       subtitle:
-        "Take a splash into the infinity pool right as you walk out of your room. Premium Suites have spacious living and bedroom space with full height glass windows and doors and three- side nature view. These suites have custom-made furniture, created for total comfort, handpicked flooring and matte finished sanitaryware that makes the entire space opulently cozy styling them for a delightful experience.",
+        "Step into luxury with a splash in our infinity pool, just outside your room. Our Premium Suites offer spacious living and bedroom areas with full-height glass windows and doors, providing breathtaking three-sided nature views. Enjoy custom-made furniture designed for total comfort, handpicked flooring, and matte-finished sanitaryware, creating an opulently cozy and delightful experience",
       accomodation: [
         {
           icon: <FoodService />,
@@ -184,7 +184,7 @@ const RoomsAccomodationData = {
     {
       title: "Superior Suite",
       subtitle:
-        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have a great sit-out area with a fully air-conditioned bedroom and humongous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
+        "Elevated for a panoramic view, our Superior Suites offer a delightful sit-out area, a fully air-conditioned bedroom, and an expansive private balcony with stunning views of the dam and surrounding natural beauty. Here, luxury and lifestyle are redefined to provide an exceptional experience",
       accomodation: [
         {
           icon: <FoodService />,
@@ -253,7 +253,7 @@ const RoomsAccomodationData = {
     },
     {
       title: "Royal Suite",
-      subtitle: "Indulge in the pinnacle of opulence with our Royal Suites at Wabi-Sabi Resort. With every detail meticulously crafted to perfection, including a luxurious ensuite bathroom, your stay in our Royal Suites promises a truly unforgettable experience of luxury and indulgence.",
+      subtitle: "Indulge in the pinnacle of opulence with our Royal Suites at Wabi-Sabi Resort. Every detail is meticulously crafted to perfection, including a luxurious ensuite bathroom. Your stay in our Royal Suites promises an unforgettable experience of luxury and indulgence",
       accomodation: [
         {
           icon: <FoodService />,
@@ -315,7 +315,7 @@ const RoomsAccomodationData = {
     {
       title: "Swiss AC Tents",
       subtitle:
-        "Enjoy a truly unique experience by staying in our beautifully crafted Swiss tents at Wabi-Sabi Resort. Each tent is meticulously designed, featuring an attached washroom and a balcony sit-out with a breathtaking view of the surrounding mountains. Relax in nature’s embrace and experience the perfect combination of Swiss Tent and natural beauty.",
+        "Enjoy a unique experience in our beautifully crafted Swiss tents at Wabi-Sabi Resort. Each tent is meticulously designed, featuring an attached washroom and a balcony with breathtaking mountain views. Relax in nature’s embrace and experience the perfect blend of comfort and natural beauty",
       accomodation: [
         {
           icon: <FoodService />,
@@ -377,7 +377,7 @@ const RoomsAccomodationData = {
     {
       title: "Yama Villa",
       subtitle:
-        "For agroup of friends and family, our 4BHK Villa has everything covered for an exclusive and memorable vacation. To compliment the environment, we have full height glass windows, airconditioned cozy and well equipped Villa Suites. Splash into the private jacuzzi pool and enjoy dinner at the private sit-out in the Nature’s paradise.",
+        "For a group of friends or family, our 4BHK Villa offers everything for an exclusive and memorable vacation. The villa features full-height glass windows and air-conditioned, well-equipped suites. Enjoy a splash in the private jacuzzi pool and dine in your private sit-out, surrounded by nature's paradise",
       accomodation: [
         {
           icon: <FoodService />,

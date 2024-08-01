@@ -9,6 +9,8 @@ import facebook from "../../../public/images/facebook.png";
 import instagram from "../../../public/images/instagram.png";
 import tripadvisor from "../../../public/images/tripadvisor.png";
 
+import { FaArrowRightLong } from "react-icons/fa6";
+
 function Footer({ logo, description, getInTouch }: FooterProps) {
 
 
@@ -107,8 +109,8 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 className="w-full px-3 outline-none bg-transparent placeholder:text-primary"
                 placeholder="Your Email Address*"
               />
-              <div onClick={handleNewsletter} className="cursor-pointer">
-                <RightArrow />
+              <div onClick={handleNewsletter} className="cursor-pointer px-2 py-2  bg-[#063333] hover:bg-[#D1BA97] border border-[#D1BA97]  hover:border-[#063333]">
+                <FaArrowRightLong size={30} className="hover:text-[#063333] text-[#D1BA97]" />
               </div>
             </div>
 
@@ -162,7 +164,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
             </p>
           </div>
           <Link href={"https://www.eazotel.com"} target="_blank">
-            Developed By Eazotel.com
+            Developed By Eazotel
           </Link>
         </div>
         <div className="flex lg:flex-row flex-col justify-center items-center gap-4 lg:items-center text-sm lg:order-2 order-1">
