@@ -1,10 +1,12 @@
 "use client";
-
+import dynamic from "next/dynamic";
 import Image from "next/image";
 import React from "react";
 import type { BannerProps } from "@/@types/types";
-import { motion } from "framer-motion";
-import ReactPlayer from "react-player/youtube";
+// import { motion } from "framer-motion";
+// import ReactPlayer from "react-player/youtube";
+
+const ReactPlayer = dynamic(() => import("react-player"), { ssr: false });
 
 export default function Banner({ title, image, video }: BannerProps) {
   const url = typeof video?.src === "string" ? video.src : undefined;
@@ -42,7 +44,7 @@ export default function Banner({ title, image, video }: BannerProps) {
             loop={true}
             controls={true}
             muted={true}
-            Autoplay={true}
+            autoplay={true}
           />
         </div>
       )}

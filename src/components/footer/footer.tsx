@@ -107,7 +107,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 className="w-full px-3 outline-none bg-transparent placeholder:text-primary"
                 placeholder="Your Email Address*"
               />
-              <div onClick={handleNewsletter} className="cursor-pointer">
+              <div onClick={handleNewsletter} className="cursor-pointer py-[.03rem]">
                 <RightArrow />
               </div>
             </div>
