@@ -58,9 +58,16 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
 
   return (
     <section
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#D1BA97] bg-opacity-75 transition duration-1000 ease"
+      className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#29422C] bg-opacity-75 transition duration-1000 ease py-5"
       onClick={() => setShowModal(false)}
     >
+      <button
+        onClick={() => setShowModal(false)}
+        className="inline-flex items-center justify-center px-4 py-4 text-white bg-[#D5D5D5]/70 hover:bg-[#D5D5D5] rounded-lg mb-3"
+      >
+        <CloseIcon />
+      </button>
+
       <div
         className="relative w-full max-w-3xl aspect-[4/3.5] image-container"
         onClick={(e) => e.stopPropagation()}
@@ -77,7 +84,9 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
             className="w-full h-full cursor-pointer show flex items-end justify-end"
             onClick={toggleFullscreen}
           >
-            <div className="p-7 hover:bg-[#D1BA97] bg-[#D1BA97]/40 w-max">{isFullscreen ? <ZoomOutIcon /> : <ZoomInIcon />}</div>
+            <div className="p-7 hover:bg-[#D1BA97] bg-[#D1BA97]/60 w-max rounded-br-[3rem]">
+              {isFullscreen ? <ZoomOutIcon /> : <ZoomInIcon />}
+            </div>
           </div>
         </div>
       </div>
@@ -86,3 +95,30 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
 };
 
 export default FullScreenImageViewPopUP;
+
+export const CloseIcon = () => {
+  return (
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M18 6L6 18"
+        stroke="green"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M6 6L18 18"
+        stroke="green"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+};

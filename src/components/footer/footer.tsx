@@ -109,10 +109,13 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 className="w-full px-3 outline-none bg-transparent placeholder:text-primary"
                 placeholder="Your Email Address*"
               />
-              <div onClick={handleNewsletter} className="cursor-pointer px-2 py-2  bg-[#063333] hover:bg-[#D1BA97] border border-[#D1BA97]  hover:border-[#063333]">
-                <FaArrowRightLong size={30} className="hover:text-[#063333] text-[#D1BA97]" />
+              {/* <div onClick={handleNewsletter} className="cursor-pointer px-2 py-2  bg-[#063333] hover:bg-[#D1BA97] border border-[#D1BA97]  hover:border-[#063333]">
+                <FaArrowRightLong size={30} className="hover:text-[#063333] text-[#D1BA97]" /> */}
+              <div onClick={handleNewsletter} className="cursor-pointer py-[.03rem]">
+                <RightArrow />
               </div>
             </div>
+
 
             <div className="flex justify-start gap-3 items-center">
               <Link

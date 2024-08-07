@@ -7,8 +7,19 @@ import "swiper/css/navigation";
 
 import Image, { StaticImageData } from "next/image";
 import { Autoplay, Navigation } from "swiper/modules";
+import { useState } from "react";
+import FullScreenImageViewPopUP from "./FullScreenImageViewPopUP";
 
 const GallerySlider: React.FC<{gDatas: string[] | StaticImageData[]}> = ({ gDatas }) => {
+
+  const [showModal, setShowModal] = useState(false);
+  const [selectedImage, setSelectedImage] = useState<string | StaticImageData | null>(null);
+
+  const handleImageClick = (src: string | StaticImageData) => {
+    setSelectedImage(src);
+    setShowModal(true);
+  };
+  
   return (
     <div className="lg:hidden block gallery_slider">
       <Swiper
@@ -26,11 +37,14 @@ const GallerySlider: React.FC<{gDatas: string[] | StaticImageData[]}> = ({ gData
         {gDatas.map((item: any, index: any) => (
           <SwiperSlide key={index}>
             <div className="relative w-full aspect-[4/3.5]">
-              <Image src={item} alt="image" fill className="object-cover" />
+              <Image src={item} alt="image" fill className="object-cover" onClick={() => handleImageClick(item)} />
             </div>
           </SwiperSlide>
         ))}
       </Swiper>
+      {showModal && selectedImage && (
+        <FullScreenImageViewPopUP setShowModal={setShowModal} src={selectedImage} showModal={showModal} />
+      )}
     </div>
   );
 };
