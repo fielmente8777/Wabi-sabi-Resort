@@ -3,7 +3,8 @@ import React from "react";
 
 function Makeroomforadventure() {
   return (
-    <div className="max-w-5xl mx-auto bg-primary p-4 md:p-10 rounded-sm">
+    <div className="max-w-5xl mx-auto max-md:px-4">
+      <div className="bg-primary p-4 md:p-10 rounded-sm ">
       <div className="grid lg:grid-cols-6 gap-6 items-center py-4">
         <div className="md:col-span-4 flex flex-col gap-6">
           <h2 className="text-secondary md:text-start text-center text-3xl font-bold">
@@ -25,6 +26,7 @@ function Makeroomforadventure() {
             Book Now
           </Link>
         </div>
+      </div>
       </div>
     </div>
   );
