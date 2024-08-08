@@ -5,7 +5,7 @@ function Makeroomforadventure() {
   return (
     <div className="max-w-5xl mx-auto bg-primary p-4 md:p-10 rounded-sm">
       <div className="grid lg:grid-cols-6 gap-6 items-center py-4">
-        <div className="md:col-span-4 flex flex-col gap-2">
+        <div className="md:col-span-4 flex flex-col gap-6">
           <h2 className="text-secondary md:text-start text-center text-3xl font-bold">
             Make room for adventure.
           </h2>
