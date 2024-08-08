@@ -14,7 +14,7 @@ function Makeroomforadventure() {
             discoveries and experiences with Wabi Sabi.
           </p>
         </div>
-        <div className="flex justify-center mt-4 md:col-span-2">
+        <div className="flex justify-center lg:justify-end mt-4 md:col-span-2">
           <Link
             // href={link.href}
             href={"https://live.ipms247.com/booking/book-rooms-wabisabiresort"}
