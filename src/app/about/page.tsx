@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const BannerData = {
-  title: "About Wabi-Sabi",
+  // title: "About Wabi-Sabi",
   image: {
     src: AboutBackground,
     alt: "event-bg-image",
