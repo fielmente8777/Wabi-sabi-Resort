@@ -17,6 +17,7 @@ function Events({
   link,
   items,
   activities,
+  bgImg
 }: EventsProps) {
   return (
     <div className="">
@@ -47,9 +48,9 @@ function Events({
         </Link>
       </div>
 
-      <div className=" mx-auto !px-0 mt-10">
-        <Image src={bgImage} alt="bg" height={500} className="w-full" />
-      </div>
+      {bgImg && <div className="max-w-[1700px] mx-auto !px-0 mt-10 relative aspect-[17/9]">
+        <Image src={bgImage} alt="bg" fill className="object-cover" />
+      </div> }
       {items && (
         <div className="max-w-7xl px-4 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-6 mt-10 ">
           {items.map((item, index) => (

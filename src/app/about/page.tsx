@@ -6,12 +6,13 @@ import AboutBackground from "../../../public/images/AboutBackground_9_11zon.png"
 import Makeroomforadventure from "../(home)/components/makeroomforadventure";
 import Img from "../../../public/images/HomeBanner.png";
 import { Metadata } from "next";
-
-
+import ReachUs from "./components/ReachUs";
+import { AirIcon, RoadIcon, TrainIcon } from "@/icons/icons";
 
 export const metadata: Metadata = {
   title: "About us - Wabi Sabi Resorts",
-  description: "Wabi Sabi Resorts is the luxury resort near Mumbai Nashik Highway. Enjoy and thrill your life with us amazing experince with amazing view.",
+  description:
+    "Wabi Sabi Resorts is the luxury resort near Mumbai Nashik Highway. Enjoy and thrill your life with us amazing experince with amazing view.",
 };
 
 const BannerData = {
@@ -50,6 +51,32 @@ const HistoryData = {
   },
 };
 
+const ReachUsData = {
+  title: "How to reach us?",
+  items: [
+    {
+      icon: <AirIcon />,
+      title:"Air",
+      description:
+        "The nearest airport is Chhatrapati Shivaji International Airport in Mumbai, about 120 km away. From the airport, you can hire a taxi or take a bus to reach Igatpuri.",
+    },
+
+    {
+      icon: <RoadIcon />,
+      title:"Road",
+      description:
+        "Igatpuri is well-connected by road & can be easily reached by car from major cities like Mumbai (approx. 120 km) & Nashik (approx. 45 km). The drive offers scenic views & is a convenient option for travelers.",
+    },
+
+    {
+      icon: <TrainIcon />,
+      title:"Train",
+      description:
+        "Igatpuri has its own railway station, which is well-connected to Mumbai & other major cities. Regular trains run to & from Igatpuri, making it a comfortable and scenic journey.",
+    },
+  ],
+};
+
 function page() {
   return (
     <section>
@@ -59,6 +86,9 @@ function page() {
 
       <div className="py-12">
         <Historyofwabisabi {...HistoryData} />
+      </div>
+      <div className="py-12 bg-[#FFFCF8] mb-14">
+        <ReachUs {...ReachUsData} />
       </div>
 
       <div className="max-w-[1600px] mx-auto">

@@ -12,12 +12,12 @@ function Sectionheading({
   return (
     <div className="flex flex-col gap-3">
       {title && (
-        <h2 className="text-3xl text-center text-primary font-semibold">
+        <h2 className="lg:text-3xl text-2xl text-center text-primary font-semibold">
           {title}
         </h2>
       )}
 
-      {subtitle && <p className="text-center text-md">{subtitle}</p>}
+      {subtitle && <p className="text-center text-md mt-6">{subtitle}</p>}
       {para && <p className="text-center text-md">{para}</p>}
     </div>
   );

@@ -7,6 +7,8 @@ import React from "react";
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
+import { BtnNext, BtnPrev } from "@/icons/icons";
+import { Autoplay, Navigation } from "swiper/modules";
 
 function Nearby({ items, title }: NearbyPlacesProps) {
   return (
@@ -16,7 +18,13 @@ function Nearby({ items, title }: NearbyPlacesProps) {
         <Swiper
           spaceBetween={10}
           slidesPerView={1}
+          autoplay={{ delay: 2000, disableOnInteraction: false }}
           speed={900}
+          loop={true}
+          navigation={{
+            nextEl: ".Nearby-button-next",
+            prevEl: ".Nearby-button-prev",
+          }}
           breakpoints={{
             1024: {
               slidesPerView: 4,
@@ -28,6 +36,7 @@ function Nearby({ items, title }: NearbyPlacesProps) {
               spaceBetween: 10,
             },
           }}
+          modules={[Navigation,Autoplay]}
           className="w-full"
         >
           {items.map((item, index) => {
@@ -56,6 +65,14 @@ function Nearby({ items, title }: NearbyPlacesProps) {
             );
           })}
         </Swiper>
+        <div className="flex justify-center gap-3 lg:mt-10 mt-6">
+          <button className="Nearby-button-prev">
+            <BtnPrev />
+          </button>
+          <button className="Nearby-button-next">
+            <BtnNext />{" "}
+          </button>
+        </div>
       </div>
     </div>
   );

@@ -27,11 +27,12 @@ function Roomscard({
           autoplay={{
             delay: 2000,
           }}
+          speed={1000}
           pagination={{
             el: "#bullets-Portfolio",
           }}
           slidesPerView={1}
-          spaceBetween={20}
+          spaceBetween={0}
           navigation={{
             prevEl: ".prev-btn",
             nextEl: ".next-btn",
@@ -58,12 +59,12 @@ function Roomscard({
       </div>
 
       <div
-        className={`flex flex-col gap-6 px-6 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
+        className={`flex flex-col gap-6 lg:px-10 lg:py-12 px-3 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
           }`}
       >
         <h2 className="text-3xl font-semibold text-[#29422C]">{title}</h2>
 
-        <p className="text-md text-[#063333]">{subtitle}</p>
+        <p className="text-md text-[#063333] text-justify">{subtitle}</p>
 
         <div className="grid md:grid-cols-9 grid-cols-5 gap-6 border-y border-y-primary px-3 py-5">
           {accomodation.map(

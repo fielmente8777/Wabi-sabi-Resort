@@ -5,6 +5,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import { HotelFacilitiesProps } from "@/@types/types";
 import Sectionheading from "@/components/sectionheading/sectionheading";
+import { Autoplay } from "swiper/modules";
 
 function Hotelfacilities({ title, items }: HotelFacilitiesProps) {
   return (
@@ -15,13 +16,21 @@ function Hotelfacilities({ title, items }: HotelFacilitiesProps) {
         {items.map((item, index) => (
           <div className="flex flex-col items-center gap-6" key={index}>
             <div>{item.icon}</div>
-            <p className="text-md uppercase font-semibold text-[#54647B]">{item.title}</p>
+            <p className="text-md uppercase font-semibold text-[#54647B]">
+              {item.title}
+            </p>
           </div>
         ))}
       </div>
 
       <div className="mt-10 block md:hidden">
-        <Swiper spaceBetween={50} slidesPerView={2} breakpoints={{}}>
+        <Swiper
+          spaceBetween={50}
+          slidesPerView={2}
+          autoplay={{ delay: 4000, disableOnInteraction: false }}
+          modules={[Autoplay]}
+          speed={900}
+        >
           {items.map((item, index) => {
             return (
               <SwiperSlide key={index}>

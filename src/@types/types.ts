@@ -112,7 +112,7 @@ export interface EventsProps {
   subtitle?: string;
   description?: string;
   para?: string;
-
+  bgImg?:boolean;
   image: {
     src: string | StaticImageData;
     alt: string;

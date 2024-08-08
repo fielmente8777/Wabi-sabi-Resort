@@ -206,9 +206,9 @@ function Header({ links, contact, logo }: HeaderProps) {
                         <span>Weddings</span>
                       </li>
                       <li
-                        onClick={() => handleClick("corporate")}
+                        onClick={() => handleClick("corporate-visit")}
                         className={`${
-                          pathname == "/corporate" && "bg-secondary"
+                          pathname == "/corporate-visit" && "bg-secondary"
                         } flex items-center gap-2 rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:-z-10  before:absolute before:w-0 before:h-full before:top-0 before:left-0 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}
                       >
                         <GreenDot/>

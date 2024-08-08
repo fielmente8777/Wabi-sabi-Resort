@@ -16,7 +16,8 @@ import Fairytale from "./components/fairytale";
 import Wedding from "../../../public/images/Wedding.png";
 import Form from "./components/form";
 
-import AboutImg from "../../../public/images/wabisabi-aboutus.jpg";
+import AboutImg from "../../../public/images/_DSC8137.webp";
+// import AboutImg from "../../../public/images/wabisabi-aboutus.jpg";
 import {
   Anniversary,
   BacheloretteParty,
@@ -37,11 +38,11 @@ const BannerData = {
 
 const AboutData = {
   sectionHeading: "",
-  title: "Our Events",
-  subtitle: "n a world of hustle and bustle, where do you go to find peace?",
+  // title: "Our Events",
+  subtitle: "In a world of hustle and bustle, where do you go to find peace?",
   para: "Wabi-Sabi Resort is the answer. Each stay is a celebration of the human experience, offering opportunities to share joy and happiness with your loved ones or see your favorite artists perform live. It's not just a getaway from life's stresses; it's a place to celebrate your best moments in joy",
   paraTwo:
-    "Our staff meticulously manages every event, ensuring your day is memorable and worth cherishing. Trust us to make your experience unforgettable",
+    "Our staff meticulously manages every event, ensuring your day is memorable and worth cherishing. Trust us to make your experience unforgettable.",
   link: {
     label: "Contact Us",
     href: "/contact",

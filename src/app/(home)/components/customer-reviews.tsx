@@ -8,7 +8,8 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/autoplay";
 
-import { Autoplay } from "swiper/modules";
+import { Autoplay, Navigation } from "swiper/modules";
+import { BtnNext, BtnPrev } from "@/icons/icons";
 
 function CustomerReviews({ title, items }: CustomerReviewsProps) {
   return (
@@ -20,11 +21,16 @@ function CustomerReviews({ title, items }: CustomerReviewsProps) {
           spaceBetween={10}
           slidesPerView={1}
           loop={true}
-          speed={900}
+          speed={1000}
           autoplay={{
             delay: 4000,
+            disableOnInteraction: false,
           }}
-          modules={[Autoplay]}
+          modules={[Autoplay, Navigation]}
+          navigation={{
+            nextEl: ".button-next",
+            prevEl: ".button-prev",
+          }}
           // breakpoints={{
           //   1024: {
           //     slidesPerView: 4,
@@ -57,9 +63,18 @@ function CustomerReviews({ title, items }: CustomerReviewsProps) {
             );
           })}
         </Swiper>
+        <div className="flex justify-center gap-3 lg:mt-10 mt-6">
+          <button className="button-prev">
+            <BtnPrev />
+          </button>
+          <button className="button-next">
+            <BtnNext />{" "}
+          </button>
+        </div>
       </div>
     </section>
   );
 }
 
 export default CustomerReviews;
+
