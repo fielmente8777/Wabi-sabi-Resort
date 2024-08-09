@@ -64,10 +64,10 @@ function CustomerReviews({ title, items }: CustomerReviewsProps) {
           })}
         </Swiper>
         <div className="flex justify-center gap-3 lg:mt-10 mt-6">
-          <button className="button-prev">
+          <button className="button-prev active:scale-50 hover:scale-110 transition duration-700 ease-in-out">
             <BtnPrev />
           </button>
-          <button className="button-next">
+          <button className="button-next active:scale-50 hover:scale-110 transition duration-700 ease-in-out">
             <BtnNext />{" "}
           </button>
         </div>

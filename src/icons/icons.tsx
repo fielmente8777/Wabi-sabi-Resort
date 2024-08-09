@@ -1508,8 +1508,8 @@ export const BtnNext = () => {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      width="49"
-      height="49"
+      width="45"
+      height="45"
       viewBox="0 0 49 49"
       fill="none"
     >
@@ -1622,8 +1622,8 @@ export const BtnPrev = () => {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      width="49"
-      height="49"
+      width="45"
+      height="45"
       viewBox="0 0 49 49"
       fill="none"
     >
