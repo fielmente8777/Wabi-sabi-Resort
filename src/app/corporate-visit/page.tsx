@@ -1,10 +1,10 @@
 import Banner from "@/components/banner/banner";
-import BannerImg from "../../../public/images/HomeBackground_20_11zon.png";
+import BannerImg from "../../../public/images/HomeBackground_20_11zon.avif";
 import Form from "../events/components/form";
 import Sectionheading from "@/components/sectionheading/sectionheading";
 import Link from "next/link";
 import Image from "next/image";
-import addImg from "../../../public/images/Rectangle381.png";
+import addImg from "../../../public/images/Rectangle381.avif";
 import About from "./component/About";
 
 const page = () => {
@@ -48,6 +48,7 @@ const page = () => {
             fill
             className="object-cover"
             priority={true}
+            
           />
         </div>
       </section>

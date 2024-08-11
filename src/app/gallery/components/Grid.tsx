@@ -10,7 +10,9 @@ interface GridProps {
 
 const Grid: React.FC<GridProps> = ({ gridPattern, gDatas }) => {
   const [showModal, setShowModal] = useState(false);
-  const [selectedImage, setSelectedImage] = useState<string | StaticImageData | null>(null);
+  const [selectedImage, setSelectedImage] = useState<
+    string | StaticImageData | null
+  >(null);
 
   const handleImageClick = (src: string | StaticImageData) => {
     setSelectedImage(src);
@@ -30,13 +32,19 @@ const Grid: React.FC<GridProps> = ({ gridPattern, gDatas }) => {
             onClick={() => handleImageClick(src)}
             src={src}
             alt="view"
+            priority={true}
+            
             fill
             className="w-full h-full cursor-pointer object-cover hover:scale-110 duration-1000 transition ease-linear"
           />
         </div>
       ))}
       {showModal && selectedImage && (
-        <FullScreenImageViewPopUP setShowModal={setShowModal} src={selectedImage} showModal={showModal} />
+        <FullScreenImageViewPopUP
+          setShowModal={setShowModal}
+          src={selectedImage}
+          showModal={showModal}
+        />
       )}
     </div>
   );

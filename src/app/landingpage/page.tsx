@@ -1,10 +1,10 @@
 "use client"
 import Banner from "./components/Banner"
-import Haldi from "../../../public/images/22 1 (1)_8_11zon.png";
+import Haldi from "../../../public/images/22 1 (1)_8_11zon.avif";
 import Aboutus from "../(home)/components/aboutus";
 import Slider from "./components/Slider";
-import Flower from "../../../public/images/Flower_15_11zon.png"
-import Wedding from "../../../public/images/Wedding.png"
+import Flower from "../../../public/images/Flower_15_11zon.avif"
+import Wedding from "../../../public/images/Wedding.avif"
 import Contact from "./components/Contact";
 
 const page = () => {

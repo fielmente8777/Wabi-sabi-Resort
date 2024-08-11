@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.scss";
 import Header from "@/components/header/header";
-import WabiSabiLogo from "../../public/images/WabiSabiLogo.png";
-import WabiSabiLogoFooter from "../../public/images/4 1.png";
+import WabiSabiLogo from "../../public/images/WabiSabiLogo.avif";
+import WabiSabiLogoFooter from "../../public/images/4 1.avif";
 
 import Footer from "@/components/footer/footer";
 import Script from "next/script";

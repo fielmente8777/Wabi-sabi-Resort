@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import { FooterProps } from "@/@types/types";
 import { FillMail, FillPhone, RightArrow } from "@/icons/icons";
 import { FaPhone, FaWhatsapp } from "react-icons/fa";
@@ -12,38 +12,29 @@ import tripadvisor from "../../../public/images/tripadvisor.png";
 import { FaArrowRightLong } from "react-icons/fa6";
 
 function Footer({ logo, description, getInTouch }: FooterProps) {
-
-
-  const host = "https://eazotel.eazotel.com/api/dashboard/editnewsletter"
+  const host = "https://eazotel.eazotel.com/api/dashboard/editnewsletter";
 
   const [email, setEmail] = useState("");
 
   const handleNewsletter = async () => {
-
     const data = {
-      "Domain": 'wabisabiresort',
-      "email": email,
-    }
+      Domain: "wabisabiresort",
+      email: email,
+    };
     try {
       const response = await fetch(host, {
-        method: 'POST',
+        method: "POST",
         headers: {
-          'Content-Type': 'application/json',
-
+          "Content-Type": "application/json",
         },
-        body: JSON.stringify(data)
+        body: JSON.stringify(data),
       });
-
     } catch (error) {
       console.log(error);
-    };
+    }
 
     setEmail("");
-  }
-
-
-
-
+  };
 
   return (
     <footer className="bg-secondary">
@@ -57,6 +48,8 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                   src={logo?.src}
                   alt={logo?.alt}
                   fill
+                  priority={true}
+                  
                   className="object-contain md:-ml-10"
                 />
               </Link>
@@ -111,11 +104,13 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
               />
               {/* <div onClick={handleNewsletter} className="cursor-pointer px-2 py-2  bg-[#063333] hover:bg-[#D1BA97] border border-[#D1BA97]  hover:border-[#063333]">
                 <FaArrowRightLong size={30} className="hover:text-[#063333] text-[#D1BA97]" /> */}
-              <div onClick={handleNewsletter} className="cursor-pointer py-[.03rem]">
+              <div
+                onClick={handleNewsletter}
+                className="cursor-pointer py-[.03rem]"
+              >
                 <RightArrow />
               </div>
             </div>
-
 
             <div className="flex justify-start gap-3 items-center">
               <Link
@@ -124,7 +119,14 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 rel="noreferrer"
                 className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
               >
-                <Image src={facebook} alt="facebook" width={35} height={40} />
+                <Image
+                  priority={true}
+                  
+                  src={facebook}
+                  alt="facebook"
+                  width={35}
+                  height={40}
+                />
               </Link>
               <Link
                 href={"https://www.instagram.com/wabisabi.resort/?hl=en"}
@@ -132,7 +134,14 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 rel="noreferrer"
                 className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
               >
-                <Image src={instagram} alt="facebook" width={35} height={40} />
+                <Image
+                  priority={true}
+                  
+                  src={instagram}
+                  alt="facebook"
+                  width={35}
+                  height={40}
+                />
               </Link>
               <Link
                 href={
@@ -143,6 +152,8 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 className="hover:-translate-y-1 hover:scale-110 duration-300 transition-all"
               >
                 <Image
+                  priority={true}
+                  
                   src={tripadvisor}
                   alt="facebook"
                   width={35}
@@ -181,15 +192,14 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         </div>
       </div>
 
-
-
       <Link
         href={`tel:${getInTouch.contact.href}`}
         target="_blank"
         className="whatsapp-button inline-block fixed bottom-[25px] left-[20px] w-[50px] h-[50px] bg-[#D1BA97] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
       >
-        <span className="sr-only">whats app</span> <FaPhone className="transform rotate-[100deg]" />
-      </Link >
+        <span className="sr-only">whats app</span>{" "}
+        <FaPhone className="transform rotate-[100deg]" />
+      </Link>
 
       {/* Whats app******** */}
       <Link
@@ -198,7 +208,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         className="whatsapp-button inline-block fixed bottom-[20px] right-[20px] w-[50px] h-[50px] bg-[#4DC251] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
       >
         <span className="sr-only">whats app</span> <FaWhatsapp />
-      </Link >
+      </Link>
     </footer>
   );
 }

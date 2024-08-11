@@ -28,9 +28,7 @@ function Roomscard({
             delay: 2000,
           }}
           speed={1000}
-          pagination={{
-            el: "#bullets-Portfolio",
-          }}
+          
           slidesPerView={1}
           spaceBetween={0}
           navigation={{
@@ -38,7 +36,6 @@ function Roomscard({
             nextEl: ".next-btn",
           }}
           modules={[Pagination, Autoplay, Navigation]}
-
           className="w-full h-full"
         >
           {images.map((item, index) => {
@@ -48,7 +45,8 @@ function Roomscard({
                   <Image
                     src={item.src}
                     alt="test"
-                    // fill
+                    priority={true}
+                    
                     className="object-cover w-full h-full hover:scale-105 duration-500"
                   />
                 </div>
@@ -59,8 +57,9 @@ function Roomscard({
       </div>
 
       <div
-        className={`flex flex-col gap-6 lg:px-10 lg:py-12 px-3 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
-          }`}
+        className={`flex flex-col gap-6 lg:px-10 lg:py-12 px-3 py-6 ${
+          index! % 2 == 0 ? "md:order-1" : ""
+        }`}
       >
         <h2 className="text-3xl font-semibold text-[#29422C]">{title}</h2>
 

@@ -36,7 +36,7 @@ function Nearby({ items, title }: NearbyPlacesProps) {
               spaceBetween: 10,
             },
           }}
-          modules={[Navigation,Autoplay]}
+          modules={[Navigation, Autoplay]}
           className="w-full"
         >
           {items.map((item, index) => {
@@ -50,6 +50,8 @@ function Nearby({ items, title }: NearbyPlacesProps) {
                     <Image
                       src={item.image.src}
                       alt={item.image.alt}
+                      priority={true}
+                      
                       fill
                       className="object-cover"
                     />
@@ -67,10 +69,11 @@ function Nearby({ items, title }: NearbyPlacesProps) {
         </Swiper>
         <div className="flex justify-center gap-3 lg:mt-10 mt-6">
           <button className="Nearby-button-prev active:scale-50 hover:scale-110 transition duration-700 ease-in-out">
+            <span className="sr-only">button icon prev</span>
             <BtnPrev />
           </button>
           <button className="Nearby-button-next active:scale-50 hover:scale-110 transition duration-700 ease-in-out">
-            <BtnNext />{" "}
+            <BtnNext /> <span className="sr-only">button icon prev</span>
           </button>
         </div>
       </div>

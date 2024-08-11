@@ -1,27 +1,27 @@
 import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";
-// import Room2 from "../../../public/images/Room2_35_11zon.jpg";
-import HomeBackground from "../../../public/images/HomeBackground.png";
-import Flower from "../../../public/images/Flower_15_11zon.png";
-import Nearby1 from "../../../public/images/nearby4_30_11zon.png";
-import Nearby2 from "../../../public/images/nearby3_29_11zon.png";
-import Nearby3 from "../../../public/images/nearby2_28_11zon.png";
-import Nearby4 from "../../../public/images/nearby1_27_11zon.png";
+// import Room2 from "../../../public/images/Room2_35_11zon.avif";
+import HomeBackground from "../../../public/images/HomeBackground.avif";
+import Flower from "../../../public/images/Flower_15_11zon.avif";
+import Nearby1 from "../../../public/images/nearby4_30_11zon.avif";
+import Nearby2 from "../../../public/images/nearby3_29_11zon.avif";
+import Nearby3 from "../../../public/images/nearby2_28_11zon.avif";
+import Nearby4 from "../../../public/images/nearby1_27_11zon.avif";
 
 // sup
-import Pre0 from "../../../public/images/pre/Room1_34_11zon.png";
-import Pre1 from "../../../public/images/pre/pre1_11zon.jpg";
-import Pre2 from "../../../public/images/pre/pre2_11zon.jpg";
-// import Pre3 from "../../../public/images/pre/pre3_11zon.jpg"
+import Pre0 from "../../../public/images/pre/Room1_34_11zon.avif";
+import Pre1 from "../../../public/images/pre/pre1_11zon.avif";
+import Pre2 from "../../../public/images/pre/pre2_11zon.avif";
+// import Pre3 from "../../../public/images/pre/pre3_11zon.avif"
 
 // pre
-import Sup1 from "../../../public/images/Sup/sup1_11zon.jpg";
-import Sup2 from "../../../public/images/Sup/sup2_11zon.jpg";
-import Sup3 from "../../../public/images/Sup/sup3_11zon.jpg";
+import Sup1 from "../../../public/images/Sup/sup1_11zon.avif";
+import Sup2 from "../../../public/images/Sup/sup2_11zon.avif";
+import Sup3 from "../../../public/images/Sup/sup3_11zon.avif";
 
-import Activities1 from "../../../public/images/activiteis (1)_10_11zon.png";
-import Activities2 from "../../../public/images/activiteis (2)_11_11zon.png";
+import Activities1 from "../../../public/images/activiteis (1)_10_11zon.avif";
+import Activities2 from "../../../public/images/activiteis (2)_11_11zon.avif";
 
 import {
   BedService,
@@ -39,7 +39,7 @@ import Nearby from "./components/nearby";
 import Makeroomforadventure from "./components/makeroomforadventure";
 import Checkinout from "./components/check-in-out";
 
-import AboutImg from "../../../public/images/deck.png";
+import AboutImg from "../../../public/images/deck.avif";
 import CustomerReviews from "./components/customer-reviews";
 import OurPartners from "./components/OurPartners";
 

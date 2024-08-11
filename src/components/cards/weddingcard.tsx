@@ -66,6 +66,8 @@ function Weddingcard({
                   <Image
                     src={item.src}
                     alt="test"
+                    priority={true}
+            
                     // fill
                     className="object-cover w-full h-full hover:scale-105 duration-500"
                   />

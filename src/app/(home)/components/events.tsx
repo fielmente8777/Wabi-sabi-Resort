@@ -6,7 +6,7 @@ import Image from "next/image";
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import bgImage from "../../../../public/images/q 1.png"
+import bgImage from "../../../../public/images/q 1.avif";
 
 function Events({
   title,
@@ -17,19 +17,20 @@ function Events({
   link,
   items,
   activities,
-  bgImg
+  bgImg,
 }: EventsProps) {
   return (
     <div className="">
       <div className="max-w-7xl px-4 mx-auto">
         <Sectionheading title={title} subtitle={subtitle} para={para} />
-
       </div>
 
       <div className="px-4 max-w-7xl mx-auto relative w-full md:aspect-[4/1.5] aspect-[4/2.5] md:mt-10 mt-6 overflow-hidden rounded-sm ">
         <Image
           src={image.src}
           alt={image.alt}
+          priority={true}
+          
           fill
           className="object-cover hover:scale-110 duration-500 rounded-sm"
         />
@@ -48,15 +49,26 @@ function Events({
         </Link>
       </div>
 
-      {bgImg && <div className="max-w-[1700px] mx-auto !px-0 mt-10 relative aspect-[17/9]">
-        <Image src={bgImage} alt="bg" fill className="object-cover" />
-      </div> }
+      {bgImg && (
+        <div className="max-w-[1700px] mx-auto !px-0 mt-10 relative aspect-[17/9]">
+          <Image
+            src={bgImage}
+            priority={true}
+            
+            alt="bg"
+            fill
+            className="object-cover"
+          />
+        </div>
+      )}
       {items && (
         <div className="max-w-7xl px-4 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-6 mt-10 ">
           {items.map((item, index) => (
             <div key={index} className="w-full">
               <div className="w-full h-full">
                 <Image
+                  priority={true}
+                  
                   src={item.src}
                   alt={item.alt}
                   className="object-cover rounded-sm w-full h-full"

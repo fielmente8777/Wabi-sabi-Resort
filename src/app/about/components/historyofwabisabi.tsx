@@ -22,6 +22,8 @@ function Historyofwabisabi({
           src={image.src}
           alt={image.alt}
           fill
+          priority={true}
+          
           className="object-cover hover:scale-110 duration-500"
         />
       </div>

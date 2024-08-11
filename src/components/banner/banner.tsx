@@ -20,7 +20,7 @@ export default function Banner({ title, image, video }: BannerProps) {
             alt={image?.alt}
             fill
             priority={true}
-            quality={100}
+            
             className="object-cover"
           />
           {title && (

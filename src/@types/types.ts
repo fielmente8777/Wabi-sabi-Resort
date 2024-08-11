@@ -48,7 +48,7 @@ export interface BannerProps {
     alt: string;
   };
   video?: {
-    src: string | StaticImageData;
+    src: string;
     alt: string;
   };
 }

@@ -9,6 +9,8 @@ const landingHead = ({ img, Alt, phone }) => {
             <div className="flex gap-5 items-center justify-between text-base text-[#063333] max-md:flex-wrap max-md:px-5">
                 <Link href={"/"} className="relative max-w-20 w-full md:max-w-64 aspect-square md:aspect-[4/1.45] ">
                     <Image
+                        priority={true}
+                        
                         src={img}
                         alt={Alt}
                         fill

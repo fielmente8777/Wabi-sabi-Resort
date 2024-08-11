@@ -2,18 +2,18 @@ import React from "react";
 import Banner from "@/components/banner/banner";
 import Events from "../(home)/components/events";
 
-import EventBackground from "../../../public/images/Event_13_11zon.png";
-import FlowerImg from "../../../public/images/Flower_15_11zon.png";
+import EventBackground from "../../../public/images/Event_13_11zon.avif";
+import FlowerImg from "../../../public/images/Flower_15_11zon.avif";
 
-import ServiceImg1 from "../../../public/images/ServiceImg1.png";
-import ServiceImg2 from "../../../public/images/ServiceImg2.png";
-import ServiceImg3 from "../../../public/images/ServiceImg3.png";
-import ServiceImg4 from "../../../public/images/Corporate.png";
-import ServiceImg5 from "../../../public/images/datenight.png";
+import ServiceImg1 from "../../../public/images/ServiceImg1.avif";
+import ServiceImg2 from "../../../public/images/ServiceImg2.avif";
+import ServiceImg3 from "../../../public/images/ServiceImg3.avif";
+import ServiceImg4 from "../../../public/images/Corporate.avif";
+import ServiceImg5 from "../../../public/images/datenight.avif";
 import Ourservices from "./components/ourservices";
 import Aboutus from "../(home)/components/aboutus";
 import Fairytale from "./components/fairytale";
-import Wedding from "../../../public/images/Wedding.png";
+import Wedding from "../../../public/images/Wedding.avif";
 import Form from "./components/form";
 
 import AboutImg from "../../../public/images/_DSC8137.webp";

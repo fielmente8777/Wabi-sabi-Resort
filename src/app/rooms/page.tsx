@@ -24,36 +24,36 @@ import {
   Wifi,
 } from "@/icons/icons";
 
-import King1 from "../../../public/images/king/king (1)_11zon.jpg";
-import King2 from "../../../public/images/king/king (2)_11zon.jpg";
-import King3 from "../../../public/images/king/king (3)_11zon.jpg";
+import King1 from "../../../public/images/king/king (1)_11zon.avif";
+import King2 from "../../../public/images/king/king (2)_11zon.avif";
+import King3 from "../../../public/images/king/king (3)_11zon.avif";
 
-import Royal1 from "../../../public/images/royal/royal (1).jpg";
-import Royal2 from "../../../public/images/royal/royal (2).jpg";
-import Royal3 from "../../../public/images/royal/royal (3).jpg";
+import Royal1 from "../../../public/images/royal/royal (1).avif";
+import Royal2 from "../../../public/images/royal/royal (2).avif";
+import Royal3 from "../../../public/images/royal/royal (3).avif";
 
-import tents1 from "../../../public/images/tents/tents (1).jpg";
-import tents2 from "../../../public/images/tents/tents (2).jpg";
-import tents3 from "../../../public/images/tents/tents (3).png";
+import tents1 from "../../../public/images/tents/tents (1).avif";
+import tents2 from "../../../public/images/tents/tents (2).avif";
+import tents3 from "../../../public/images/tents/tents (3).avif";
 
-import Sup1 from "../../../public/images/Sup/sup1_11zon.jpg";
-import Sup2 from "../../../public/images/Sup/sup2_11zon.jpg";
-import Sup3 from "../../../public/images/Sup/sup3_11zon.jpg";
+import Sup1 from "../../../public/images/Sup/sup1_11zon.avif";
+import Sup2 from "../../../public/images/Sup/sup2_11zon.avif";
+import Sup3 from "../../../public/images/Sup/sup3_11zon.avif";
 
-import Yama0 from "../../../public/images/yama/yama4.jpg";
-import Yama1 from "../../../public/images/yama/yama1_11zon.jpg";
-import Yama2 from "../../../public/images/yama/yama2_11zon.jpg";
-import Yama3 from "../../../public/images/yama/yama3_11zon.jpg";
+import Yama0 from "../../../public/images/yama/yama4.avif";
+import Yama1 from "../../../public/images/yama/yama1_11zon.avif";
+import Yama2 from "../../../public/images/yama/yama2_11zon.avif";
+import Yama3 from "../../../public/images/yama/yama3_11zon.avif";
 
-import Pre0 from "../../../public/images/pre/Room1_34_11zon.png";
-import Pre1 from "../../../public/images/pre/pre1_11zon.jpg";
-import Pre2 from "../../../public/images/pre/pre2_11zon.jpg";
-import Pre3 from "../../../public/images/pre/pre3_11zon.jpg";
+import Pre0 from "../../../public/images/pre/Room1_34_11zon.avif";
+import Pre1 from "../../../public/images/pre/pre1_11zon.avif";
+import Pre2 from "../../../public/images/pre/pre2_11zon.avif";
+import Pre3 from "../../../public/images/pre/pre3_11zon.avif";
 
 import { Ri24HoursFill } from "react-icons/ri";
 import { PiGameController } from "react-icons/pi";
 
-import RoomBackground from "../../../public/images/RoomBackground_11zon.png";
+import RoomBackground from "../../../public/images/RoomBackground_11zon.avif";
 
 const BannerData = {
   title: "",

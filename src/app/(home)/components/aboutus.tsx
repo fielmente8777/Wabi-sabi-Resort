@@ -34,6 +34,8 @@ function Aboutus({
           <Image
             src={images[0].src}
             alt={images[0].alt}
+            priority={true}
+            
             fill
             className="object-cover hover:scale-105 duration-500"
           />

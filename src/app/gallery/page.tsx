@@ -1,43 +1,43 @@
 import React from "react";
-import Galler1 from "../../../public/images/outsideViews.jpg";
-import Galler2 from "../../../public/images/galleryview (2).jpg";
-import Galler3 from "../../../public/images/outsideview.jpg";
-import Galler4 from "../../../public/images/outside.jpg";
+import Galler1 from "../../../public/images/outsideViews.avif";
+import Galler2 from "../../../public/images/galleryview (2).avif";
+import Galler3 from "../../../public/images/outsideview.avif";
+import Galler4 from "../../../public/images/outside.avif";
 
-import HotelView1 from "../../../public/images/hotelViews.jpg";
-import HotelView2 from "../../../public/images/deck.png";
-import HotelView3 from "../../../public/images/HotelView (3)_24_11zon.png";
-import HotelView4 from "../../../public/images/hotelview.jpg";
+import HotelView1 from "../../../public/images/hotelViews.avif";
+import HotelView2 from "../../../public/images/deck.avif";
+import HotelView3 from "../../../public/images/HotelView (3)_24_11zon.avif";
+import HotelView4 from "../../../public/images/hotelview.avif";
 
 import Banner from "@/components/banner/banner";
-import OutsideView1 from "../../../public/images/activities (1).jpg";
-import OutsideView2 from "../../../public/images/outsideview (2)_32_11zon.png";
-import OutsideView3 from "../../../public/images/activities (2).jpg";
-import OutsideView4 from "../../../public/images/OutsideView4.jpg";
+import OutsideView1 from "../../../public/images/activities (1).avif";
+import OutsideView2 from "../../../public/images/outsideview (2)_32_11zon.avif";
+import OutsideView3 from "../../../public/images/activities (2).avif";
+import OutsideView4 from "../../../public/images/OutsideView4.avif";
 
-import Room1 from "../../../public/images/royal/royal (1).jpg";
-import Room2 from "../../../public/images/tents/tents (3).png";
-import Room3 from "../../../public/images/Sup/sup1_11zon.jpg";
-import Room4 from "../../../public/images/yama/yama3_11zon.jpg";
-import Room5 from "../../../public/images/pre/Room1_34_11zon.png";
-import Room6 from "../../../public/images/royal/royal (2).jpg";
-import Room7 from "../../../public/images/Sup/sup2_11zon.jpg";
-import Room8 from "../../../public/images/pre/pre2_11zon.jpg";
-import Room9 from "../../../public/images/yama/yama1_11zon.jpg";
-import Room10 from "../../../public/images/royal/royal (3).jpg";
-import Room11 from "../../../public/images/royal/royal (4).jpg";
-import Room12 from "../../../public/images/royal/royal (5).jpg";
+import Room1 from "../../../public/images/royal/royal (1).avif";
+import Room2 from "../../../public/images/tents/tents (3).avif";
+import Room3 from "../../../public/images/Sup/sup1_11zon.avif";
+import Room4 from "../../../public/images/yama/yama3_11zon.avif";
+import Room5 from "../../../public/images/pre/Room1_34_11zon.avif";
+import Room6 from "../../../public/images/royal/royal (2).avif";
+import Room7 from "../../../public/images/Sup/sup2_11zon.avif";
+import Room8 from "../../../public/images/pre/pre2_11zon.avif";
+import Room9 from "../../../public/images/yama/yama1_11zon.avif";
+import Room10 from "../../../public/images/royal/royal (3).avif";
+import Room11 from "../../../public/images/royal/royal (4).avif";
+import Room12 from "../../../public/images/royal/royal (5).avif";
 
-import rest1 from "../../../public/images/rest (1).jpg";
-import rest2 from "../../../public/images/rest (2).jpg";
-import rest3 from "../../../public/images/rest (3).jpg";
-import rest4 from "../../../public/images/rest (4).jpg";
+import rest1 from "../../../public/images/rest (1).avif";
+import rest2 from "../../../public/images/rest (2).avif";
+import rest3 from "../../../public/images/rest (3).avif";
+import rest4 from "../../../public/images/rest (4).avif";
 
-import GalleryBackground from "../../../public/images/GalleryBackground_19_11zon.png";
-import { CircleLeftArrow, CircleRightArrow } from "@/icons/icons";
+import GalleryBackground from "../../../public/images/GalleryBackground_19_11zon.avif";
+// import { CircleLeftArrow, CircleRightArrow } from "@/icons/icons";
 import Link from "next/link";
 import GallerySlider from "./components/GallerySlider";
-import Image, { StaticImageData } from "next/image";
+import { StaticImageData } from "next/image";
 import Grid from "./components/Grid";
 
 const BannerData = {

@@ -1,6 +1,6 @@
 import React from "react";
 import Banner from "@/components/banner/banner";
-import ContactBackground from "../../../public/images/facade.png";
+import ContactBackground from "../../../public/images/facade.avif";
 import ContactForm from "./components/contact-form";
 import Makeroomforadventure from "../(home)/components/makeroomforadventure";
 import { Metadata } from "next";

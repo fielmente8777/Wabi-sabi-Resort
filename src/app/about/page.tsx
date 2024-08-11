@@ -1,10 +1,10 @@
 import Banner from "@/components/banner/banner";
 import React from "react";
 import Historyofwabisabi from "./components/historyofwabisabi";
-import WabiSabi from "../../../public/images/wabisabi-aboutus.jpg";
-import AboutBackground from "../../../public/images/AboutBackground_9_11zon.png";
+import WabiSabi from "../../../public/images/wabisabi-aboutus.avif";
+import AboutBackground from "../../../public/images/AboutBackground_9_11zon.avif";
 import Makeroomforadventure from "../(home)/components/makeroomforadventure";
-import Img from "../../../public/images/HomeBanner.png";
+import Img from "../../../public/images/HomeBanner_21_11zon.avif";
 import { Metadata } from "next";
 import ReachUs from "./components/ReachUs";
 import { AirIcon, RoadIcon, TrainIcon } from "@/icons/icons";

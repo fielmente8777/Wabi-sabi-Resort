@@ -1,13 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
-import img from "../../../../public/images/AboutBackground_9_11zon.png";
+import img from "../../../../public/images/AboutBackground_9_11zon.avif";
 
 const About = () => {
   return (
     <div className="max-w-7xl mx-auto max-md:px-4">
       <div className="lg:grid grid-cols-2 lg:gap-10 flex flex-col-reverse gap-5">
         <div className="flex flex-col gap-6">
-          <h2 className="lg:text-3xl text-2xl font-semibold text-primary lg:text-start text-center">What We Offer</h2>
+          <h2 className="lg:text-3xl text-2xl font-semibold text-primary lg:text-start text-center">
+            What We Offer
+          </h2>
           <p className="text-md lg:text-lg text-[#54647B] lg:text-justify text-center">
             DEMO TEXT Lorem ipsum dolor sit amet, consectetur adipiscing elit,
             sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
@@ -27,7 +29,14 @@ const About = () => {
           </div>
         </div>
         <div className="relative aspect-[4/2.5]">
-            <Image src={img} alt="alt" fill className="object-cover" />
+          <Image
+            priority={true}
+            
+            src={img}
+            alt="alt"
+            fill
+            className="object-cover"
+          />
         </div>
       </div>
     </div>

@@ -65,10 +65,10 @@ function CustomerReviews({ title, items }: CustomerReviewsProps) {
         </Swiper>
         <div className="flex justify-center gap-3 lg:mt-10 mt-6">
           <button className="button-prev active:scale-50 hover:scale-110 transition duration-700 ease-in-out">
-            <BtnPrev />
+            <BtnPrev /> <span className="sr-only">buttun prev</span>
           </button>
           <button className="button-next active:scale-50 hover:scale-110 transition duration-700 ease-in-out">
-            <BtnNext />{" "}
+            <BtnNext /> <span className="sr-only">button next</span>
           </button>
         </div>
       </div>
@@ -77,4 +77,3 @@ function CustomerReviews({ title, items }: CustomerReviewsProps) {
 }
 
 export default CustomerReviews;
-

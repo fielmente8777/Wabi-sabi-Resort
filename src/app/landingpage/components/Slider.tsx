@@ -18,14 +18,14 @@ import {
   Pagination,
 } from "swiper/modules";
 
-import PreweddingEvents from "../../../../public/images/1 1289507549_1_11zon.png";
-import Engagement from "../../../../public/images/11 1_6_11zon.png";
-import Tilak from "../../../../public/images/2 1160819414_4_11zon.png";
-import Haldi from "../../../../public/images/22 1 (1)_8_11zon.png";
-import Mehandi from "../../../../public/images/1 1289507551_3_11zon.png";
-import Sangeet from "../../../../public/images/11 2_7_11zon.png";
-import Wedding from "../../../../public/images/1 1289507550_2_11zon.png";
-import Reception from "../../../../public/images/2 1160819415_5_11zon.png";
+import PreweddingEvents from "../../../../public/images/1 1289507549_1_11zon.avif";
+import Engagement from "../../../../public/images/11 1_6_11zon.avif";
+import Tilak from "../../../../public/images/2 1160819414_4_11zon.avif";
+import Haldi from "../../../../public/images/22 1 (1)_8_11zon.avif";
+import Mehandi from "../../../../public/images/1 1289507551_3_11zon.avif";
+import Sangeet from "../../../../public/images/11 2_7_11zon.avif";
+import Wedding from "../../../../public/images/1 1289507550_2_11zon.avif";
+import Reception from "../../../../public/images/2 1160819415_5_11zon.avif";
 
 const Slider = () => {
   const cImage = [
@@ -94,6 +94,8 @@ const Slider = () => {
               {cImage.map((img, index) => (
                 <SwiperSlide key={index} className="h-full swiper-slide">
                   <Image
+                    priority={true}
+                    
                     src={img.src}
                     alt={`image${index}`}
                     width={img.width}

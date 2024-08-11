@@ -51,15 +51,15 @@ const OurPartners = () => {
                     src={item.src}
                     alt={`${item.alt}`}
                     className="object-contain rounded-md p-3"
+                    priority={true}
+                    
                     fill
                   />
                 </div>
               </SwiperSlide>
             ))}
           </Swiper>
-          <div className="flex justify-center items-center gap-6 press lg:mt-11">
-            <button className="bullets-Portfolio"></button>
-          </div>
+          
         </div>
       </div>
     </section>
