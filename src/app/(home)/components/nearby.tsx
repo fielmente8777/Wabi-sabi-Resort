@@ -18,7 +18,7 @@ function Nearby({ items, title }: NearbyPlacesProps) {
         <Swiper
           spaceBetween={10}
           slidesPerView={1}
-          autoplay={{ delay: 2000, disableOnInteraction: false }}
+          autoplay={{ delay: 3000, disableOnInteraction: false }}
           speed={900}
           loop={true}
           navigation={{
