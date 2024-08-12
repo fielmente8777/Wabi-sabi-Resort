@@ -24,7 +24,7 @@ export default function Banner({ title, image, video }: BannerProps) {
             className="object-cover"
           />
           {title && (
-            <div className="absolute top-0 left-0 z-20 w-full h-full flex justify-center items-center bg-opacity-5 bg-slate-500">
+            <div className="absolute top-0 left-0 z-20 w-full h-full flex justify-center items-center">
               <div>
                 <h2 className="text-white sm:text-6xl text-2xl font-bold uppercase drop-shadow-2xl drop-shadow-black">
                   {title}
