@@ -25,9 +25,9 @@ const BannerData = {
 };
 
 const BannerDataTwo = {
-  video: {
-    src: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
-    alt: "bg-image",
+  embedVideo: {
+    src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
+    link: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
   },
 };
 
@@ -264,9 +264,8 @@ function page() {
         <WeOffer />
       </div>
       <div className="md:py-12 py-6 px-4">
-        <div className="max-w-7xl mx-auto">
-        <Banner {...BannerDataTwo} />
-
+        <div className="max-w-7xl mx-auto rounded-sm overflow-hidden">
+          <Banner {...BannerDataTwo} />
         </div>
       </div>
       <div className="md:py-12 py-6 px-4">

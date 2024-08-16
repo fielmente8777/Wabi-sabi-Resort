@@ -45,9 +45,9 @@ import OurPartners from "./components/OurPartners";
 
 const BannerData = {
   // title: "EVENTS",
-  video: {
-    src: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
-    alt: "event-bg-image",
+  embedVideo: {
+    src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
+    link: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
   },
 };
 
