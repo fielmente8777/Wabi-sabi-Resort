@@ -8,6 +8,7 @@ import Img from "../../../public/images/HomeBanner_21_11zon.avif";
 import { Metadata } from "next";
 import ReachUs from "./components/ReachUs";
 import { AirIcon, RoadIcon, TrainIcon } from "@/icons/icons";
+import { BannerProps } from "@/@types/types";
 
 export const metadata: Metadata = {
   title: "About us - Wabi Sabi Resorts",
@@ -23,10 +24,10 @@ const BannerData = {
   },
 };
 
-const BannerDataTwo = {
-  video: {
-    src: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
-    alt: "bg-image",
+const BannerDataTwo: BannerProps = {
+  embedVideo: {
+    src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
+    hrefLink: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
   },
 };
 
@@ -56,21 +57,21 @@ const ReachUsData = {
   items: [
     {
       icon: <AirIcon />,
-      title:"Air",
+      title: "Air",
       description:
         "The nearest airport is Chhatrapati Shivaji International Airport in Mumbai, about 120 km away. From the airport, you can hire a taxi or take a bus to reach Igatpuri.",
     },
 
     {
       icon: <RoadIcon />,
-      title:"Road",
+      title: "Road",
       description:
         "Igatpuri is well-connected by road & can be easily reached by car from major cities like Mumbai (approx. 120 km) & Nashik (approx. 45 km). The drive offers scenic views & is a convenient option for travelers.",
     },
 
     {
       icon: <TrainIcon />,
-      title:"Train",
+      title: "Train",
       description:
         "Igatpuri has its own railway station, which is well-connected to Mumbai & other major cities. Regular trains run to & from Igatpuri, making it a comfortable and scenic journey.",
     },

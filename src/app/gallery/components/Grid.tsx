@@ -33,7 +33,7 @@ const Grid: React.FC<GridProps> = ({ gridPattern, gDatas }) => {
             src={src}
             alt="view"
             priority={true}
-            
+            placeholder="blur"
             fill
             className="w-full h-full cursor-pointer object-cover hover:scale-110 duration-1000 transition ease-linear"
           />

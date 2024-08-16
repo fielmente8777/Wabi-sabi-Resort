@@ -62,9 +62,9 @@ function Mobilenav({ links, open, setOpen }: any) {
             <div onClick={() => handleClick("wedding")} className={` flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:-z-10  before:absolute before:w-0 before:h-full before:top-0 before:left-0 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}><li></li>
               <span>Weddings</span>
             </div>
-            <div onClick={() => handleClick("corporate-visit")} className={` flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:-z-10  before:absolute before:w-0 before:h-full before:top-0 before:left-0 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}><li></li>
+            {/* <div onClick={() => handleClick("corporate-visit")} className={` flex rounded-sm relative px-3 py-1 text-primary uppercase font-medium before:content-[''] before:bg-secondary before:-z-10  before:absolute before:w-0 before:h-full before:top-0 before:left-0 hover:before:w-full hover:before:rounded-sm before:duration-500 hover:scale-90 duration-300`}><li></li>
               <span>CORPORATE VISIT</span>
-            </div>
+            </div> */}
           </ul>
         </div>}
         <Link href="/contact" onClick={handleCloseClick} className={`relative px-3 py-1 text-primary uppercase font-medium rounded-md before:content-[''] before:bg-secondary before:absolute before:w-0 before:h-full before:top-0 before:left-0 before:-z-10 hover:before:w-full hover:before:rounded-sm before:duration-500 `}>

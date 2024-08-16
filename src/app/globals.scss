@@ -15,7 +15,6 @@ input::-webkit-inner-spin-button {
   margin: 0;
 }
 
-
 body::-webkit-scrollbar {
   display: none;
 }
@@ -32,48 +31,77 @@ textarea::-webkit-scrollbar {
   padding: 10px; */
 }
 
-
-
 .we-offer-slider .swiper-slide:not(.swiper-slide-active) {
   filter: blur(5px);
-  transition: all ;
+  transition: all;
   transition-duration: 1000ms;
 }
 
 .we-pagination .swiper-pagination-bullet {
-  background-color: #D1BA97;
+  background-color: #d1ba97;
   /* Default bullet color */
-  opacity: .2;
+  opacity: 0.2;
   width: 1.25rem;
   height: 1.25rem;
   @media (width<=768px) {
-    width: .5rem;
-    height: .5rem;
+    width: 0.5rem;
+    height: 0.5rem;
   }
   /* Ensure bullets are fully opaque */
 }
 
 .we-pagination .swiper-pagination-bullet-active {
-  background-color: #D1BA97;
+  background-color: #d1ba97;
   /* Color of active bullet */
   opacity: 1;
   width: 1.25rem;
   height: 1.25rem;
   @media (width<=768px) {
-    width: .5rem;
-    height: .5rem;
+    width: 0.5rem;
+    height: 0.5rem;
   }
 }
-.show{
+.show {
   display: none;
 }
 
-.image-container:hover{
-  .show{
+.image-container:hover {
+  .show {
     display: block;
   }
 }
-.nav{
-  @apply list-disc list-inside;
-  
+
+.rooms_swiper {
+  .swiper-button-prev,
+  .swiper-button-next {
+    color: white;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #d1ba97bf;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @media (width<=768px) {
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+
+  .swiper-button-prev:hover,
+  .swiper-button-next:hover {
+    background-color: #063333;
+  }
+  .swiper-button-next:active,
+  .swiper-button-prev:active {
+    background-color: #063333;
+  }
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 1.4rem;
+    font-weight: bold;
+    @media (width<=768px) {
+      font-size: 1rem;
+    }
+  }
 }

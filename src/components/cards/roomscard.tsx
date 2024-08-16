@@ -10,6 +10,7 @@ import "swiper/css";
 import { Autoplay, Pagination, Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
+import "swiper/css/navigation";
 
 function Roomscard({
   title,
@@ -23,20 +24,17 @@ function Roomscard({
     <div className="grid lg:grid-cols-2 grid-cols-1 bg-secondary items-center overflow-hidden rounded-sm shadow-inner">
       <div className={`${index! % 2 != 0 ? "md:order-2" : ""} h-full`}>
         <Swiper
-          loop={true}
-          autoplay={{
-            delay: 2000,
-          }}
+          // loop={true}
+          // autoplay={{
+          //   delay: 2000,
+          // }}
           speed={1000}
           
           slidesPerView={1}
           spaceBetween={0}
-          navigation={{
-            prevEl: ".prev-btn",
-            nextEl: ".next-btn",
-          }}
+          navigation={true}
           modules={[Pagination, Autoplay, Navigation]}
-          className="w-full h-full"
+          className="w-full h-full rooms_swiper"
         >
           {images.map((item, index) => {
             return (

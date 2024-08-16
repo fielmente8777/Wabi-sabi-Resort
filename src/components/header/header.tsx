@@ -206,7 +206,7 @@ function Header({ links, contact, logo }: HeaderProps) {
                         <GreenDot />
                         <span>Weddings</span>
                       </li>
-                      <li
+                      {/* <li
                         onClick={() => handleClick("corporate-visit")}
                         className={`${
                           pathname == "/corporate-visit" && "bg-secondary"
@@ -214,7 +214,7 @@ function Header({ links, contact, logo }: HeaderProps) {
                       >
                         <GreenDot />
                         <span>CORPORATE VISIT</span>
-                      </li>
+                      </li> */}
                     </ul>
                   </div>
                 )}

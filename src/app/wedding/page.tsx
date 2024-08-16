@@ -15,6 +15,7 @@ import Sangeet from "../../../public/images/11 2_7_11zon.avif";
 import Wedding from "../../../public/images/1 1289507550_2_11zon.avif";
 import Reception from "../../../public/images/2 1160819415_5_11zon.avif";
 import WeOffer from "./components/Weoffer";
+import { BannerProps } from "@/@types/types";
 
 const BannerData = {
   // title: "DESTINATION WEDDING",
@@ -24,10 +25,10 @@ const BannerData = {
   },
 };
 
-const BannerDataTwo = {
-  video: {
-    src: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
-    alt: "bg-image",
+const BannerDataTwo: BannerProps = {
+  embedVideo: {
+    src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
+    hrefLink: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
   },
 };
 
@@ -265,8 +266,7 @@ function page() {
       </div>
       <div className="md:py-12 py-6 px-4">
         <div className="max-w-7xl mx-auto">
-        <Banner {...BannerDataTwo} />
-
+          <Banner {...BannerDataTwo} />
         </div>
       </div>
       <div className="md:py-12 py-6 px-4">
