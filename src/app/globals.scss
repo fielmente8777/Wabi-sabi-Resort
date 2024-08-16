@@ -83,10 +83,13 @@ textarea::-webkit-scrollbar {
     align-items: center;
     justify-content: center;
     &:hover {
-      background-color: #d1ba97; /* Darker on hover */
+      background-color: rgb(6, 51, 51); /* Darker on hover */
       color: #ffffff;
     }
-
+    &:active {
+      background-color: rgb(6, 51, 51); /* Darker on hover */
+      color: #ffffff;
+    }
     &::after {
       font-weight: 900;
       font-size: 1rem;
