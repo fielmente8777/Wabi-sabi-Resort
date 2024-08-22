@@ -54,6 +54,7 @@ export interface BannerProps {
   embedVideo?: {
     src: string;
     link: string;
+    className?: string;
   }
 }
 
@@ -117,6 +118,7 @@ export interface EventsProps {
   description?: string;
   para?: string;
   bgImg?: boolean;
+  video?: boolean;
   image: {
     src: string | StaticImageData;
     alt: string;

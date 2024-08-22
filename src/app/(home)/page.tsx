@@ -47,9 +47,11 @@ const BannerData = {
   // title: "EVENTS",
   embedVideo: {
     src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
-    link: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
+    link: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
   },
 };
+
+
 
 const AboutData = {
   title: "Creating Happy and Everlasting Experiences!",
@@ -344,8 +346,10 @@ export default function Home() {
         <Roomsandaccomodation {...RoomsAccomodationData} />
       </div>
 
+     
+
       <div className="md:py-12 py-6">
-        <Events {...EventsData} bgImg={true} />
+        <Events {...EventsData} bgImg={true} video={true} />
       </div>
 
       <div className="md:py-12 py-6">

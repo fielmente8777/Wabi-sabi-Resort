@@ -7,6 +7,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import bgImage from "../../../../public/images/q 1.avif";
+import Banner from "@/components/banner/banner";
 
 function Events({
   title,
@@ -18,7 +19,14 @@ function Events({
   items,
   activities,
   bgImg,
+  video,
 }: EventsProps) {
+  const BannerDataTwo = {
+    embedVideo: {
+      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Things-to-do-in-Nashik.mp4",
+      link: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
+    },
+  };
   return (
     <div className="">
       <div className="max-w-7xl px-4 mx-auto">
@@ -30,7 +38,6 @@ function Events({
           src={image.src}
           alt={image.alt}
           priority={true}
-          
           fill
           className="object-cover hover:scale-110 duration-500 rounded-sm"
         />
@@ -49,12 +56,30 @@ function Events({
         </Link>
       </div>
 
+      {video && (
+        <div className="md:pt-12 pt-6">
+          <div className="max-w-7xl mx-auto max-md:px-5">
+            <Sectionheading title={"Featured In"} />
+            <div className="lg:mt-9 mt-6">
+              <Banner {...BannerDataTwo} />
+            </div>
+            <div className="flex px-4 justify-center lg:mt-7 mt-6">
+              <Link
+                href="/contact"
+                className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
+              >
+                GET IN TOUCH
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
+
       {bgImg && (
         <div className="max-w-[1700px] mx-auto !px-0 mt-10 relative aspect-[17/9]">
           <Image
             src={bgImage}
             priority={true}
-            
             alt="bg"
             fill
             className="object-cover"
@@ -68,7 +93,6 @@ function Events({
               <div className="w-full h-full">
                 <Image
                   priority={true}
-                  
                   src={item.src}
                   alt={item.alt}
                   className="object-cover rounded-sm w-full h-full"

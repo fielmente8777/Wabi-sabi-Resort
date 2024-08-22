@@ -1,14 +1,9 @@
 "use client";
-import dynamic from "next/dynamic";
 import Image from "next/image";
 import React from "react";
 import type { BannerProps } from "@/@types/types";
 import SEOVideo from "./SEOVideo";
 import Link from "next/link";
-// import { motion } from "framer-motion";
-// import ReactPlayer from "react-player/youtube";
-
-const ReactPlayer = dynamic(() => import("react-player"), { ssr: false });
 
 export default function Banner({
   title,
@@ -41,24 +36,8 @@ export default function Banner({
         </div>
       )}
 
-      {video && (
-        <div className="relative w-full md:aspect-[3/1.5] aspect-[4/2.5] mt-4 ">
-          <ReactPlayer
-            width={"100%"}
-            height={"100%"}
-            // className="w-[1030px] max-md:w-full h-[100%]"
-            url={url}
-            playing={true}
-            loop={true}
-            controls={true}
-            muted={true}
-            autoplay={true}
-          />
-        </div>
-      )}
-
       {embedVideo && (
-        <div className="relative w-full lg:aspect-[4/1.67] aspect-[4/2.9] mt-4">
+        <div className={`relative w-full lg:aspect-[4/1.67] aspect-[4/2.9] ${embedVideo?.className ? embedVideo?.className : "mt-6"}`}>
           <SEOVideo
             src={embedVideo.src}
             title="riviera resort"
@@ -72,7 +51,7 @@ export default function Banner({
               <Link
                 href={embedVideo.link}
                 target="_blank"
-                className="text-white bg-transparent text-base uppercase font-semibold border-2 border-white border-separate
+                className="text-white bg-transparent lg:text-base text-sm uppercase font-semibold border-2 border-white border-separate
             px-4 py-3 hover:bg-secondary hover:text-primary duration-700 active:scale-75 hover:scale-105 transition ease-in-out
             rounded-sm"
               >
