@@ -78,7 +78,7 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
           fill
           priority={true}
           
-          className="object-cover cursor-pointer"
+          className="object-contain cursor-pointer"
           onClick={toggleFullscreen}
         />
         <div className="absolute top-0 left-0 w-full h-full">

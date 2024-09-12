@@ -54,6 +54,7 @@ export interface BannerProps {
   embedVideo?: {
     src: string;
     link: string;
+    poster?: string;
     className?: string;
   }
 }

@@ -45,6 +45,7 @@ export default function Banner({
             loop={true}
             controls={false}
             muted={true}
+            poster={embedVideo.poster || " "}
           />
           <div className="absolute top-0 left-0 w-full h-full">
             <div className="flex justify-center items-center w-full h-full">

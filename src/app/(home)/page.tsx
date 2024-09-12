@@ -48,6 +48,7 @@ const BannerData = {
   embedVideo: {
     src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
     link: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
+    poster: "images/HomeBackground.avif",
   },
 };
 

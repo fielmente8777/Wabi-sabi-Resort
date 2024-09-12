@@ -1,44 +1,53 @@
 import React from "react";
-import Galler1 from "../../../public/images/outsideViews.avif";
-import Galler2 from "../../../public/images/galleryview (2).avif";
-import Galler3 from "../../../public/images/outsideview.avif";
-import Galler4 from "../../../public/images/outside.avif";
-
-import HotelView1 from "../../../public/images/hotelViews.avif";
-import HotelView2 from "../../../public/images/deck.avif";
-import HotelView3 from "../../../public/images/HotelView (3)_24_11zon.avif";
-import HotelView4 from "../../../public/images/hotelview.avif";
-
 import Banner from "@/components/banner/banner";
-import OutsideView1 from "../../../public/images/activities (1).avif";
-import OutsideView2 from "../../../public/images/outsideview (2)_32_11zon.avif";
-import OutsideView3 from "../../../public/images/activities (2).avif";
-import OutsideView4 from "../../../public/images/OutsideView4.avif";
-
-import Room1 from "../../../public/images/royal/royal (1).avif";
-import Room2 from "../../../public/images/tents/tents (3).avif";
-import Room3 from "../../../public/images/Sup/sup1_11zon.avif";
-import Room4 from "../../../public/images/yama/yama3_11zon.avif";
-import Room5 from "../../../public/images/pre/Room1_34_11zon.avif";
-import Room6 from "../../../public/images/royal/royal (2).avif";
-import Room7 from "../../../public/images/Sup/sup2_11zon.avif";
-import Room8 from "../../../public/images/pre/pre2_11zon.avif";
-import Room9 from "../../../public/images/yama/yama1_11zon.avif";
-import Room10 from "../../../public/images/royal/royal (3).avif";
-import Room11 from "../../../public/images/royal/royal (4).avif";
-import Room12 from "../../../public/images/royal/royal (5).avif";
-
-import rest1 from "../../../public/images/rest (1).avif";
-import rest2 from "../../../public/images/rest (2).avif";
-import rest3 from "../../../public/images/rest (3).avif";
-import rest4 from "../../../public/images/rest (4).avif";
-
 import GalleryBackground from "../../../public/images/GalleryBackground_19_11zon.avif";
 // import { CircleLeftArrow, CircleRightArrow } from "@/icons/icons";
 import Link from "next/link";
 import GallerySlider from "./components/GallerySlider";
 import { StaticImageData } from "next/image";
 import Grid from "./components/Grid";
+
+// out side view images
+
+import outside01 from "../../../public/images/HomeBackground_20_11zon.avif";
+import outside02 from "../../../public/images/_DSC7841 copy 2.avif";
+import outside03 from "../../../public/images/06-Lawn 1.avif";
+import outside04 from "../../../public/images/GalleryBackground_19_11zon.avif";
+import outside05 from "../../../public/images/outsideview (2)_32_11zon.avif";
+import outside07 from "../../../public/images/_DSC8359copy.avif";
+import outside08 from "../../../public/images/_DSC7863 copy.avif";
+import outside09 from "../../../public/images/wabisabi-aboutus.avif";
+import outside10 from "../../../public/images/24 1.avif";
+import outside11 from "../../../public/images/_DSC7883 copy.avif";
+import outside12 from "../../../public/images/facade.avif";
+import outside13 from "../../../public/images/07-Garden 1.avif";
+import outside14 from "../../../public/images/Event_13_11zon.avif";
+import outside15 from "../../../public/images/00-Cover-pool 1.avif";
+import outside16 from "../../../public/images/gallery/7.avif";
+import outside17 from "../../../public/images/outsideview.avif";
+import outside18 from "../../../public/images/_DSC8052 copy.avif";
+import outside19 from "../../../public/images/outside.avif";
+import outside20 from "../../../public/images/_DSC8052 copy (1).avif";
+
+// inside view images
+import inside01 from "../../../public/images/_DSC7972 copy.avif";
+import inside02 from "../../../public/images/activities (2).avif";
+import inside03 from "../../../public/images/rest (2).avif";
+import inside04 from "../../../public/images/Superior Suite bathroom 1.avif";
+import inside05 from "../../../public/images/Premium Suite 1.avif";
+import inside06 from "../../../public/images/yama/yama4.avif";
+import inside07 from "../../../public/images/05-dining-area.avif";
+import inside08 from "../../../public/images/_DSC8189 copy.avif";
+import inside09 from "../../../public/images/_DSC7892 copy.avif";
+import inside10 from "../../../public/images/_DSC8137 copy.avif";
+import inside11 from "../../../public/images/_DSC8477 copy.avif";
+import inside12 from "../../../public/images/_DSC8554 copy.avif";
+import inside13 from "../../../public/images/_DSC7863 copy (1).avif";
+import inside14 from "../../../public/images/tents/tents (2).avif";
+import inside15 from "../../../public/images/pre/pre1_11zon.avif";
+import inside16 from "../../../public/images/pre/pre2_11zon.avif";
+import inside17 from "../../../public/images/_DSC7863 copy (2).avif";
+import inside18 from "../../../public/images/tents/tents (1).avif";
 
 const BannerData = {
   title: "OUR GALLERY",
@@ -59,40 +68,55 @@ const gridPattern = [
   "col-span-3 row-span-2",
 ];
 
-const gDatas: string[] | StaticImageData[] = [
-  Galler1,
-  Galler2,
-  Galler3,
-  Galler4,
-  OutsideView1,
-  OutsideView2,
-  OutsideView3,
-  OutsideView4,
-  Room1,
-  Room2,
-  Room3,
-  Room4,
-  Room5,
-  Room6,
-  Room7,
-  Room8,
-  Room9,
-  Room10,
-  Room11,
-  Room12,
-  rest1,
-  rest2,
-  rest3,
-  rest4,
+const gDatas = [
+  outside01,
+  outside02,
+  outside03,
+  outside04,
+  outside05,
+  outside07,
+  outside08,
+  outside09,
+  outside10,
+  inside01,
+  outside11,
+  outside12,
+  outside13,
+  inside02,
+  outside13,
+  outside14,
+  inside03,
+  inside04,
+  inside05,
+  inside06,
+  inside07,
+  outside15,
+  outside16,
+  outside17,
+  inside08,
+  outside18,
+  inside09,
+  inside10,
+  inside11,
+  inside12,
+  inside13,
+  outside19,
+  inside14,
+  outside20,
+  inside09,
+  inside15,
+  inside14,
+  inside16,
+  inside17,
+  inside18,
 ];
-
 function gallery() {
   return (
     <section>
       <div>
         <Banner {...BannerData} />
       </div>
-      <div className="max-w-7xl mx-auto px-4 md:px-6 flex flex-col md:gap-16 gap-6 py-12">
+      <div className="max-w-[1300px] mx-auto px-4 md:px-6 flex flex-col md:gap-16 gap-6 py-12">
         {/* desktop view */}
         <Grid gridPattern={gridPattern} gDatas={gDatas} />
         {/* mobile view */}
