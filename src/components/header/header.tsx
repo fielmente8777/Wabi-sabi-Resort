@@ -35,7 +35,7 @@ function Header({ links, contact, logo }: HeaderProps) {
 
   return (
     <header>
-      {pathname !== "/landingpage" ? (
+      {pathname !== "/landingpage/" ? (
         <nav className="pt-2">
           {/* upper navbar*** */}
           <div className="max-w-7xl mx-auto px-4 flex justify-between items-center pb-2">
