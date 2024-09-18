@@ -48,7 +48,7 @@ function Form() {
         setUserMessage("");
         setUserPhone("");
         setFormRes(false);
-        alert("message sended");
+        alert("message sent");
       } else {
         setFormRes(false);
         alert("somethin wrong!");
