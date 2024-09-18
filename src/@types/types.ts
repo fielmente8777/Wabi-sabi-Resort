@@ -91,6 +91,7 @@ export interface RoomsCardProps {
   accomodation: {
     icon: React.ReactNode;
     isTrue: boolean;
+    label: string;
   }[];
   link: {
     label: string;
