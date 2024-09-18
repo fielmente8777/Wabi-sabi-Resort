@@ -22,6 +22,11 @@ import {
   LoungeChair,
   TeaKettle,
   WaterBottles,
+  SofaCumBed,
+  Refrigerator,
+  DirectPoolAccess,
+  BalconyWithCoffeeTable,
+  MountainView,
 } from "@/icons/icons";
 
 import King1 from "../../../public/images/king/king (1)_11zon.avif";
@@ -87,7 +92,7 @@ const RoomsAccomodationData = {
         {
           icon: <CentralizedAC />,
           isTrue: true,
-          label: "Centralized AC",
+          label: "AC",
         },
         {
           icon: <TeaKettle />,
@@ -163,7 +168,7 @@ const RoomsAccomodationData = {
         {
           icon: <CentralizedAC />,
           isTrue: true,
-          label: "Centralized AC",
+          label: "AC",
         },
         {
           icon: <TeaKettle />,
@@ -176,9 +181,9 @@ const RoomsAccomodationData = {
           label: "Closet",
         },
         {
-          icon: <LoungeChair />,
+          icon: <SofaCumBed />,
           isTrue: true,
-          label: "Lounge Chair",
+          label: "Sofa Cum Bed",
         },
         {
           icon: <WaterBottles />,
@@ -186,9 +191,9 @@ const RoomsAccomodationData = {
           label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <HairDryer />,
+          icon: <Refrigerator />,
           isTrue: true,
-          label: "Hair Dryer",
+          label: "Refrigerator",
         },
         {
           icon: <LandlineTelephone />,
@@ -199,6 +204,11 @@ const RoomsAccomodationData = {
           icon: <EnsuiteBathroom />,
           isTrue: true,
           label: "Ensuite Bathroom",
+        },
+        {
+          icon: <DirectPoolAccess />,
+          isTrue: true,
+          label: "Direct Pool Access",
         },
       ],
       images: [
@@ -239,7 +249,7 @@ const RoomsAccomodationData = {
         {
           icon: <CentralizedAC />,
           isTrue: true,
-          label: "Centralized AC",
+          label: "AC",
         },
         {
           icon: <TeaKettle />,
@@ -252,9 +262,9 @@ const RoomsAccomodationData = {
           label: "Closet",
         },
         {
-          icon: <LoungeChair />,
+          icon: <Refrigerator />,
           isTrue: true,
-          label: "Lounge Chair",
+          label: "Refrigerator",
         },
         {
           icon: <WaterBottles />,
@@ -262,9 +272,9 @@ const RoomsAccomodationData = {
           label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <HairDryer />,
+          icon: <BalconyWithCoffeeTable />,
           isTrue: true,
-          label: "Hair Dryer",
+          label: "Balcony With Coffee Table",
         },
         {
           icon: <LandlineTelephone />,
@@ -276,6 +286,11 @@ const RoomsAccomodationData = {
           isTrue: true,
           label: "Ensuite Bathroom",
         },
+        {
+          icon: <SofaCumBed />,
+          isTrue: true,
+          label: "Sofa Cum Bed",
+        }
       ],
       images: [
         {
@@ -315,7 +330,7 @@ const RoomsAccomodationData = {
         {
           icon: <CentralizedAC />,
           isTrue: true,
-          label: "Centralized AC",
+          label: "AC",
         },
         {
           icon: <TeaKettle />,
@@ -328,9 +343,9 @@ const RoomsAccomodationData = {
           label: "Closet",
         },
         {
-          icon: <LoungeChair />,
+          icon: <SofaCumBed />,
           isTrue: true,
-          label: "Lounge Chair",
+          label: "Sofa Cum Bed",
         },
         {
           icon: <WaterBottles />,
@@ -338,9 +353,9 @@ const RoomsAccomodationData = {
           label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <HairDryer />,
+          icon: <BalconyWithCoffeeTable />,
           isTrue: true,
-          label: "Hair Dryer",
+          label: "Balcony With Coffee Table",
         },
         {
           icon: <LandlineTelephone />,
@@ -352,6 +367,11 @@ const RoomsAccomodationData = {
           isTrue: true,
           label: "Ensuite Bathroom",
         },
+        {
+          icon: <Refrigerator />,
+          isTrue: true,
+          label: "Refrigerator",
+        }
       ],
 
       images: [
@@ -398,7 +418,7 @@ const RoomsAccomodationData = {
         {
           icon: <CentralizedAC />,
           isTrue: true,
-          label: "Centralized AC",
+          label: "AC",
         },
         {
           icon: <TeaKettle />,
@@ -411,9 +431,9 @@ const RoomsAccomodationData = {
           label: "Closet",
         },
         {
-          icon: <LoungeChair />,
+          icon: <MountainView />,
           isTrue: true,
-          label: "Lounge Chair",
+          label: "Mountain View",
         },
         {
           icon: <WaterBottles />,
@@ -421,9 +441,9 @@ const RoomsAccomodationData = {
           label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <HairDryer />,
+          icon: <BalconyWithCoffeeTable />,
           isTrue: true,
-          label: "Hair Dryer",
+          label: "Balcony With Coffee Table",
         },
         {
           icon: <LandlineTelephone />,
@@ -474,7 +494,7 @@ const RoomsAccomodationData = {
         {
           icon: <CentralizedAC />,
           isTrue: true,
-          label: "Centralized AC",
+          label: "AC",
         },
         {
           icon: <TeaKettle />,
@@ -487,9 +507,9 @@ const RoomsAccomodationData = {
           label: "Closet",
         },
         {
-          icon: <LoungeChair />,
+          icon: <HairDryer />,
           isTrue: true,
-          label: "Lounge Chair",
+          label: "Hair Dryer",
         },
         {
           icon: <WaterBottles />,
@@ -497,9 +517,9 @@ const RoomsAccomodationData = {
           label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <HairDryer />,
+          icon: <DirectPoolAccess />,
           isTrue: true,
-          label: "Hair Dryer",
+          label: "Direct Pool Access",
         },
         {
           icon: <LandlineTelephone />,

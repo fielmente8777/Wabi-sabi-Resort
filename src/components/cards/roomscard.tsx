@@ -39,7 +39,7 @@ function Roomscard({
           {images.map((item, index) => {
             return (
               <SwiperSlide key={index}>
-                <div className="w-full h-[33.875rem] overflow-hidden shadow-xl relative aspect-[4/4]">
+                <div className="w-full lg:h-[33.875rem] overflow-hidden shadow-xl relative aspect-[4/4]">
                   <Image
                     src={item.src}
                     alt="test"
@@ -118,12 +118,12 @@ interface AmenitiesCardProps {
 
 export const AmenitiesCard: React.FC<AmenitiesCardProps> = ({ item }) => {
   return (
-    <div className="flex flex-col items-center gap-3 justify-between max-md:min-h-[5rem] group ">
-      <span className="group-hover:-translate-y-1 group-[&:hover_]:scale-110 duration-300 transition ">
+    <div className="flex flex-col items-center gap-3 justify-between max-md:min-h-[5rem] group">
+      <span className="group-hover:-translate-y-1 group-[&:hover_]:scale-110 duration-300 transition max-md:pt-4">
         {" "}
         {item.icon}
       </span>
-      <span className="text-sm lg:text-base text-primary text-center group-[&:hover_]:scale-95 group-[&:hover_]:-translate-y-1 duration-300 transition">
+      <span className="text-sm lg:text-base text-primary w-[7rem] text-center group-[&:hover_]:scale-95 group-[&:hover_]:-translate-y-1 duration-300 transition">
         {item.label}
       </span>
     </div>

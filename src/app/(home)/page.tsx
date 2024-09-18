@@ -20,6 +20,11 @@ import Sup1 from "../../../public/images/Sup/sup1_11zon.avif";
 import Sup2 from "../../../public/images/Sup/sup2_11zon.avif";
 import Sup3 from "../../../public/images/Sup/sup3_11zon.avif";
 
+// king
+import King1 from "../../../public/images/king/king (1)_11zon.avif";
+import King2 from "../../../public/images/king/king (2)_11zon.avif";
+import King3 from "../../../public/images/king/king (3)_11zon.avif";
+
 import Activities1 from "../../../public/images/activiteis (1)_10_11zon.avif";
 import Activities2 from "../../../public/images/activiteis (2)_11_11zon.avif";
 
@@ -76,9 +81,9 @@ const RoomsAccomodationData = {
 
   items: [
     {
-      title: "Premium Suite",
+      title: "King Room",
       subtitle:
-        "Take a splash into the infinity pool right as you walk out of your room. Premium Suites have spacious living and bedroom space with full height glass windows and doors and three- side nature view. These suites have custom-made furniture, created for total comfort, handpicked flooring and matte finished sanitaryware that makes the entire space opulently cozy styling them for a delightful experience.",
+        "Escape to luxury in our King Rooms at Wabi-Sabi Resort. Experience unparalleled comfort and sophistication with lavish furnishings, an ensuite bathroom, and a private balcony offering stunning views. Indulge in relaxation at every moment of your stay with us.",
       accomodation: [
         {
           icon: <BedService />,
@@ -93,7 +98,7 @@ const RoomsAccomodationData = {
         {
           icon: <CentralizedAC />,
           isTrue: true,
-          label: "Centralized AC",
+          label: "AC",
         },
         {
           icon: <TeaKettle />,
@@ -133,15 +138,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Sup3,
+          src: King1,
           alt: "document1",
         },
         {
-          src: Sup2,
+          src: King2,
           alt: "document1",
         },
         {
-          src: Sup1,
+          src: King3,
           alt: "document1",
         },
       ],
@@ -151,6 +156,82 @@ const RoomsAccomodationData = {
         href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
+    // {
+    //   title: "Premium Suite",
+    //   subtitle:
+    //     "Take a splash into the infinity pool right as you walk out of your room. Premium Suites have spacious living and bedroom space with full height glass windows and doors and three- side nature view. These suites have custom-made furniture, created for total comfort, handpicked flooring and matte finished sanitaryware that makes the entire space opulently cozy styling them for a delightful experience.",
+    //   accomodation: [
+    //     {
+    //       icon: <BedService />,
+    //       isTrue: true,
+    //       label: "King Size Bed",
+    //     },
+    //     {
+    //       icon: <LEDTelevision />,
+    //       isTrue: true,
+    //       label: "LED Television",
+    //     },
+    //     {
+    //       icon: <CentralizedAC />,
+    //       isTrue: true,
+    //       label: "AC",
+    //     },
+    //     {
+    //       icon: <TeaKettle />,
+    //       isTrue: true,
+    //       label: "Tea Kettle",
+    //     },
+    //     {
+    //       icon: <Closet />,
+    //       isTrue: true,
+    //       label: "Closet",
+    //     },
+    //     {
+    //       icon: <LoungeChair />,
+    //       isTrue: true,
+    //       label: "Lounge Chair",
+    //     },
+    //     {
+    //       icon: <WaterBottles />,
+    //       isTrue: true,
+    //       label: "1/2 Ltr 2 Water Bottles",
+    //     },
+    //     {
+    //       icon: <HairDryer />,
+    //       isTrue: true,
+    //       label: "Hair Dryer",
+    //     },
+    //     {
+    //       icon: <LandlineTelephone />,
+    //       isTrue: true,
+    //       label: "Landline Telephone",
+    //     },
+    //     {
+    //       icon: <EnsuiteBathroom />,
+    //       isTrue: true,
+    //       label: "Ensuite Bathroom",
+    //     },
+    //   ],
+    //   images: [
+    //     {
+    //       src: Sup3,
+    //       alt: "document1",
+    //     },
+    //     {
+    //       src: Sup2,
+    //       alt: "document1",
+    //     },
+    //     {
+    //       src: Sup1,
+    //       alt: "document1",
+    //     },
+    //   ],
+
+    //   link: {
+    //     label: "Book now",
+    //     href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
+    //   },
+    // },
     // {
     //   title: "Superior Suite",
     //   subtitle:
