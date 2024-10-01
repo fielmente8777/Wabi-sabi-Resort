@@ -20,19 +20,25 @@ import Sup1 from "../../../public/images/Sup/sup1_11zon.avif";
 import Sup2 from "../../../public/images/Sup/sup2_11zon.avif";
 import Sup3 from "../../../public/images/Sup/sup3_11zon.avif";
 
+// king
+import King1 from "../../../public/images/king/king (1)_11zon.avif";
+import King2 from "../../../public/images/king/king (2)_11zon.avif";
+import King3 from "../../../public/images/king/king (3)_11zon.avif";
+
 import Activities1 from "../../../public/images/activiteis (1)_10_11zon.avif";
 import Activities2 from "../../../public/images/activiteis (2)_11_11zon.avif";
 
 import {
   BedService,
-  Cloth,
-  Cup,
-  FoodService,
-  Heater,
-  Lotus,
-  PlateWithSpoon,
-  Verified,
-  Wifi,
+  CentralizedAC,
+  Closet,
+  EnsuiteBathroom,
+  HairDryer,
+  LandlineTelephone,
+  LEDTelevision,
+  LoungeChair,
+  TeaKettle,
+  WaterBottles,
 } from "@/icons/icons";
 import Events from "./components/events";
 import Nearby from "./components/nearby";
@@ -46,6 +52,7 @@ import { BannerProps } from "@/@types/types";
 
 const BannerData: BannerProps = {
   // title: "EVENTS",
+<<<<<<< HEAD
   // video: {
   //   src: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
   //   alt: "event-bg-image",
@@ -54,6 +61,12 @@ const BannerData: BannerProps = {
   embedVideo: {
     src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
     hrefLink: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
+=======
+  embedVideo: {
+    src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
+    link: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
+    poster: "images/HomeBackground.avif",
+>>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
   },
 };
 
@@ -80,58 +93,72 @@ const RoomsAccomodationData = {
 
   items: [
     {
-      title: "Premium Suite",
+      title: "King Room",
       subtitle:
-        "Take a splash into the infinity pool right as you walk out of your room. Premium Suites have spacious living and bedroom space with full height glass windows and doors and three- side nature view. These suites have custom-made furniture, created for total comfort, handpicked flooring and matte finished sanitaryware that makes the entire space opulently cozy styling them for a delightful experience.",
+        "Escape to luxury in our King Rooms at Wabi-Sabi Resort. Experience unparalleled comfort and sophistication with lavish furnishings, an ensuite bathroom, and a private balcony offering stunning views. Indulge in relaxation at every moment of your stay with us.",
       accomodation: [
-        {
-          icon: <FoodService />,
-          isTrue: true,
-        },
         {
           icon: <BedService />,
           isTrue: true,
+          label: "King Size Bed",
         },
         {
-          icon: <Verified />,
+          icon: <LEDTelevision />,
           isTrue: true,
+          label: "LED Television",
         },
         {
-          icon: <Lotus />,
+          icon: <CentralizedAC />,
           isTrue: true,
+          label: "AC",
         },
         {
-          icon: <Cup />,
+          icon: <TeaKettle />,
           isTrue: true,
+          label: "Tea Kettle",
         },
         {
-          icon: <Wifi />,
+          icon: <Closet />,
           isTrue: true,
+          label: "Closet",
         },
         {
-          icon: <Heater />,
+          icon: <LoungeChair />,
           isTrue: true,
+          label: "Lounge Chair",
         },
         {
-          icon: <PlateWithSpoon />,
+          icon: <WaterBottles />,
           isTrue: true,
+          label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <Cloth />,
+          icon: <HairDryer />,
           isTrue: true,
+          label: "Hair Dryer",
+        },
+        {
+          icon: <LandlineTelephone />,
+          isTrue: true,
+          label: "Landline Telephone",
+        },
+        {
+          icon: <EnsuiteBathroom />,
+          isTrue: true,
+          label: "Ensuite Bathroom",
         },
       ],
       images: [
         {
-          src: Sup3,
+          src: King1,
           alt: "document1",
         },
         {
-          src: Sup2,
+          src: King2,
           alt: "document1",
         },
         {
-          src: Sup1,
+          src: King3,
           alt: "document1",
         },
       ],
@@ -141,72 +168,148 @@ const RoomsAccomodationData = {
         href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
-    {
-      title: "Superior Suite",
-      subtitle:
-        "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have great sit-out area with fully airconditioned bedroom and humungous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
-      accomodation: [
-        {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
-          icon: <BedService />,
-          isTrue: true,
-        },
-        {
-          icon: <Verified />,
-          isTrue: true,
-        },
-        {
-          icon: <Lotus />,
-          isTrue: true,
-        },
-        {
-          icon: <Cup />,
-          isTrue: true,
-        },
-        {
-          icon: <Wifi />,
-          isTrue: true,
-        },
-        {
-          icon: <Heater />,
-          isTrue: true,
-        },
-        {
-          icon: <PlateWithSpoon />,
-          isTrue: true,
-        },
-        {
-          icon: <Cloth />,
-          isTrue: true,
-        },
-      ],
-      images: [
-        {
-          src: Pre0,
-          alt: "document1",
-        },
-        {
-          src: Pre1,
-          alt: "document1",
-        },
-        {
-          src: Pre2,
-          alt: "document1",
-        },
-        // {
-        //   src: Pre3,
-        //   alt: "document1",
-        // },
-      ],
+    // {
+    //   title: "Premium Suite",
+    //   subtitle:
+    //     "Take a splash into the infinity pool right as you walk out of your room. Premium Suites have spacious living and bedroom space with full height glass windows and doors and three- side nature view. These suites have custom-made furniture, created for total comfort, handpicked flooring and matte finished sanitaryware that makes the entire space opulently cozy styling them for a delightful experience.",
+    //   accomodation: [
+    //     {
+    //       icon: <BedService />,
+    //       isTrue: true,
+    //       label: "King Size Bed",
+    //     },
+    //     {
+    //       icon: <LEDTelevision />,
+    //       isTrue: true,
+    //       label: "LED Television",
+    //     },
+    //     {
+    //       icon: <CentralizedAC />,
+    //       isTrue: true,
+    //       label: "AC",
+    //     },
+    //     {
+    //       icon: <TeaKettle />,
+    //       isTrue: true,
+    //       label: "Tea Kettle",
+    //     },
+    //     {
+    //       icon: <Closet />,
+    //       isTrue: true,
+    //       label: "Closet",
+    //     },
+    //     {
+    //       icon: <LoungeChair />,
+    //       isTrue: true,
+    //       label: "Lounge Chair",
+    //     },
+    //     {
+    //       icon: <WaterBottles />,
+    //       isTrue: true,
+    //       label: "1/2 Ltr 2 Water Bottles",
+    //     },
+    //     {
+    //       icon: <HairDryer />,
+    //       isTrue: true,
+    //       label: "Hair Dryer",
+    //     },
+    //     {
+    //       icon: <LandlineTelephone />,
+    //       isTrue: true,
+    //       label: "Landline Telephone",
+    //     },
+    //     {
+    //       icon: <EnsuiteBathroom />,
+    //       isTrue: true,
+    //       label: "Ensuite Bathroom",
+    //     },
+    //   ],
+    //   images: [
+    //     {
+    //       src: Sup3,
+    //       alt: "document1",
+    //     },
+    //     {
+    //       src: Sup2,
+    //       alt: "document1",
+    //     },
+    //     {
+    //       src: Sup1,
+    //       alt: "document1",
+    //     },
+    //   ],
 
-      link: {
-        label: "Book now",
-        href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
-      },
-    },
+    //   link: {
+    //     label: "Book now",
+    //     href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
+    //   },
+    // },
+    // {
+    //   title: "Superior Suite",
+    //   subtitle:
+    //     "Uplifted from the ground level, with a pleasing view throughout, Superior Suites have great sit-out area with fully airconditioned bedroom and humungous private balcony that are designed to provide an excellent view of the dam and magnificent scenery of the nature around. Luxury and lifestyle are defined differently here.",
+    //   accomodation: [
+    //     {
+    //       icon: <FoodService />,
+    //       isTrue: true,
+    //     },
+    //     {
+    //       icon: <BedService />,
+    //       isTrue: true,
+    //     },
+    //     {
+    //       icon: <Verified />,
+    //       isTrue: true,
+    //     },
+    //     {
+    //       icon: <Lotus />,
+    //       isTrue: true,
+    //     },
+    //     {
+    //       icon: <Cup />,
+    //       isTrue: true,
+    //     },
+    //     {
+    //       icon: <Wifi />,
+    //       isTrue: true,
+    //     },
+    //     {
+    //       icon: <Heater />,
+    //       isTrue: true,
+    //     },
+    //     {
+    //       icon: <PlateWithSpoon />,
+    //       isTrue: true,
+    //     },
+    //     {
+    //       icon: <Cloth />,
+    //       isTrue: true,
+    //     },
+    //   ],
+    //   images: [
+    //     {
+    //       src: Pre0,
+    //       alt: "document1",
+    //     },
+    //     {
+    //       src: Pre1,
+    //       alt: "document1",
+    //     },
+    //     {
+    //       src: Pre2,
+    //       alt: "document1",
+    //     },
+    //     // {
+    //     //   src: Pre3,
+    //     //   alt: "document1",
+    //     // },
+    //   ],
+
+    //   link: {
+    //     label: "Book now",
+    //     href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
+    //   },
+    // },
   ],
   button: true,
 };
@@ -351,7 +454,7 @@ export default function Home() {
       </div>
 
       <div className="md:py-12 py-6">
-        <Events {...EventsData} bgImg={true} />
+        <Events {...EventsData} bgImg={true} video={true} />
       </div>
 
       <div className="md:py-12 py-6">

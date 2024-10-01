@@ -12,11 +12,13 @@ function Hotelfacilities({ title, items }: HotelFacilitiesProps) {
     <div className="max-w-7xl mx-auto px-6">
       <Sectionheading title={title} />
 
-      <div className="mt-10 hidden md:grid lg:grid-cols-5 grid-cols-3 gap-16">
+      <div className="mt-10 hidden md:grid lg:grid-cols-5 grid-cols-3 gap-16 ">
         {items.map((item, index) => (
-          <div className="flex flex-col items-center gap-6" key={index}>
-            <div>{item.icon}</div>
-            <p className="text-md uppercase font-semibold text-[#54647B]">
+          <div className="flex flex-col items-center gap-6 group" key={index}>
+            <div className="group-hover:-translate-y-2 group-[&:hover_]:scale-110 duration-300 transition">
+              {item.icon}
+            </div>
+            <p className="text-md uppercase font-semibold text-[#54647B] group-[&:hover_]:scale-95 group-[&:hover_]:-translate-y-1 duration-300 transition">
               {item.title}
             </p>
           </div>

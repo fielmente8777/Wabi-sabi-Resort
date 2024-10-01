@@ -7,6 +7,10 @@ import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import bgImage from "../../../../public/images/q 1.avif";
+import Banner from "@/components/banner/banner";
+import Videocard from "@/components/Video/Videocard";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay, Navigation } from "swiper/modules";
 
 function Events({
   title,
@@ -18,7 +22,45 @@ function Events({
   items,
   activities,
   bgImg,
+  video,
 }: EventsProps) {
+  interface VideocardProps {
+    src: string;
+    href: string;
+    label: string;
+    thumbnail: string;
+  }
+  const videoData: VideocardProps[] = [
+    {
+      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Things-to-do-in-Nashik.mp4",
+      href: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
+      label:
+        "Things to do in Nashik | Wabi Sabi Resort - Igatpuri | Sula Vineyards | Sadhana Chulivarchi Misal",
+      thumbnail: "/images/youtube/1.png",
+    },
+    {
+      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort%2C+Igatpuri+(The+best+Resort).+Full+room+Tour.+Budget+friendly+Resort..mp4",
+      href: "https://www.youtube.com/watch?v=_7CwSEzi2wc",
+      label:
+        "Wabi Sabi Resort, Igatpuri (The best Resort). Full room Tour. Budget friendly Resort.",
+      thumbnail: "/images/youtube/2.png",
+    },
+    {
+      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Dayout++wabi+sabi++resort+anniversary+special+husband+wife+couple++5th+anniversary.mp4",
+      href: "https://www.youtube.com/watch?v=pMK-8iyaS8c",
+      label:
+        "Dayout || wabi sabi || resort || anniversary special || husband wife || couple || 5th anniversary",
+      thumbnail: "/images/youtube/3.png",
+    },
+    {
+      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Weekend+Getaway+near+Mumbai+Wabi+Sabi+Resort++Luxury+resorts++Igatpuri+Villas++Kasara+Ghat.mp4",
+      href: "https://www.youtube.com/watch?v=HdKul1ViDLg",
+      label:
+        "Weekend Getaway near Mumbai | Wabi Sabi Resort | Luxury resorts | Igatpuri Villas | Kasara Ghat",
+      thumbnail: "/images/youtube/4.png",
+    },
+  ];
+
   return (
     <div className="">
       <div className="max-w-7xl px-4 mx-auto">
@@ -30,7 +72,6 @@ function Events({
           src={image.src}
           alt={image.alt}
           priority={true}
-          
           fill
           className="object-cover hover:scale-110 duration-500 rounded-sm"
         />
@@ -49,12 +90,48 @@ function Events({
         </Link>
       </div>
 
+      {video && (
+        <div className="md:pt-12 pt-6">
+          <div className="max-w-7xl mx-auto max-md:px-5">
+            <Sectionheading title={"Featured In"} />
+            <div className="lg:mt-9 mt-6 max-md:hidden pb-8 grid grid-cols-4 gap-4">
+              {videoData.map((item, index) => (
+                <Videocard key={index} {...item} />
+              ))}
+            </div>
+            <div className="lg:hidden pt-8">
+              <Swiper
+                slidesPerView={1}
+                spaceBetween={0}
+                navigation={true}
+                // autoplay={{ delay: 3000, disableOnInteraction: false }}
+                modules={[Autoplay, Navigation]}
+                className="w-full h-full room_swiper"
+              >
+                {videoData.map((item, index) => (
+                  <SwiperSlide key={index}>
+                    <Videocard {...item} />
+                  </SwiperSlide>
+                ))}
+              </Swiper>
+            </div>
+            <div className="flex px-4 justify-center lg:mt-7 mt-6">
+              <Link
+                href="/contact"
+                className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
+              >
+                GET IN TOUCH
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
+
       {bgImg && (
         <div className="max-w-[1700px] mx-auto !px-0 mt-10 relative aspect-[17/9]">
           <Image
             src={bgImage}
             priority={true}
-            
             alt="bg"
             fill
             className="object-cover"
@@ -68,7 +145,6 @@ function Events({
               <div className="w-full h-full">
                 <Image
                   priority={true}
-                  
                   src={item.src}
                   alt={item.alt}
                   className="object-cover rounded-sm w-full h-full"

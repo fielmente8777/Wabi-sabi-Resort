@@ -46,7 +46,11 @@ const SEOVideo: React.FC<VideoProps> = ({
         preload={preload}
         title={title}
         controlsList="nodownload"
+<<<<<<< HEAD
         className="w-full h-full object-cover"
+=======
+        className="w-full h-full object-cover overflow-hidden"
+>>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
       >
         {tracks.map((track, index) => (
           <track

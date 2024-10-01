@@ -20,7 +20,7 @@ const Grid: React.FC<GridProps> = ({ gridPattern, gDatas }) => {
   };
 
   return (
-    <div className="lg:grid grid-cols-5 auto-rows-[224px] grid-flow-row gap-[.55rem] hidden">
+    <div className="lg:grid grid-cols-5 auto-rows-[240px] grid-flow-row gap-[.55rem] hidden">
       {gDatas.map((src, index) => (
         <div
           key={index}

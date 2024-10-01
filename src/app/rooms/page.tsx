@@ -5,23 +5,28 @@ import Hotelfacilities from "./components/hotelfacilities";
 
 import {
   AirConditioning,
-  BedService,
   CardCredit,
-  Cloth,
-  Cup,
-  FoodService,
   FreeWifi,
-  Heater,
   HotelFood,
   HouseKeeping,
   Jacuzzi,
-  Lotus,
   MiniBaar,
   Parking,
-  PlateWithSpoon,
-  RoomDining,
-  Verified,
-  Wifi,
+  BedService,
+  CentralizedAC,
+  Closet,
+  EnsuiteBathroom,
+  HairDryer,
+  LandlineTelephone,
+  LEDTelevision,
+  LoungeChair,
+  TeaKettle,
+  WaterBottles,
+  SofaCumBed,
+  Refrigerator,
+  DirectPoolAccess,
+  BalconyWithCoffeeTable,
+  MountainView,
 } from "@/icons/icons";
 
 import King1 from "../../../public/images/king/king (1)_11zon.avif";
@@ -75,40 +80,54 @@ const RoomsAccomodationData = {
         "Escape to luxury in our King Rooms at Wabi-Sabi Resort. Experience unparalleled comfort and sophistication with lavish furnishings, an ensuite bathroom, and a private balcony offering stunning views. Indulge in relaxation at every moment of your stay with us.",
       accomodation: [
         {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
           icon: <BedService />,
           isTrue: true,
+          label: "King Size Bed",
         },
         {
-          icon: <Verified />,
+          icon: <LEDTelevision />,
           isTrue: true,
+          label: "LED Television",
         },
         {
-          icon: <Lotus />,
+          icon: <CentralizedAC />,
           isTrue: true,
+          label: "AC",
         },
         {
-          icon: <Cup />,
+          icon: <TeaKettle />,
           isTrue: true,
+          label: "Tea Kettle",
         },
         {
-          icon: <Wifi />,
+          icon: <Closet />,
           isTrue: true,
+          label: "Closet",
         },
         {
-          icon: <Heater />,
+          icon: <LoungeChair />,
           isTrue: true,
+          label: "Lounge Chair",
         },
         {
-          icon: <PlateWithSpoon />,
+          icon: <WaterBottles />,
           isTrue: true,
+          label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <Cloth />,
+          icon: <HairDryer />,
           isTrue: true,
+          label: "Hair Dryer",
+        },
+        {
+          icon: <LandlineTelephone />,
+          isTrue: true,
+          label: "Landline Telephone",
+        },
+        {
+          icon: <EnsuiteBathroom />,
+          isTrue: true,
+          label: "Ensuite Bathroom",
         },
       ],
       images: [
@@ -137,40 +156,59 @@ const RoomsAccomodationData = {
         "Indulge in the pinnacle of opulence with our Royal Suites at Wabi-Sabi Resort. Every detail is meticulously crafted to perfection, including a luxurious ensuite bathroom. Your stay in our Royal Suites promises an unforgettable experience of luxury and indulgence.",
       accomodation: [
         {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
           icon: <BedService />,
           isTrue: true,
+          label: "King Size Bed",
         },
         {
-          icon: <Verified />,
+          icon: <LEDTelevision />,
           isTrue: true,
+          label: "LED Television",
         },
         {
-          icon: <Lotus />,
+          icon: <CentralizedAC />,
           isTrue: true,
+          label: "AC",
         },
         {
-          icon: <Cup />,
+          icon: <TeaKettle />,
           isTrue: true,
+          label: "Tea Kettle",
         },
         {
-          icon: <Wifi />,
+          icon: <Closet />,
           isTrue: true,
+          label: "Closet",
         },
         {
-          icon: <Heater />,
+          icon: <SofaCumBed />,
           isTrue: true,
+          label: "Sofa Cum Bed",
         },
         {
-          icon: <PlateWithSpoon />,
+          icon: <WaterBottles />,
           isTrue: true,
+          label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <Cloth />,
+          icon: <Refrigerator />,
           isTrue: true,
+          label: "Refrigerator",
+        },
+        {
+          icon: <LandlineTelephone />,
+          isTrue: true,
+          label: "Landline Telephone",
+        },
+        {
+          icon: <EnsuiteBathroom />,
+          isTrue: true,
+          label: "Ensuite Bathroom",
+        },
+        {
+          icon: <DirectPoolAccess />,
+          isTrue: true,
+          label: "Direct Pool Access",
         },
       ],
       images: [
@@ -199,41 +237,60 @@ const RoomsAccomodationData = {
         "Step into luxury with a splash in our infinity pool, just outside your room. Our Premium Suites offer spacious living and bedroom areas with full-height glass windows and doors, providing breathtaking three-sided nature views. Enjoy custom-made furniture designed for total comfort, handpicked flooring, and matte-finished sanitaryware, creating an opulently cozy and delightful experience.",
       accomodation: [
         {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
           icon: <BedService />,
           isTrue: true,
+          label: "King Size Bed",
         },
         {
-          icon: <Verified />,
+          icon: <LEDTelevision />,
           isTrue: true,
+          label: "LED Television",
         },
         {
-          icon: <Lotus />,
+          icon: <CentralizedAC />,
           isTrue: true,
+          label: "AC",
         },
         {
-          icon: <Cup />,
+          icon: <TeaKettle />,
           isTrue: true,
+          label: "Tea Kettle",
         },
         {
-          icon: <Wifi />,
+          icon: <Closet />,
           isTrue: true,
+          label: "Closet",
         },
         {
-          icon: <Heater />,
+          icon: <Refrigerator />,
           isTrue: true,
+          label: "Refrigerator",
         },
         {
-          icon: <PlateWithSpoon />,
+          icon: <WaterBottles />,
           isTrue: true,
+          label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <Cloth />,
+          icon: <BalconyWithCoffeeTable />,
           isTrue: true,
+          label: "Balcony With Coffee Table",
         },
+        {
+          icon: <LandlineTelephone />,
+          isTrue: true,
+          label: "Landline Telephone",
+        },
+        {
+          icon: <EnsuiteBathroom />,
+          isTrue: true,
+          label: "Ensuite Bathroom",
+        },
+        {
+          icon: <SofaCumBed />,
+          isTrue: true,
+          label: "Sofa Cum Bed",
+        }
       ],
       images: [
         {
@@ -261,41 +318,60 @@ const RoomsAccomodationData = {
         "Elevated for a panoramic view, our Superior Suites offer a delightful sit-out area, a fully air-conditioned bedroom, and an expansive private balcony with stunning views of the dam and surrounding natural beauty. Here, luxury and lifestyle are redefined to provide an exceptional experience.",
       accomodation: [
         {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
           icon: <BedService />,
           isTrue: true,
+          label: "King Size Bed",
         },
         {
-          icon: <Verified />,
+          icon: <LEDTelevision />,
           isTrue: true,
+          label: "LED Television",
         },
         {
-          icon: <Lotus />,
+          icon: <CentralizedAC />,
           isTrue: true,
+          label: "AC",
         },
         {
-          icon: <Cup />,
+          icon: <TeaKettle />,
           isTrue: true,
+          label: "Tea Kettle",
         },
         {
-          icon: <Wifi />,
+          icon: <Closet />,
           isTrue: true,
+          label: "Closet",
         },
         {
-          icon: <Heater />,
+          icon: <SofaCumBed />,
           isTrue: true,
+          label: "Sofa Cum Bed",
         },
         {
-          icon: <PlateWithSpoon />,
+          icon: <WaterBottles />,
           isTrue: true,
+          label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <Cloth />,
+          icon: <BalconyWithCoffeeTable />,
           isTrue: true,
+          label: "Balcony With Coffee Table",
         },
+        {
+          icon: <LandlineTelephone />,
+          isTrue: true,
+          label: "Landline Telephone",
+        },
+        {
+          icon: <EnsuiteBathroom />,
+          isTrue: true,
+          label: "Ensuite Bathroom",
+        },
+        {
+          icon: <Refrigerator />,
+          isTrue: true,
+          label: "Refrigerator",
+        }
       ],
 
       images: [
@@ -323,47 +399,61 @@ const RoomsAccomodationData = {
         href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
       },
     },
-    
+
     {
       title: "Swiss AC Tents",
       subtitle:
         "Enjoy a unique experience in our beautifully crafted Swiss tents at Wabi-Sabi Resort. Each tent is meticulously designed, featuring an attached washroom and a balcony with breathtaking mountain views. Relax in nature’s embrace and experience the perfect blend of comfort and natural beauty.",
       accomodation: [
         {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
           icon: <BedService />,
           isTrue: true,
+          label: "King Size Bed",
         },
         {
-          icon: <Verified />,
+          icon: <LEDTelevision />,
           isTrue: true,
+          label: "LED Television",
         },
         {
-          icon: <Lotus />,
+          icon: <CentralizedAC />,
           isTrue: true,
+          label: "AC",
         },
         {
-          icon: <Cup />,
+          icon: <TeaKettle />,
           isTrue: true,
+          label: "Tea Kettle",
         },
         {
-          icon: <Wifi />,
+          icon: <Closet />,
           isTrue: true,
+          label: "Closet",
         },
         {
-          icon: <Heater />,
+          icon: <MountainView />,
           isTrue: true,
+          label: "Mountain View",
         },
         {
-          icon: <PlateWithSpoon />,
+          icon: <WaterBottles />,
           isTrue: true,
+          label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <Cloth />,
+          icon: <BalconyWithCoffeeTable />,
           isTrue: true,
+          label: "Balcony With Coffee Table",
+        },
+        {
+          icon: <LandlineTelephone />,
+          isTrue: true,
+          label: "Landline Telephone",
+        },
+        {
+          icon: <EnsuiteBathroom />,
+          isTrue: true,
+          label: "Ensuite Bathroom",
         },
       ],
       images: [
@@ -392,40 +482,54 @@ const RoomsAccomodationData = {
         "For a group of friends or family, our 4BHK Villa offers everything for an exclusive and memorable vacation. The villa features full-height glass windows and air-conditioned, well-equipped suites. Enjoy a splash in the private jacuzzi pool and dine in your private sit-out, surrounded by nature's paradise.",
       accomodation: [
         {
-          icon: <FoodService />,
-          isTrue: true,
-        },
-        {
           icon: <BedService />,
           isTrue: true,
+          label: "King Size Bed",
         },
         {
-          icon: <Verified />,
+          icon: <LEDTelevision />,
           isTrue: true,
+          label: "LED Television",
         },
         {
-          icon: <Lotus />,
+          icon: <CentralizedAC />,
           isTrue: true,
+          label: "AC",
         },
         {
-          icon: <Cup />,
+          icon: <TeaKettle />,
           isTrue: true,
+          label: "Tea Kettle",
         },
         {
-          icon: <Wifi />,
+          icon: <Closet />,
           isTrue: true,
+          label: "Closet",
         },
         {
-          icon: <Heater />,
+          icon: <HairDryer />,
           isTrue: true,
+          label: "Hair Dryer",
         },
         {
-          icon: <PlateWithSpoon />,
+          icon: <WaterBottles />,
           isTrue: true,
+          label: "1/2 Ltr 2 Water Bottles",
         },
         {
-          icon: <Cloth />,
+          icon: <DirectPoolAccess />,
           isTrue: true,
+          label: "Direct Pool Access",
+        },
+        {
+          icon: <LandlineTelephone />,
+          isTrue: true,
+          label: "Landline Telephone",
+        },
+        {
+          icon: <EnsuiteBathroom />,
+          isTrue: true,
+          label: "Ensuite Bathroom",
         },
       ],
       images: [

@@ -27,7 +27,11 @@ const BannerData = {
 const BannerDataTwo: BannerProps = {
   embedVideo: {
     src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
+<<<<<<< HEAD
     hrefLink: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
+=======
+    link: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
+>>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
   },
 };
 

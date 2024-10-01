@@ -51,9 +51,17 @@ export interface BannerProps {
     src: string;
     alt: string;
   };
+<<<<<<< HEAD
   embedVideo?:{
     src: string;
     hrefLink: string;
+=======
+  embedVideo?: {
+    src: string;
+    link: string;
+    poster?: string;
+    className?: string;
+>>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
   }
 }
 
@@ -89,6 +97,7 @@ export interface RoomsCardProps {
   accomodation: {
     icon: React.ReactNode;
     isTrue: boolean;
+    label: string;
   }[];
   link: {
     label: string;
@@ -117,6 +126,10 @@ export interface EventsProps {
   description?: string;
   para?: string;
   bgImg?: boolean;
+<<<<<<< HEAD
+=======
+  video?: boolean;
+>>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
   image: {
     src: string | StaticImageData;
     alt: string;
