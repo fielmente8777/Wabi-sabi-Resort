@@ -6,6 +6,8 @@ import React, { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 
 import Roomscard from "@/components/cards/roomscard";
+import RoomCardHome from "./RoomCardHome";
+import { usePathname } from "next/navigation";
 
 function Roomsandaccomodation({
   title,
@@ -13,16 +15,31 @@ function Roomsandaccomodation({
   items,
   button,
 }: RoomsAndAccomodationProps) {
+
+  const pathname = usePathname()
   return (
     <section>
       <div className="max-w-7xl mx-auto px-4">
         <Sectionheading title={title} subtitle={subtitle} />
 
-        <div className="md:mt-16 mt-6 flex flex-col gap-6">
-          {items.map((item, index) => (
-            <Roomscard {...item} index={index} key={index} />
-          ))}
-        </div>
+        {
+          pathname === "/rooms/" ?
+            <div className="md:mt-16 mt-6 flex flex-col gap-6 ">
+              {items.map((item, index) => (
+                <Roomscard {...item} index={index} key={index} />
+              ))}
+            </div>
+
+            :
+
+            <div className="md:mt-16 mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 ">
+              {items.map((item, index) => (
+                <RoomCardHome {...item} index={index} key={index} />
+              ))}
+            </div>
+
+        }
+
 
         {button && (
           <div className="flex justify-center mt-10 ">

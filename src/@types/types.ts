@@ -87,20 +87,22 @@ export interface RoomsAndAccomodationProps {
 export interface RoomsCardProps {
   title: string;
   index?: number;
-  subtitle: string;
-  accomodation: {
+  subtitle?: string;
+  accomodation?: {
     icon: React.ReactNode;
     isTrue: boolean;
     label: string;
   }[];
-  link: {
+  link?: {
     label: string;
     href: string;
   };
-  images: {
+  images?: {
     src: string | StaticImageData;
     alt: string;
   }[];
+  linkto?: string;
+  src?: string | StaticImageData
 }
 
 // @types customer-reviews props
