@@ -51,17 +51,11 @@ export interface BannerProps {
     src: string;
     alt: string;
   };
-<<<<<<< HEAD
-  embedVideo?:{
-    src: string;
-    hrefLink: string;
-=======
   embedVideo?: {
     src: string;
     link: string;
     poster?: string;
     className?: string;
->>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
   }
 }
 
@@ -93,20 +87,22 @@ export interface RoomsAndAccomodationProps {
 export interface RoomsCardProps {
   title: string;
   index?: number;
-  subtitle: string;
-  accomodation: {
+  subtitle?: string;
+  accomodation?: {
     icon: React.ReactNode;
     isTrue: boolean;
     label: string;
   }[];
-  link: {
+  link?: {
     label: string;
     href: string;
   };
-  images: {
+  images?: {
     src: string | StaticImageData;
     alt: string;
   }[];
+  linkto?: string;
+  src?: string | StaticImageData
 }
 
 // @types customer-reviews props
@@ -126,10 +122,7 @@ export interface EventsProps {
   description?: string;
   para?: string;
   bgImg?: boolean;
-<<<<<<< HEAD
-=======
   video?: boolean;
->>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
   image: {
     src: string | StaticImageData;
     alt: string;

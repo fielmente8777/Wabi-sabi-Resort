@@ -9,6 +9,7 @@
   scroll-behavior: smooth;
 }
 
+
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;
@@ -71,39 +72,6 @@ textarea::-webkit-scrollbar {
   }
 }
 
-<<<<<<< HEAD
-.rooms_swiper {
-  .swiper-button-prev,
-  .swiper-button-next {
-    color: white;
-    width: 2.5rem;
-    height: 2.5rem;
-    background-color: #d1ba97bf;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    @media (width<=768px) {
-      width: 2rem;
-      height: 2rem;
-    }
-  }
-
-  .swiper-button-prev:hover,
-  .swiper-button-next:hover {
-    background-color: #063333;
-  }
-  .swiper-button-next:active,
-  .swiper-button-prev:active {
-    background-color: #063333;
-  }
-  .swiper-button-prev::after,
-  .swiper-button-next::after {
-    font-size: 1.4rem;
-    font-weight: bold;
-    @media (width<=768px) {
-      font-size: 1rem;
-=======
 .room_swiper {
   .swiper-button-prev,
   .swiper-button-next {
@@ -156,7 +124,6 @@ textarea::-webkit-scrollbar {
     @media (width<=768px) {
       width: 0.5rem;
       height: 0.5rem;
->>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
     }
   }
 }

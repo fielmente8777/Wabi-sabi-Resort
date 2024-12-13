@@ -58,37 +58,38 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
 
   return (
     <section
-      className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#29422C] bg-opacity-75 transition duration-1000 ease py-5"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#29422C] bg-opacity-75 transition duration-1000 ease py-5"
       onClick={() => setShowModal(false)}
     >
-      <button
-        onClick={() => setShowModal(false)}
-        className="inline-flex items-center justify-center px-4 py-4 text-white bg-[#D5D5D5]/70 hover:bg-[#D5D5D5] rounded-lg mb-3"
-      >
-        <CloseIcon />
-      </button>
+      <div className="max-w-7xl max-md:px-5 w-full flex justify-center relative">
+        <button
+          onClick={() => setShowModal(false)}
+          className="text-white bg-[#D5D5D5]/70 hover:bg-[#D5D5D5] rounded-md p-2 absolute top-1 right-2"
+        >
+          <CloseIcon />
+        </button>
 
-      <div
-        className="relative w-full max-w-3xl aspect-[4/3.5] image-container"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <Image
-          src={src}
-          alt="Full screen view"
-          fill
-          priority={true}
-          
-          className="object-contain cursor-pointer"
-          onClick={toggleFullscreen}
-        />
-        <div className="absolute top-0 left-0 w-full h-full">
-          <div
-            className="w-full h-full cursor-pointer show flex items-end justify-end"
+        <div
+          className="relative w-full max-w-6xl aspect-[4/2.5] image-container"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <Image
+            src={src}
+            alt="Full screen view"
+            fill
+            priority={true}
+            className="object-resize cursor-pointer"
             onClick={toggleFullscreen}
-          >
-            <div className="p-7 hover:bg-[#D1BA97] bg-[#D1BA97]/60 w-max rounded-br-[3rem]">
-              {isFullscreen ? <ZoomOutIcon /> : <ZoomInIcon />}
-            </div>
+          />
+          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 -translate-y-1/2">
+            <button
+              className="w-full h-full cursor-pointer show flex items-end justify-end"
+              onClick={toggleFullscreen}
+            >
+              <div className="p-7 bg-[#D1BA97]/70 w-max rounded-md">
+                {isFullscreen ? <ZoomOutIcon /> : <ZoomInIcon />}
+              </div>
+            </button>
           </div>
         </div>
       </div>

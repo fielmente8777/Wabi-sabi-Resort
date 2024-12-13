@@ -33,16 +33,11 @@ function Roomscard({
           slidesPerView={1}
           spaceBetween={0}
           navigation={true}
-<<<<<<< HEAD
-          modules={[Pagination, Autoplay, Navigation]}
-          className="w-full h-full rooms_swiper"
-=======
           pagination={true}
           modules={[Autoplay, Navigation, Pagination]}
           className="w-full h-full room_swiper"
->>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
         >
-          {images.map((item, index) => {
+          {images?.map((item, index) => {
             return (
               <SwiperSlide key={index}>
                 <div className="w-full lg:h-[33.875rem] overflow-hidden shadow-xl relative aspect-[4/4]">
@@ -61,9 +56,8 @@ function Roomscard({
       </div>
 
       <div
-        className={`flex flex-col gap-6 lg:px-10 lg:py-12 px-3 py-6 ${
-          index! % 2 == 0 ? "md:order-1" : ""
-        }`}
+        className={`flex flex-col gap-6 lg:px-10 lg:py-12 px-3 py-6 ${index! % 2 == 0 ? "md:order-1" : ""
+          }`}
       >
         <h2 className="text-3xl text-center font-semibold text-[#29422C]">
           {title}
@@ -74,7 +68,7 @@ function Roomscard({
         </h2>
 
         <div className="flex max-md:hidden flex-wrap items-center justify-center gap-x-20 gap-y-11 border-y border-y-white px-8 py-5">
-          {accomodation.map(
+          {accomodation?.map(
             (item, index) =>
               item.isTrue && <AmenitiesCard key={index} item={item} />
           )}
@@ -91,7 +85,7 @@ function Roomscard({
             }}
             modules={[Autoplay]}
           >
-            {accomodation.map((item, index) => (
+            {accomodation?.map((item, index) => (
               <SwiperSlide key={index}>
                 {item.isTrue && <AmenitiesCard item={item} />}
               </SwiperSlide>
@@ -99,15 +93,17 @@ function Roomscard({
           </Swiper>
         </div>
 
-        <div className="flex justify-center">
-          <Link
-            href={link.href}
-            target="_blank"
-            className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
-          >
-            {link.label}
-          </Link>
-        </div>
+        {link &&
+          <div className="flex justify-center">
+            <Link
+              href={link.href}
+              target="_blank"
+              className="border border-primary bg-primary text-md px-8 py-2 text-white rounded-sm hover:bg-transparent hover:text-primary duration-300 active:scale-75 hover:scale-105"
+            >
+              {link.label}
+            </Link>
+          </div>
+        }
       </div>
     </div>
   );

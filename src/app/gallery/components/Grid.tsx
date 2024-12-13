@@ -2,6 +2,7 @@
 import Image, { StaticImageData } from "next/image";
 import { useState } from "react";
 import FullScreenImageViewPopUP from "./FullScreenImageViewPopUP";
+import Link from "next/link";
 
 interface GridProps {
   gridPattern: string[];
@@ -19,6 +20,7 @@ const Grid: React.FC<GridProps> = ({ gridPattern, gDatas }) => {
     setShowModal(true);
   };
 
+  console.log(gDatas);
   return (
     <div className="lg:grid grid-cols-5 auto-rows-[240px] grid-flow-row gap-[.55rem] hidden">
       {gDatas.map((src, index) => (
@@ -35,7 +37,7 @@ const Grid: React.FC<GridProps> = ({ gridPattern, gDatas }) => {
             priority={true}
             placeholder="blur"
             fill
-            className="w-full h-full cursor-pointer object-cover hover:scale-110 duration-1000 transition ease-linear"
+            className={`w-full h-full cursor-pointer object-cover hover:scale-110 duration-1000 transition ease-linear`}
           />
         </div>
       ))}

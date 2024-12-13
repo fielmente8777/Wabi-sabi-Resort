@@ -4,15 +4,6 @@ import React from "react";
 import type { BannerProps } from "@/@types/types";
 import SEOVideo from "./SEOVideo";
 import Link from "next/link";
-<<<<<<< HEAD
-// import { motion } from "framer-motion";
-// import ReactPlayer from "react-player/youtube";
-
-const ReactPlayer = dynamic(() => import("react-player"), { ssr: false });
-
-=======
-
->>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
 export default function Banner({
   title,
   image,
@@ -44,23 +35,12 @@ export default function Banner({
         </div>
       )}
 
-<<<<<<< HEAD
-      {video && (
-        <div className="relative w-full lg:aspect-[4/1.67] aspect-[4/2.9] mt-4 ">
-          <ReactPlayer
-            width={"100%"}
-            height={"100%"}
-            // className="w-[1030px] max-md:w-full h-[100%]"
-            url={url}
-            playing={true}
-=======
       {embedVideo && (
         <div className={`relative w-full lg:aspect-[4/1.67] aspect-[4/2.9] ${embedVideo?.className ? embedVideo?.className : "mt-6"}`}>
           <SEOVideo
             src={embedVideo.src}
             title="riviera resort"
             autoPlay={true}
->>>>>>> e151f6e7429c2a7c3b9de12ec62d5a124584ae3a
             loop={true}
             controls={false}
             muted={true}
@@ -94,7 +74,7 @@ export default function Banner({
           <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full">
             <div className="w-full h-full flex justify-center items-center">
               <Link
-                href={embedVideo.hrefLink}
+                href={embedVideo.link}
                 target="_blank"
                 className="text-white hover:text-primary hover:bg-secondary uppercase text-base hover:scale-90 duration-300 px-4 py-3 border-2 font-medium rounded-sm border-secondary hover:border-white overflow-hidden hover:border-[3px] shadow-inner"
               >
