@@ -1,19 +1,19 @@
 import Banner from "@/components/banner/banner";
 import React from "react";
 import Events from "../(home)/components/events";
-import WeddingBackground from "../../../public/images/WeddingBackground_11zon.avif";
-import FlowerImg from "../../../public/images/Flower_15_11zon.avif";
+import WeddingBackground from "../../../public/images/WeddingBackground_11zon.webp";
+import FlowerImg from "../../../public/images/Flower_15_11zon.webp";
 import Form from "../events/components/form";
 
-import PreweddingEvents from "../../../public/images/1 1289507549_1_11zon.avif";
+import PreweddingEvents from "../../../public/images/1 1289507549_1_11zon.webp";
 import WeddingEvents from "./components/wedding-events";
-import Engagement from "../../../public/images/11 1_6_11zon.avif";
-import Tilak from "../../../public/images/2 1160819414_4_11zon.avif";
-import Haldi from "../../../public/images/22 1 (1)_8_11zon.avif";
-import Mehandi from "../../../public/images/1 1289507551_3_11zon.avif";
-import Sangeet from "../../../public/images/11 2_7_11zon.avif";
-import Wedding from "../../../public/images/1 1289507550_2_11zon.avif";
-import Reception from "../../../public/images/2 1160819415_5_11zon.avif";
+import Engagement from "../../../public/images/11 1_6_11zon.webp";
+import Tilak from "../../../public/images/2 1160819414_4_11zon.webp";
+import Haldi from "../../../public/images/22 1 (1)_8_11zon.webp";
+import Mehandi from "../../../public/images/1 1289507551_3_11zon.webp";
+import Sangeet from "../../../public/images/11 2_7_11zon.webp";
+import Wedding from "../../../public/images/1 1289507550_2_11zon.webp";
+import Reception from "../../../public/images/2 1160819415_5_11zon.webp";
 import WeOffer from "./components/Weoffer";
 import { BannerProps } from "@/@types/types";
 

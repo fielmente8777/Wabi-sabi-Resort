@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import React from 'react'
-import bgImage from "../../../../public/images/landingbg.avif"
+import bgImage from "../../../../public/images/landingbg.webp"
 
 const Banner = () => {
     return (

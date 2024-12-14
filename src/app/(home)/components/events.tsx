@@ -6,7 +6,7 @@ import Image from "next/image";
 import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import bgImage from "../../../../public/images/q 1.avif";
+import bgImage from "../../../../public/images/q 1.webp";
 import Banner from "@/components/banner/banner";
 import Videocard from "@/components/Video/Videocard";
 import { Swiper, SwiperSlide } from "swiper/react";

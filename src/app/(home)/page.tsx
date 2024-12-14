@@ -2,36 +2,36 @@ import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";
 import RoomCardHome from "./components/RoomCardHome"
-// import Room2 from "../../../public/images/Room2_35_11zon.avif";
-import HomeBackground from "../../../public/images/HomeBackground.avif";
-import Flower from "../../../public/images/Flower_15_11zon.avif";
-import Nearby1 from "../../../public/images/nearby4_30_11zon.avif";
-import Nearby2 from "../../../public/images/nearby3_29_11zon.avif";
-import Nearby3 from "../../../public/images/nearby2_28_11zon.avif";
-import Nearby4 from "../../../public/images/nearby1_27_11zon.avif";
+// import Room2 from "../../../public/images/Room2_35_11zon.webp";
+import HomeBackground from "../../../public/images/HomeBackground.webp";
+import Flower from "../../../public/images/Flower_15_11zon.webp";
+import Nearby1 from "../../../public/images/nearby4_30_11zon.webp";
+import Nearby2 from "../../../public/images/nearby3_29_11zon.webp";
+import Nearby3 from "../../../public/images/nearby2_28_11zon.webp";
+import Nearby4 from "../../../public/images/nearby1_27_11zon.webp";
 
 // sup
-import Pre0 from "../../../public/images/pre/Room1_34_11zon.avif";
-import Pre1 from "../../../public/images/pre/pre1_11zon.avif";
-import Pre2 from "../../../public/images/pre/pre2_11zon.avif";
-// import Pre3 from "../../../public/images/pre/pre3_11zon.avif"
+import Pre0 from "../../../public/images/pre/Room1_34_11zon.webp";
+import Pre1 from "../../../public/images/pre/pre1_11zon.webp";
+import Pre2 from "../../../public/images/pre/pre2_11zon.webp";
+// import Pre3 from "../../../public/images/pre/pre3_11zon.webp"
 
 // pre
-import Sup1 from "../../../public/images/Sup/sup1_11zon.avif";
-import Sup2 from "../../../public/images/Sup/sup2_11zon.avif";
-import Sup3 from "../../../public/images/Sup/sup3_11zon.avif";
+import Sup1 from "../../../public/images/Sup/sup1_11zon.webp";
+import Sup2 from "../../../public/images/Sup/sup2_11zon.webp";
+import Sup3 from "../../../public/images/Sup/sup3_11zon.webp";
 
 // king
-import King1 from "../../../public/images/king/king (1)_11zon.avif";
-import King2 from "../../../public/images/king/king (2)_11zon.avif";
-import King3 from "../../../public/images/king/king (3)_11zon.avif";
+import King1 from "../../../public/images/king/king (1)_11zon.webp";
+import King2 from "../../../public/images/king/king (2)_11zon.webp";
+import King3 from "../../../public/images/king/king (3)_11zon.webp";
 
-import Activities1 from "../../../public/images/activiteis (1)_10_11zon.avif";
-import Activities2 from "../../../public/images/activiteis (2)_11_11zon.avif";
-import Yama3 from "../../../public/images/yama/yama3_11zon.avif";
+import Activities1 from "../../../public/images/activiteis (1)_10_11zon.webp";
+import Activities2 from "../../../public/images/activiteis (2)_11_11zon.webp";
+import Yama3 from "../../../public/images/yama/yama3_11zon.webp";
 
-import tents1 from "../../../public/images/tents/tents (1).avif";
-import Royal1 from "../../../public/images/royal/royal (1).avif";
+import tents1 from "../../../public/images/tents/tents (1).webp";
+import Royal1 from "../../../public/images/royal/royal (1).webp";
 
 import {
   BedService,
@@ -50,7 +50,7 @@ import Nearby from "./components/nearby";
 import Makeroomforadventure from "./components/makeroomforadventure";
 import Checkinout from "./components/check-in-out";
 
-import AboutImg from "../../../public/images/deck.avif";
+import AboutImg from "../../../public/images/deck.webp";
 import CustomerReviews from "./components/customer-reviews";
 import OurPartners from "./components/OurPartners";
 import { BannerProps } from "@/@types/types";
@@ -59,8 +59,8 @@ const BannerData: BannerProps = {
   // title: "EVENTS",
   embedVideo: {
     src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
-    link: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
-    poster: "images/HomeBackground.avif",
+    link: "https://youtu.be/EE9igHLcJ0M?feature=shared",
+    poster: "images/HomeBackground.webp",
   },
 };
 

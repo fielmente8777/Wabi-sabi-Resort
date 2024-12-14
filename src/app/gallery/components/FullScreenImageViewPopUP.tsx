@@ -64,7 +64,7 @@ const FullScreenImageViewPopUP: React.FC<FullScreenImageViewPopUPProps> = ({
       <div className="max-w-7xl max-md:px-5 w-full flex justify-center relative">
         <button
           onClick={() => setShowModal(false)}
-          className="text-white bg-[#D5D5D5]/70 hover:bg-[#D5D5D5] rounded-md p-2 absolute top-1 right-2"
+          className="text-white bg-[#D5D5D5]/70 hover:bg-[#D5D5D5] z-10 rounded-md p-2 absolute top-1 right-2"
         >
           <CloseIcon />
         </button>

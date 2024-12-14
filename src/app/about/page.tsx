@@ -1,10 +1,10 @@
 import Banner from "@/components/banner/banner";
 import React from "react";
 import Historyofwabisabi from "./components/historyofwabisabi";
-import WabiSabi from "../../../public/images/wabisabi-aboutus.avif";
-import AboutBackground from "../../../public/images/AboutBackground_9_11zon.avif";
+import WabiSabi from "../../../public/images/wabisabi-aboutus.webp";
+import AboutBackground from "../../../public/images/AboutBackground_9_11zon.webp";
 import Makeroomforadventure from "../(home)/components/makeroomforadventure";
-import Img from "../../../public/images/HomeBanner_21_11zon.avif";
+import Img from "../../../public/images/HomeBanner_21_11zon.webp";
 import { Metadata } from "next";
 import ReachUs from "./components/ReachUs";
 import { AirIcon, RoadIcon, TrainIcon } from "@/icons/icons";
@@ -27,7 +27,7 @@ const BannerData = {
 const BannerDataTwo: BannerProps = {
   embedVideo: {
     src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
-    link: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
+    link: "https://youtu.be/EE9igHLcJ0M?feature=shared",
   },
 };
 

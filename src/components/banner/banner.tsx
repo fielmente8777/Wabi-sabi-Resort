@@ -4,6 +4,8 @@ import React from "react";
 import type { BannerProps } from "@/@types/types";
 import SEOVideo from "./SEOVideo";
 import Link from "next/link";
+import LazyLoadedVideo from "./LazyLoadedVideo";
+
 export default function Banner({
   title,
   image,
@@ -37,9 +39,9 @@ export default function Banner({
 
       {embedVideo && (
         <div className={`relative w-full lg:aspect-[4/1.67] aspect-[4/2.9] ${embedVideo?.className ? embedVideo?.className : "mt-6"}`}>
-          <SEOVideo
+          <LazyLoadedVideo
             src={embedVideo.src}
-            title="riviera resort"
+            title="Wabi sabi resort"
             autoPlay={true}
             loop={true}
             controls={false}
@@ -54,29 +56,6 @@ export default function Banner({
                 className="text-white bg-transparent lg:text-base text-sm uppercase font-semibold border-2 border-white border-separate
             px-4 py-3 hover:bg-secondary hover:text-primary duration-700 active:scale-75 hover:scale-105 transition ease-in-out
             rounded-sm"
-              >
-                watch on youtube
-              </Link>
-            </div>
-          </div>
-        </div>
-      )}
-      {embedVideo && (
-        <div className="relative w-full lg:aspect-[4/1.67] aspect-[4/2.9] mt-4">
-          <SEOVideo
-            src={embedVideo.src}
-            title="riviera resort"
-            autoPlay={true}
-            loop={true}
-            controls={false}
-            muted={true}
-          />
-          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-full">
-            <div className="w-full h-full flex justify-center items-center">
-              <Link
-                href={embedVideo.link}
-                target="_blank"
-                className="text-white hover:text-primary hover:bg-secondary uppercase text-base hover:scale-90 duration-300 px-4 py-3 border-2 font-medium rounded-sm border-secondary hover:border-white overflow-hidden hover:border-[3px] shadow-inner"
               >
                 watch on youtube
               </Link>
