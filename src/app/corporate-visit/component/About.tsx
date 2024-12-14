@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import img from "../../../../public/images/AboutBackground_9_11zon.avif";
+import img from "../../../../public/images/AboutBackground_9_11zon.webp";
 
 const About = () => {
   return (
