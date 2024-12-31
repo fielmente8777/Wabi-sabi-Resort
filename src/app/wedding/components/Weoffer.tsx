@@ -18,25 +18,40 @@ import {
   Pagination,
 } from "swiper/modules";
 
-import PreweddingEvents from "../../../../public/images/1 1289507549_1_11zon.webp";
-import Engagement from "../../../../public/images/11 1_6_11zon.webp";
-import Tilak from "../../../../public/images/2 1160819414_4_11zon.webp";
-import Haldi from "../../../../public/images/22 1 (1)_8_11zon.webp";
-import Mehandi from "../../../../public/images/1 1289507551_3_11zon.webp";
-import Sangeet from "../../../../public/images/11 2_7_11zon.webp";
-import Wedding from "../../../../public/images/1 1289507550_2_11zon.webp";
-import Reception from "../../../../public/images/2 1160819415_5_11zon.webp";
-
 const WeOffer = () => {
   const cImage = [
-    { src: PreweddingEvents, width: 800, height: 600 },
-    { src: Engagement, width: 800, height: 600 },
-    { src: Tilak, width: 800, height: 600 },
-    { src: Haldi, width: 800, height: 600 },
-    { src: Mehandi, width: 800, height: 600 },
-    { src: Sangeet, width: 800, height: 600 },
-    { src: Wedding, width: 800, height: 600 },
-    { src: Reception, width: 800, height: 600 },
+    {
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/1+1289507549_1_11zon.webp",
+      alt: "Prewedding Events",
+    },
+    {
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/11+1_6_11zon.webp",
+      alt: "Engagement",
+    },
+    {
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/2+1160819414_4_11zon.webp",
+      alt: "Tilak",
+    },
+    {
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/22+1+(1)_8_11zon.webp",
+      alt: "Haldi",
+    },
+    {
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/1+1289507551_3_11zon.webp",
+      alt: "Mehandi",
+    },
+    {
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/11+2_7_11zon.webp",
+      alt: "Sangeet",
+    },
+    {
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/1+1289507550_2_11zon.webp",
+      alt: "Wedding",
+    },
+    {
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/2+1160819415_5_11zon.webp",
+      alt: "Reception",
+    },
   ];
 
   return (
@@ -86,33 +101,33 @@ const WeOffer = () => {
                 stretch: 100,
                 depth: 600,
                 modifier: 1,
-                // slideShadows: false, // Disable default shadows
+                slideShadows: false, // Disable default shadows
               }}
               modules={[Autoplay, EffectCoverflow, Navigation, Pagination]}
               className="mySwiper we-offer-slider"
             >
-              {cImage.map((img, index) => (
+              {cImage.map((item, index) => (
                 <SwiperSlide key={index} className="h-full swiper-slide">
-                  <Image
-                    priority={true}
-                    
-                    src={img.src}
-                    alt={`image${index}`}
-                    width={img.width}
-                    height={img.height}
-                    className="h-full w-full object-cover rounded-xl"
-                  />
+                  <div className="w-full flex flex-col items-center justify-center gap-4 bg-white">
+                    <div className="relative aspect-[4/2.5] rounded-lg w-full overflow-hidden">
+                      <Image
+                        src={item.src}
+                        alt={item.alt}
+                        fill
+                        className="w-full h-full object-resize"
+                      />
+                    </div>
+                    <h3 className="w-full mt-3 text-[24px] font-semibold text-[#063333] bg-transparent text-center duration-300 transition ease-in-out">
+                      {item.alt}
+                    </h3>
+                  </div>
                 </SwiperSlide>
               ))}
             </Swiper>
           </div>
         </div>
 
-        <div className="w-full mt-5 text-[24px] font-semibold text-[#063333] text-center">
-          Pre-Wedding Events
-        </div>
-
-        <div className="flex justify-center items-center gap-5 w-full mt-8">
+        <div className="flex justify-center items-center gap-5 w-full mt-7">
           <button className="px-3 we-prev">
             <PrevBtnArrow />
           </button>

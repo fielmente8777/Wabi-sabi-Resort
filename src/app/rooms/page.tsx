@@ -29,41 +29,15 @@ import {
   MountainView,
 } from "@/icons/icons";
 
-import King1 from "../../../public/images/king/king (1)_11zon.webp";
-import King2 from "../../../public/images/king/king (2)_11zon.webp";
-import King3 from "../../../public/images/king/king (3)_11zon.webp";
-
-import Royal1 from "../../../public/images/royal/royal (1).webp";
-import Royal2 from "../../../public/images/royal/royal (2).webp";
-import Royal3 from "../../../public/images/royal/royal (3).webp";
-
-import tents1 from "../../../public/images/tents/tents (1).webp";
-import tents2 from "../../../public/images/tents/tents (2).webp";
-import tents3 from "../../../public/images/tents/tents (3).webp";
-
-import Sup1 from "../../../public/images/Sup/sup1_11zon.webp";
-import Sup2 from "../../../public/images/Sup/sup2_11zon.webp";
-import Sup3 from "../../../public/images/Sup/sup3_11zon.webp";
-
-import Yama0 from "../../../public/images/yama/yama4.webp";
-import Yama1 from "../../../public/images/yama/yama1_11zon.webp";
-import Yama2 from "../../../public/images/yama/yama2_11zon.webp";
-import Yama3 from "../../../public/images/yama/yama3_11zon.webp";
-
-import Pre0 from "../../../public/images/pre/Room1_34_11zon.webp";
-import Pre1 from "../../../public/images/pre/pre1_11zon.webp";
-import Pre2 from "../../../public/images/pre/pre2_11zon.webp";
-import Pre3 from "../../../public/images/pre/pre3_11zon.webp";
 
 import { Ri24HoursFill } from "react-icons/ri";
 import { PiGameController } from "react-icons/pi";
 
-import RoomBackground from "../../../public/images/RoomBackground_11zon.webp";
 
 const BannerData = {
   title: "",
   image: {
-    src: RoomBackground,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/RoomBackground_11zon.webp",
     alt: "room-bg-image",
   },
 };
@@ -132,15 +106,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: King1,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/king/king+(1)_11zon.webp",
           alt: "document1",
         },
         {
-          src: King2,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/king/king+(2)_11zon.webp",
           alt: "document1",
         },
         {
-          src: King3,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/king/king+(3)_11zon.webp",
           alt: "document1",
         },
       ],
@@ -213,15 +187,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: Royal1,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/royal/royal+(1).webp",
           alt: "document1",
         },
         {
-          src: Royal2,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/royal/royal+(2).webp",
           alt: "document1",
         },
         {
-          src: Royal3,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/royal/royal+(3).webp",
           alt: "document1",
         },
       ],
@@ -290,19 +264,19 @@ const RoomsAccomodationData = {
           icon: <SofaCumBed />,
           isTrue: true,
           label: "Sofa Cum Bed",
-        }
+        },
       ],
       images: [
         {
-          src: Sup3,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Sup/sup3_11zon.webp",
           alt: "document1",
         },
         {
-          src: Sup2,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Sup/sup2_11zon.webp",
           alt: "document1",
         },
         {
-          src: Sup1,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Sup/sup1_11zon.webp",
           alt: "document1",
         },
       ],
@@ -371,20 +345,20 @@ const RoomsAccomodationData = {
           icon: <Refrigerator />,
           isTrue: true,
           label: "Refrigerator",
-        }
+        },
       ],
 
       images: [
         {
-          src: Pre1,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/pre/pre1_11zon.webp",
           alt: "document1",
         },
         {
-          src: Pre2,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/pre/pre2_11zon.webp",
           alt: "document1",
         },
         {
-          src: Pre0,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/pre/Room1_34_11zon.webp",
           alt: "document1",
         },
 
@@ -458,15 +432,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: tents1,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tents/tents+(1).webp",
           alt: "document1",
         },
         {
-          src: tents2,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tents/tents+(2).webp",
           alt: "document1",
         },
         {
-          src: tents3,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tents/tents+(3).webp",
           alt: "document1",
         },
       ],
@@ -534,23 +508,23 @@ const RoomsAccomodationData = {
       ],
       images: [
         // {
-        //   src: Yama0,
+        //   src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama4.webp",
         //   alt: "document1",
         // },
         {
-          src: Yama3,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama3_11zon.webp",
           alt: "document1",
         },
         {
-          src: Yama0,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama4.webp",
           alt: "document1",
         },
         {
-          src: Yama1,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama1_11zon.webp",
           alt: "document1",
         },
         {
-          src: Yama2,
+          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama2_11zon.webp",
           alt: "document1",
         },
       ],

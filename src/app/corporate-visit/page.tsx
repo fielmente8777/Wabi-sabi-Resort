@@ -1,17 +1,15 @@
 import Banner from "@/components/banner/banner";
-import BannerImg from "../../../public/images/HomeBackground_20_11zon.webp";
 import Form from "../events/components/form";
 import Sectionheading from "@/components/sectionheading/sectionheading";
 import Link from "next/link";
 import Image from "next/image";
-import addImg from "../../../public/images/Rectangle381.webp";
 import About from "./component/About";
 
 const page = () => {
   const BannerData = {
     title: "Corporate Visit",
     image: {
-      src: BannerImg,
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/HomeBackground_20_11zon.webp",
       alt: "Corporate Visit",
     },
   };
@@ -43,7 +41,7 @@ const page = () => {
       <section className="lg:py-14 py-6">
         <div className="max-w-[1600px] mx-auto relative aspect-[4/2]">
           <Image
-            src={addImg}
+            src="https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Rectangle381.webp"
             alt="alt"
             fill
             className="object-cover"

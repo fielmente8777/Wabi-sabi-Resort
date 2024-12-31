@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.scss";
 import Header from "@/components/header/header";
-import WabiSabiLogo from "../../public/images/WabiSabiLogo.webp";
-import WabiSabiLogoFooter from "../../public/images/4 1.webp";
 
 import Footer from "@/components/footer/footer";
 import Script from "next/script";
@@ -19,7 +17,7 @@ export const metadata: Metadata = {
 
 const HeaderData = {
   logo: {
-    src: WabiSabiLogo,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/WabiSabiLogo.webp",
     alt: "wabi-sabi-logo",
   },
   contact: {
@@ -60,7 +58,7 @@ const HeaderData = {
 
 const FooterData = {
   logo: {
-    src: WabiSabiLogoFooter,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/4+1.webp",
     alt: "wabi-sabi-logo",
   },
   description: "",
@@ -120,7 +118,7 @@ export default function RootLayout({
         />
       </head>
 
-      <body className={inter.className} suppressHydrationWarning={true} >
+      <body className={inter.className} suppressHydrationWarning={true}>
         {/* <LenisLayout> */}
         <Header {...HeaderData} />
         {children}

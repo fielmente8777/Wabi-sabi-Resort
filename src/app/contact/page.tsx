@@ -1,6 +1,5 @@
 import React from "react";
 import Banner from "@/components/banner/banner";
-import ContactBackground from "../../../public/images/facade.webp";
 import ContactForm from "./components/contact-form";
 import Makeroomforadventure from "../(home)/components/makeroomforadventure";
 import { Metadata } from "next";
@@ -15,7 +14,7 @@ export const metadata: Metadata = {
 const BannerData = {
   title: "",
   image: {
-    src: ContactBackground,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/facade.webp",
     alt: "event-bg-image",
   },
 };

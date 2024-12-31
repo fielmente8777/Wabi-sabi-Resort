@@ -1,10 +1,8 @@
 import Banner from "@/components/banner/banner";
 import React from "react";
 import Historyofwabisabi from "./components/historyofwabisabi";
-import WabiSabi from "../../../public/images/wabisabi-aboutus.webp";
-import AboutBackground from "../../../public/images/AboutBackground_9_11zon.webp";
+
 import Makeroomforadventure from "../(home)/components/makeroomforadventure";
-import Img from "../../../public/images/HomeBanner_21_11zon.webp";
 import { Metadata } from "next";
 import ReachUs from "./components/ReachUs";
 import { AirIcon, RoadIcon, TrainIcon } from "@/icons/icons";
@@ -19,7 +17,7 @@ export const metadata: Metadata = {
 const BannerData = {
   // title: "About Wabi-Sabi",
   image: {
-    src: AboutBackground,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/AboutBackground_9_11zon.webp",
     alt: "event-bg-image",
   },
 };
@@ -37,7 +35,7 @@ const HistoryData = {
     "Welcome to Wabi-Sabi Resort, where every moment is crafted to create lasting memories. Nestled in the serene beauty of Igatpuri, our resort offers a tranquil escape surrounded by majestic mountains that stretch to the horizon. Enjoy misty mornings with fog rolling in, a gentle sun, and the melodious chirping of splendid birds. Discover colourful butterflies and the delightful chatter of nature's creatures, where the only clock you need is the rhythm of the natural world. Embark on a beautiful journey into nature's wonderland, featuring lush green pastures and towering mountains. Wabi-Sabi Resort is home to over 500 species of plants and trees, creating a haven of peace and natural beauty. Come and immerse yourself in the tranquil embrace of Igatpuri's stunning landscape at Wabi-Sabi Resort.",
 
   image: {
-    src: WabiSabi,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/wabisabi-aboutus.webp",
     alt: "wabi-sabi-img",
   },
   paraone:

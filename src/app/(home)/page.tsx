@@ -1,56 +1,13 @@
 import Banner from "@/components/banner/banner";
 import Aboutus from "./components/aboutus";
 import Roomsandaccomodation from "./components/roomsandaccomodation";
-import RoomCardHome from "./components/RoomCardHome"
-// import Room2 from "../../../public/images/Room2_35_11zon.webp";
-import HomeBackground from "../../../public/images/HomeBackground.webp";
-import Flower from "../../../public/images/Flower_15_11zon.webp";
-import Nearby1 from "../../../public/images/nearby4_30_11zon.webp";
-import Nearby2 from "../../../public/images/nearby3_29_11zon.webp";
-import Nearby3 from "../../../public/images/nearby2_28_11zon.webp";
-import Nearby4 from "../../../public/images/nearby1_27_11zon.webp";
 
-// sup
-import Pre0 from "../../../public/images/pre/Room1_34_11zon.webp";
-import Pre1 from "../../../public/images/pre/pre1_11zon.webp";
-import Pre2 from "../../../public/images/pre/pre2_11zon.webp";
-// import Pre3 from "../../../public/images/pre/pre3_11zon.webp"
 
-// pre
-import Sup1 from "../../../public/images/Sup/sup1_11zon.webp";
-import Sup2 from "../../../public/images/Sup/sup2_11zon.webp";
-import Sup3 from "../../../public/images/Sup/sup3_11zon.webp";
 
-// king
-import King1 from "../../../public/images/king/king (1)_11zon.webp";
-import King2 from "../../../public/images/king/king (2)_11zon.webp";
-import King3 from "../../../public/images/king/king (3)_11zon.webp";
-
-import Activities1 from "../../../public/images/activiteis (1)_10_11zon.webp";
-import Activities2 from "../../../public/images/activiteis (2)_11_11zon.webp";
-import Yama3 from "../../../public/images/yama/yama3_11zon.webp";
-
-import tents1 from "../../../public/images/tents/tents (1).webp";
-import Royal1 from "../../../public/images/royal/royal (1).webp";
-
-import {
-  BedService,
-  CentralizedAC,
-  Closet,
-  EnsuiteBathroom,
-  HairDryer,
-  LandlineTelephone,
-  LEDTelevision,
-  LoungeChair,
-  TeaKettle,
-  WaterBottles,
-} from "@/icons/icons";
 import Events from "./components/events";
 import Nearby from "./components/nearby";
 import Makeroomforadventure from "./components/makeroomforadventure";
-import Checkinout from "./components/check-in-out";
 
-import AboutImg from "../../../public/images/deck.webp";
 import CustomerReviews from "./components/customer-reviews";
 import OurPartners from "./components/OurPartners";
 import { BannerProps } from "@/@types/types";
@@ -60,7 +17,7 @@ const BannerData: BannerProps = {
   embedVideo: {
     src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
     link: "https://youtu.be/EE9igHLcJ0M?feature=shared",
-    poster: "images/HomeBackground.webp",
+    poster: "/images/HomeBackground.webp",
   },
 };
 
@@ -74,15 +31,11 @@ const AboutData = {
   },
   images: [
     {
-      src: AboutImg,
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/deck.webp",
       alt: "about-img",
     },
   ],
 };
-
-
-
-
 
 const RoomsAccomodationData = {
   title: "Accomodation",
@@ -92,33 +45,33 @@ const RoomsAccomodationData = {
   items: [
     {
       title: "King Room",
-      src: King1,
-      linkto: "/rooms"
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/king/king+(1)_11zon.webp",
+      linkto: "/rooms",
     },
     {
       title: "Royal Suite",
-      src: Royal1,
-      linkto: "/rooms"
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/royal/royal+(1).webp",
+      linkto: "/rooms",
     },
     {
       title: "Premium Suite",
-      src: Sup3,
-      linkto: "/rooms"
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Sup/sup3_11zon.webp",
+      linkto: "/rooms",
     },
     {
       title: "Superior Suite",
-      src: Pre1,
-      linkto: "/rooms"
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/pre/pre1_11zon.webp",
+      linkto: "/rooms",
     },
     {
       title: "Swiss AC Tents",
-      src: tents1,
-      linkto: "/rooms"
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tents/tents+(1).webp",
+      linkto: "/rooms",
     },
     {
       title: "Yama Villa",
-      src: Yama3,
-      linkto: "/rooms"
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama3_11zon.webp",
+      linkto: "/rooms",
     },
   ],
   button: true,
@@ -135,8 +88,8 @@ const EventsData = {
     href: "/events",
   },
   image: {
-    src: Flower,
-    alt: "document",
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Flower_15_11zon.webp",
+    alt: "Celebrations",
   },
 
   activities: {
@@ -151,11 +104,11 @@ const EventsData = {
 
   items: [
     {
-      src: Activities1,
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/activiteis+(1)_10_11zon.webp",
       alt: "document",
     },
     {
-      src: Activities2,
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/activiteis+(2)_11_11zon.webp",
       alt: "document",
     },
   ],
@@ -167,56 +120,56 @@ const NearByData = {
     {
       title: "Vaitarna Dam",
       image: {
-        src: "/images/Vaitarna_Dam.webp",
+        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Vaitarna_Dam.webp",
         alt: "document",
       },
     },
     {
       title: "Brahmagiri Hill",
       image: {
-        src: "/images/Brahmagiri_Hill.webp",
+        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Brahmagiri_Hill.webp",
         alt: "document",
       },
     },
     {
       title: "Durga Bhandar",
       image: {
-        src: "/images/Durga_Bhandar.webp",
+        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Durga_Bhandar.webp",
         alt: "document",
       },
     },
     {
       title: "Pandav Leni",
       image: {
-        src: "/images/Pandav_Leni.webp",
+        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Pandav_Leni.webp",
         alt: "document",
       },
     },
     {
       title: "Vaitarna Dam",
       image: {
-        src: "/images/Vaitarna_Dam.webp",
+        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Vaitarna_Dam.webp",
         alt: "document",
       },
     },
     {
       title: "Brahmagiri Hill",
       image: {
-        src: "/images/Brahmagiri_Hill.webp",
+        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Brahmagiri_Hill.webp",
         alt: "document",
       },
     },
     {
       title: "Durga Bhandar",
       image: {
-        src: "/images/Durga_Bhandar.webp",
+        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Durga_Bhandar.webp",
         alt: "document",
       },
     },
     {
       title: "Pandav Leni",
       image: {
-        src: "/images/Pandav_Leni.webp",
+        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Pandav_Leni.webp",
         alt: "document",
       },
     },

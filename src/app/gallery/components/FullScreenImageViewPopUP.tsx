@@ -1,11 +1,11 @@
 "use client";
 import { ZoomInIcon, ZoomOutIcon } from "@/icons/icons";
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
 
 interface FullScreenImageViewPopUPProps {
   setShowModal: React.Dispatch<React.SetStateAction<boolean>>;
-  src: string | StaticImageData;
+  src: string ;
   showModal: boolean;
 }
 

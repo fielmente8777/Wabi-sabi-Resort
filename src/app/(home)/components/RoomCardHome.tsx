@@ -18,7 +18,7 @@ const RoomCardHome = ({
             {src &&
                 <Image
                     src={src}
-                    priority
+                    // priority
                     alt={title}
                     fill
                     className='object-cover'

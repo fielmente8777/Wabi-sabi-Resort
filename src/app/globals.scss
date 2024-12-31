@@ -1,6 +1,13 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Hurricane&display=swap');
+
+
+
+.hur {
+  font-family: "Hurricane", serif;
+}
 
 :root {
   margin: 0;
@@ -30,6 +37,16 @@ textarea::-webkit-scrollbar {
   /* width: 40px;
   height: 40px;
   padding: 10px; */
+}
+
+.we-offer-slider .swiper-slide:not(.swiper-slide-active) {
+  filter: blur(5px);
+  transition: all;
+  transition-duration: 1000ms;
+
+  h3 {
+    opacity: 0;
+  }
 }
 
 .we-offer-slider .swiper-slide:not(.swiper-slide-active) {

@@ -2,22 +2,13 @@ import React from "react";
 import Banner from "@/components/banner/banner";
 import Events from "../(home)/components/events";
 
-import EventBackground from "../../../public/images/Event_13_11zon.webp";
-import FlowerImg from "../../../public/images/Flower_15_11zon.webp";
 
-import ServiceImg1 from "../../../public/images/ServiceImg1.webp";
-import ServiceImg2 from "../../../public/images/ServiceImg2.webp";
-import ServiceImg3 from "../../../public/images/ServiceImg3.webp";
-import ServiceImg4 from "../../../public/images/Corporate.webp";
-import ServiceImg5 from "../../../public/images/datenight.webp";
+
 import Ourservices from "./components/ourservices";
 import Aboutus from "../(home)/components/aboutus";
 import Fairytale from "./components/fairytale";
-import Wedding from "../../../public/images/Wedding.webp";
 import Form from "./components/form";
 
-import AboutImg from "../../../public/images/_DSC8137.webp";
-// import AboutImg from "../../../public/images/wabisabi-aboutus.jpg";
 import {
   Anniversary,
   BacheloretteParty,
@@ -26,12 +17,11 @@ import {
   DateNight,
   FarewellParty,
 } from "@/icons/icons";
-import { title } from "process";
 
 const BannerData = {
   title: "EVENTS",
   image: {
-    src: EventBackground,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Event_13_11zon.webp",
     alt: "event-bg-image",
   },
 };
@@ -49,7 +39,7 @@ const AboutData = {
   },
   images: [
     {
-      src: AboutImg,
+      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/_DSC8137.webp",
       alt: "about-img",
     },
   ],
@@ -66,52 +56,11 @@ const EventsData = {
     href: "contact",
   },
   image: {
-    src: FlowerImg,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Flower_15_11zon.webp",
     alt: "document",
   },
 };
 
-// const OurServicesData = {
-//   items: [
-//     {
-//       title: "Birthday Party",
-//       image: {
-//         src: ServiceImg1,
-//         alt: "birhtday-party",
-//       },
-//     },
-//     {
-//       title: "Anniversary",
-//       image: {
-//         src: ServiceImg2,
-//         alt: "birhtday-party",
-//       },
-//     },
-
-//     {
-//       title: "Date Night",
-//       image: {
-//         src: ServiceImg3,
-//         alt: "birhtday-party",
-//       },
-//     },
-//     {
-//       title: "Corporate Event",
-//       image: {
-//         src: ServiceImg4,
-//         alt: "birhtday-party",
-//       },
-//     },
-
-//     {
-//       title: "Bachelorette Parties",
-//       image: {
-//         src: ServiceImg5,
-//         alt: "birhtday-party",
-//       },
-//     },
-//   ],
-// };
 
 const OurServicesData = {
   items: [
@@ -147,7 +96,7 @@ const FairytaleData = {
     "Start your happily ever after in a place where the fairytale never ends.",
   subtitle: "We’ve got your dream wedding covered starting from ₹2,51,000/-",
   image: {
-    src: Wedding.src,
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Wedding.webp",
     alt: "wedding-img",
   },
   link: {

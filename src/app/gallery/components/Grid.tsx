@@ -1,26 +1,23 @@
 "use client";
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import { useState } from "react";
 import FullScreenImageViewPopUP from "./FullScreenImageViewPopUP";
 import Link from "next/link";
 
 interface GridProps {
   gridPattern: string[];
-  gDatas: string[] | StaticImageData[];
+  gDatas: string[];
 }
 
 const Grid: React.FC<GridProps> = ({ gridPattern, gDatas }) => {
   const [showModal, setShowModal] = useState(false);
-  const [selectedImage, setSelectedImage] = useState<
-    string | StaticImageData | null
-  >(null);
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
-  const handleImageClick = (src: string | StaticImageData) => {
+  const handleImageClick = (src: string) => {
     setSelectedImage(src);
     setShowModal(true);
   };
 
-  console.log(gDatas);
   return (
     <div className="lg:grid grid-cols-5 auto-rows-[240px] grid-flow-row gap-[.55rem] hidden">
       {gDatas.map((src, index) => (

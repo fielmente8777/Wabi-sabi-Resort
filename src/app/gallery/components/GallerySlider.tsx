@@ -5,20 +5,16 @@ import "swiper/css";
 import "swiper/css/autoplay";
 import "swiper/css/navigation";
 
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import { Autoplay, Navigation } from "swiper/modules";
 import { useState } from "react";
 import FullScreenImageViewPopUP from "./FullScreenImageViewPopUP";
 
-const GallerySlider: React.FC<{ gDatas: string[] | StaticImageData[] }> = ({
-  gDatas,
-}) => {
+const GallerySlider: React.FC<{ gDatas: string[] }> = ({ gDatas }) => {
   const [showModal, setShowModal] = useState(false);
-  const [selectedImage, setSelectedImage] = useState<
-    string | StaticImageData | null
-  >(null);
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
-  const handleImageClick = (src: string | StaticImageData) => {
+  const handleImageClick = (src: string) => {
     setSelectedImage(src);
     setShowModal(true);
   };
@@ -37,12 +33,11 @@ const GallerySlider: React.FC<{ gDatas: string[] | StaticImageData[] }> = ({
         modules={[Autoplay, Navigation]}
         className="mySwiper"
       >
-        {gDatas.map((item: any, index: any) => (
+        {gDatas.map((item, index) => (
           <SwiperSlide key={index}>
             <div className="relative w-full aspect-[4/3.5]">
               <Image
                 priority={true}
-                
                 src={item}
                 alt="image"
                 fill

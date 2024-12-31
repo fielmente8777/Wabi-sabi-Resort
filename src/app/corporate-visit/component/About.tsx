@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import img from "../../../../public/images/AboutBackground_9_11zon.webp";
 
 const About = () => {
   return (
@@ -32,7 +31,7 @@ const About = () => {
           <Image
             priority={true}
             
-            src={img}
+            src='https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/AboutBackground_9_11zon.webp'
             alt="alt"
             fill
             className="object-cover"

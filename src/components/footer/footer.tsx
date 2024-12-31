@@ -5,11 +5,7 @@ import { FaPhone, FaWhatsapp } from "react-icons/fa";
 import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
-import facebook from "../../../public/images/facebook.png";
-import instagram from "../../../public/images/instagram.png";
-import tripadvisor from "../../../public/images/tripadvisor.png";
 
-import { FaArrowRightLong } from "react-icons/fa6";
 
 function Footer({ logo, description, getInTouch }: FooterProps) {
   const host = "https://eazotel.eazotel.com/api/dashboard/editnewsletter";
@@ -122,7 +118,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 <Image
                   priority={true}
                   
-                  src={facebook}
+                  src="https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/facebook.png"
                   alt="facebook"
                   width={35}
                   height={40}
@@ -137,7 +133,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 <Image
                   priority={true}
                   
-                  src={instagram}
+                  src="https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/instagram.png"
                   alt="facebook"
                   width={35}
                   height={40}
@@ -154,7 +150,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 <Image
                   priority={true}
                   
-                  src={tripadvisor}
+                  src="https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tripadvisor.png"
                   alt="facebook"
                   width={35}
                   height={40}

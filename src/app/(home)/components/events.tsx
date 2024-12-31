@@ -4,10 +4,7 @@ import { EventsProps } from "@/@types/types";
 import Sectionheading from "@/components/sectionheading/sectionheading";
 import Image from "next/image";
 import React from "react";
-import { motion } from "framer-motion";
 import Link from "next/link";
-import bgImage from "../../../../public/images/q 1.webp";
-import Banner from "@/components/banner/banner";
 import Videocard from "@/components/Video/Videocard";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation } from "swiper/modules";
@@ -36,28 +33,28 @@ function Events({
       href: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
       label:
         "Things to do in Nashik | Wabi Sabi Resort - Igatpuri | Sula Vineyards | Sadhana Chulivarchi Misal",
-      thumbnail: "/images/youtube/1.png",
+      thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/1.png",
     },
     {
       src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort%2C+Igatpuri+(The+best+Resort).+Full+room+Tour.+Budget+friendly+Resort..mp4",
       href: "https://www.youtube.com/watch?v=_7CwSEzi2wc",
       label:
         "Wabi Sabi Resort, Igatpuri (The best Resort). Full room Tour. Budget friendly Resort.",
-      thumbnail: "/images/youtube/2.png",
+      thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/2.png",
     },
     {
       src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Dayout++wabi+sabi++resort+anniversary+special+husband+wife+couple++5th+anniversary.mp4",
       href: "https://www.youtube.com/watch?v=pMK-8iyaS8c",
       label:
         "Dayout || wabi sabi || resort || anniversary special || husband wife || couple || 5th anniversary",
-      thumbnail: "/images/youtube/3.png",
+      thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/3.png",
     },
     {
       src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Weekend+Getaway+near+Mumbai+Wabi+Sabi+Resort++Luxury+resorts++Igatpuri+Villas++Kasara+Ghat.mp4",
       href: "https://www.youtube.com/watch?v=HdKul1ViDLg",
       label:
         "Weekend Getaway near Mumbai | Wabi Sabi Resort | Luxury resorts | Igatpuri Villas | Kasara Ghat",
-      thumbnail: "/images/youtube/4.png",
+      thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/4.png",
     },
   ];
 
@@ -130,7 +127,7 @@ function Events({
       {bgImg && (
         <div className="max-w-[1700px] mx-auto !px-0 mt-10 relative aspect-[17/9]">
           <Image
-            src={bgImage}
+            src="https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/q+1.webp"
             priority={true}
             alt="bg"
             fill
@@ -142,11 +139,12 @@ function Events({
         <div className="max-w-7xl px-4 mx-auto grid lg:grid-cols-3 md:grid-cols-2 gap-6 mt-10 ">
           {items.map((item, index) => (
             <div key={index} className="w-full">
-              <div className="w-full h-full">
+              <div className="w-full h-full relative aspect-square">
                 <Image
                   priority={true}
                   src={item.src}
                   alt={item.alt}
+                  fill
                   className="object-cover rounded-sm w-full h-full"
                 />
               </div>
