@@ -5,6 +5,7 @@ import Header from "@/components/header/header";
 
 import Footer from "@/components/footer/footer";
 import Script from "next/script";
+import RenderChatBot from "@/components/chatbot/RenderChatBot";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -120,6 +121,7 @@ export default function RootLayout({
 
       <body className={inter.className} suppressHydrationWarning={true}>
         {/* <LenisLayout> */}
+        <RenderChatBot />
         <Header {...HeaderData} />
         {children}
         <Footer {...FooterData} />

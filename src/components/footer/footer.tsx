@@ -6,7 +6,6 @@ import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
 
-
 function Footer({ logo, description, getInTouch }: FooterProps) {
   const host = "https://eazotel.eazotel.com/api/dashboard/editnewsletter";
 
@@ -45,7 +44,6 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                   alt={logo?.alt}
                   fill
                   priority={true}
-                  
                   className="object-contain md:-ml-10"
                 />
               </Link>
@@ -117,7 +115,6 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
               >
                 <Image
                   priority={true}
-                  
                   src="https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/facebook.png"
                   alt="facebook"
                   width={35}
@@ -132,7 +129,6 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
               >
                 <Image
                   priority={true}
-                  
                   src="https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/instagram.png"
                   alt="facebook"
                   width={35}
@@ -149,7 +145,6 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
               >
                 <Image
                   priority={true}
-                  
                   src="https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tripadvisor.png"
                   alt="facebook"
                   width={35}
@@ -201,7 +196,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
       <Link
         href={`https://wa.me/${getInTouch.contact.href}`}
         target="_blank"
-        className="whatsapp-button inline-block fixed bottom-[20px] right-[20px] w-[50px] h-[50px] bg-[#4DC251] p-[12px]  rounded-full text-white z-10 text-[25px] overflow-hidden"
+        className="whatsapp-button inline-block fixed bottom-24 left-[20px] w-[50px] h-[50px] bg-[#4DC251] p-[12px] rounded-full text-white z-10 text-[25px] overflow-hidden"
       >
         <span className="sr-only">whats app</span> <FaWhatsapp />
       </Link>
