@@ -35,7 +35,7 @@ const RenderChatBot = () => {
       const { data } = await axios.post(
         "https://nexon.eazotel.com/eazotel/addcontacts",
         {
-          Domain: "testgrm",
+          Domain: "wabisabiresort",
           Contact: `${phone}`,
           email: `${email}`,
           Description: description,
