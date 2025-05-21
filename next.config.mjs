@@ -1,12 +1,18 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    output: 'export',
+    // output: 'export',
     images: {
-        unoptimized: true
+        // unoptimized: true
+        remotePatterns: [
+            {
+                protocol: 'https',
+                hostname: 'eazotel-client-webp-image.s3.ap-south-1.amazonaws.com',
+                // port: '',
+                // pathname: '/**',
+            },
+        ],
     },
     trailingSlash: true,
-    reactStrictMode: true,
-    swcMinify: true,
 };
 
 export default nextConfig;
