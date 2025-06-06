@@ -2,6 +2,7 @@
 import React from "react";
 import ChatbotWidget from "./ChatbotWidget";
 import axios from "axios";
+import { usePathname } from "next/navigation";
 
 export interface FormData {
   name: string;
@@ -12,7 +13,7 @@ export interface FormData {
 
 const RenderChatBot = () => {
   const welcomeMessage =
-    " Welcome to  Wabi-Sabi Resort, How can I help you today?.";
+    " Welcome to  Wabi-Sabi Resort, How can I help you today?";
   const thankYouMessage = `Thank you so much for filling up the details, one of our representative will speak to you as soon as possible!`;
 
   const messageFlows = [
@@ -31,17 +32,23 @@ const RenderChatBot = () => {
       .map(([key, value]) => `${key}: ${value}`)
       .join(",");
 
+    const checkInDate = formData["check-in"];
+    const checkOutDate = formData["check-out"];
+    const guest = formData["number of guest"];
     try {
       const { data } = await axios.post(
         "https://nexon.eazotel.com/eazotel/addcontacts",
         {
-          Domain: "sparvhospitality",
+          Domain: "wabisabiresort",
           Contact: `${phone}`,
           email: `${email}`,
           Description: description,
           Name: `${name}`,
           Remark: "",
           Subject: null,
+          check_in: `${checkInDate}`,
+          check_out: `${checkOutDate}`,
+          numbers_of_guest: `${guest}`,
           created_from: "Eazobot",
         },
         {
@@ -55,9 +62,10 @@ const RenderChatBot = () => {
       console.log(error);
     }
   };
+  const pathName = usePathname();
 
   return (
-    <div>
+    <>
       <ChatbotWidget
         onSubmit={handleSumbit}
         messages={welcomeMessage}
@@ -68,7 +76,7 @@ const RenderChatBot = () => {
         openInterval={2000}
         logo={"/favicon.png"}
       />
-    </div>
+    </>
   );
 };
 

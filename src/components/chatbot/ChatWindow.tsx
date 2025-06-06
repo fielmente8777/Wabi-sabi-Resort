@@ -95,7 +95,7 @@ const ChatWindow = ({
   const handleChange = (e: ChangeEvent<HTMLInputElement>) =>
     setInput(e.target.value);
 
-  const handleDateChange = (dateValue: null | Date) => {
+ const handleDateChange = (dateValue: null | Date) => {
     const value = new Date(dateValue || "").toLocaleDateString("en-GB", {
       year: "numeric",
       month: "2-digit",
@@ -182,7 +182,6 @@ const ChatWindow = ({
       }
     }, 1000);
   };
-
   // handleReset
   // const onReset = () => {
   //   setChat([
@@ -593,7 +592,7 @@ const ChatWindow = ({
             <div className="w-full flex items-center">
               {messageFlows[currentIndex]?.key === "phone" && (
                 <select
-                  onChange={(e)=>setCountryCode(e.target.value)}
+                  onChange={(e) => setCountryCode(e.target.value)}
                   // defaultValue={countries[0].code}
                   value={countryCode}
                 >
@@ -673,7 +672,7 @@ const ChatWindow = ({
           </div>
         </form>
       )}
-       <span className="text-sm bg-white text-center py-2 text-black/50">
+      <span className="text-sm bg-white text-center py-2 text-black/50">
         Powered by Eazotel
       </span>
     </div>
