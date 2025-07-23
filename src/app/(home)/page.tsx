@@ -15,7 +15,7 @@ import { BannerProps } from "@/@types/types";
 const BannerData: BannerProps = {
   // title: "EVENTS",
   embedVideo: {
-    src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
+    src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/WabiSabiResort.mp4",
     link: "https://youtu.be/EE9igHLcJ0M?feature=shared",
     poster: "/images/HomeBackground.webp",
   },

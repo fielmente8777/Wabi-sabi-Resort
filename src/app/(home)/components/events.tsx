@@ -29,28 +29,28 @@ function Events({
   }
   const videoData: VideocardProps[] = [
     {
-      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Things-to-do-in-Nashik.mp4",
+      src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Things-to-do-in-Nashik.mp4",
       href: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
       label:
         "Things to do in Nashik | Wabi Sabi Resort - Igatpuri | Sula Vineyards | Sadhana Chulivarchi Misal",
       thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/1.png",
     },
     {
-      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort%2C+Igatpuri+(The+best+Resort).+Full+room+Tour.+Budget+friendly+Resort..mp4",
+      src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube.mp4",
       href: "https://www.youtube.com/watch?v=_7CwSEzi2wc",
       label:
         "Wabi Sabi Resort, Igatpuri (The best Resort). Full room Tour. Budget friendly Resort.",
       thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/2.png",
     },
     {
-      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Dayout++wabi+sabi++resort+anniversary+special+husband+wife+couple++5th+anniversary.mp4",
+      src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Dayout.mp4",
       href: "https://www.youtube.com/watch?v=pMK-8iyaS8c",
       label:
         "Dayout || wabi sabi || resort || anniversary special || husband wife || couple || 5th anniversary",
       thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/3.png",
     },
     {
-      src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Weekend+Getaway+near+Mumbai+Wabi+Sabi+Resort++Luxury+resorts++Igatpuri+Villas++Kasara+Ghat.mp4",
+      src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/WeekendGetawayMumbai.mp4",
       href: "https://www.youtube.com/watch?v=HdKul1ViDLg",
       label:
         "Weekend Getaway near Mumbai | Wabi Sabi Resort | Luxury resorts | Igatpuri Villas | Kasara Ghat",

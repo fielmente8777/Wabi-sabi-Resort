@@ -44,6 +44,7 @@ const SEOVideo: React.FC<VideoProps> = ({
         loop={loop}
         muted={muted}
         preload={preload}
+        picture-in-picture="false"
         title={title}
         controlsList="nodownload"
         className="w-full h-full object-cover overflow-hidden"
