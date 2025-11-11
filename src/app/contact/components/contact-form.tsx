@@ -65,8 +65,8 @@ function ContactForm() {
                 <span className="text-primary">8908916363</span>
               </Link>
             </div>
-            <div className="grid grid-cols-2 text-text-light md:grid-cols-3 lg:grid-cols-4 ">
-              For Front Office:
+            <div className="flex items-center gap-1 text-text-light">
+              For Weddings & Corporates:
               <Link
                 href={"tel:+918908917373"}
                 className="flex gap-5 text-md text-text-light font-normal"
@@ -74,7 +74,7 @@ function ContactForm() {
                 <span className="text-primary">8908917373</span>
               </Link>
             </div>
-            <div className="grid grid-cols-2 text-text-light md:grid-cols-3 lg:grid-cols-4 ">
+            <div className="flex items-center gap-1 text-text-light">
               Email:
               <Link
                 href={"mailto:resortwabisabi@gmail.com"}
@@ -82,6 +82,13 @@ function ContactForm() {
               >
 
                 <span className="text-primary">resortwabisabi@gmail.com</span>
+              </Link>/
+              <Link
+                href={"mailto:sales@amhotels.in"}
+                className="flex gap-5 text-md text-text-light font-normal"
+              >
+
+                <span className="text-primary">sales@amhotels.in</span>
               </Link>
             </div>
 
@@ -94,8 +101,8 @@ function ContactForm() {
             <h2 className="text-primary md:text-3xl text-2xl font-semibold">
               Address
             </h2>
-            <p className="text-md text-text-light">
-              <Link href={"/"} className="text-primary">
+            <p className="text-md text-text-light max-w-2xl">
+              <Link href={"/"} className="text-primary  ">
                 Wabi-Sabi Resort, Gat - 853, Murambi Gaon, Wadiware Right Turn
                 from Wadiware-avarii Road, Wadiware, Tal - Igatpuri, Dist,
                 Nashik, Maharashtra 422403

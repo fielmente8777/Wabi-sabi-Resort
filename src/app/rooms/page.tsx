@@ -1,37 +1,36 @@
 import Banner from "@/components/banner/banner";
-import React from "react";
 import Roomsandaccomodation from "../(home)/components/roomsandaccomodation";
 import Hotelfacilities from "./components/hotelfacilities";
 
 import {
   AirConditioning,
-  CardCredit,
-  FreeWifi,
-  HotelFood,
-  HouseKeeping,
-  Jacuzzi,
-  MiniBaar,
-  Parking,
+  BalconyWithCoffeeTable,
   BedService,
+  CardCredit,
   CentralizedAC,
   Closet,
+  DirectPoolAccess,
   EnsuiteBathroom,
+  FreeWifi,
   HairDryer,
+  HotelFood,
+  HouseKeeping,
   LandlineTelephone,
   LEDTelevision,
   LoungeChair,
-  TeaKettle,
-  WaterBottles,
-  SofaCumBed,
-  Refrigerator,
-  DirectPoolAccess,
-  BalconyWithCoffeeTable,
   MountainView,
+  OutdoorLawnArea,
+  Parking,
+  Refrigerator,
+  SofaCumBed,
+  SwimmingPool,
+  TeaKettle,
+  WaterBottles
 } from "@/icons/icons";
 
 
-import { Ri24HoursFill } from "react-icons/ri";
 import { PiGameController } from "react-icons/pi";
+import { Ri24HoursFill } from "react-icons/ri";
 
 
 const BannerData = {
@@ -453,7 +452,7 @@ const RoomsAccomodationData = {
     {
       title: "Yama Villa",
       subtitle:
-        "For a group of friends or family, our 4BHK Villa offers everything for an exclusive and memorable vacation. The villa features full-height glass windows and air-conditioned, well-equipped suites. Enjoy a splash in the private jacuzzi pool and dine in your private sit-out, surrounded by nature's paradise.",
+        "For a group of friends or family, our 4BHK Villa offers everything for an exclusive and memorable vacation. The villa features full-height glass windows and air-conditioned, well-equipped suites. Enjoy a splash in the private pool and dine in your private sit-out, surrounded by nature's paradise.",
       accomodation: [
         {
           icon: <BedService />,
@@ -569,19 +568,29 @@ const HotelfacilitiesData = {
       icon: <Ri24HoursFill color="#D1BA97" size={64} />,
     },
     {
-      title: "Jacuzzi",
+      title: "Outdoor Lawn Area",
       isTrue: true,
-      icon: <Jacuzzi />,
+      icon: <OutdoorLawnArea />,
     },
+    // {
+    //   title: "Jacuzzi",
+    //   isTrue: true,
+    //   icon: <Jacuzzi />,
+    // },
     {
       title: "Air Conditioning",
       isTrue: true,
       icon: <AirConditioning />,
     },
+    // {
+    //   title: "Mini Bar",
+    //   isTrue: true,
+    //   icon: <MiniBaar />,
+    // },
     {
-      title: "Mini Bar",
+      title: "Swimming Pool",
       isTrue: true,
-      icon: <MiniBaar />,
+      icon: <SwimmingPool />,
     },
     {
       title: "Accepts Card",

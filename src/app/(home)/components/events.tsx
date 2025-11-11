@@ -8,6 +8,7 @@ import Link from "next/link";
 import Videocard from "@/components/Video/Videocard";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation } from "swiper/modules";
+import SwiperCarousel from "@/components/SwiperCarousel";
 
 function Events({
   title,
@@ -20,6 +21,7 @@ function Events({
   activities,
   bgImg,
   video,
+  images,
 }: EventsProps) {
   interface VideocardProps {
     src: string;
@@ -33,28 +35,32 @@ function Events({
       href: "https://www.youtube.com/watch?v=7p0lmiou0Tg",
       label:
         "Things to do in Nashik | Wabi Sabi Resort - Igatpuri | Sula Vineyards | Sadhana Chulivarchi Misal",
-      thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/1.png",
+      thumbnail:
+        "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/1.png",
     },
     {
       src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube.mp4",
       href: "https://www.youtube.com/watch?v=_7CwSEzi2wc",
       label:
         "Wabi Sabi Resort, Igatpuri (The best Resort). Full room Tour. Budget friendly Resort.",
-      thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/2.png",
+      thumbnail:
+        "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/2.png",
     },
     {
       src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Dayout.mp4",
       href: "https://www.youtube.com/watch?v=pMK-8iyaS8c",
       label:
         "Dayout || wabi sabi || resort || anniversary special || husband wife || couple || 5th anniversary",
-      thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/3.png",
+      thumbnail:
+        "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/3.png",
     },
     {
       src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/WeekendGetawayMumbai.mp4",
       href: "https://www.youtube.com/watch?v=HdKul1ViDLg",
       label:
         "Weekend Getaway near Mumbai | Wabi Sabi Resort | Luxury resorts | Igatpuri Villas | Kasara Ghat",
-      thumbnail: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/4.png",
+      thumbnail:
+        "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/youtube/4.png",
     },
   ];
 
@@ -64,15 +70,40 @@ function Events({
         <Sectionheading title={title} subtitle={subtitle} para={para} />
       </div>
 
-      <div className="px-4 max-w-7xl mx-auto relative w-full md:aspect-[4/1.5] aspect-[4/2.5] md:mt-10 mt-6 overflow-hidden rounded-sm ">
-        <Image
-          src={image.src}
-          alt={image.alt}
-          priority={true}
-          fill
-          className="object-cover hover:scale-110 duration-500 rounded-sm"
+      {image && (
+        <div className="px-4 max-w-7xl mx-auto relative w-full md:aspect-[4/1.5] aspect-[4/2.5] md:mt-10 mt-6 overflow-hidden rounded-sm ">
+          <Image
+            src={image.src}
+            alt={image.alt}
+            priority={true}
+            fill
+            className="object-cover hover:scale-110 duration-500 rounded-sm"
+          />
+        </div>
+      )}
+      {images && (
+        <SwiperCarousel
+          className="max-w-7xl mx-auto w-full"
+          data={images || []}
+          slidesPerView={1}
+          spaceBetween={0}
+          modules={[Autoplay]}
+          autoplay={{ delay: 3000, disableOnInteraction: false }}
+          speed={3000}
+          loop={true}
+          renderSlide={(src) => (
+            <div className="px-4  relative w-full md:aspect-[4/1.8] aspect-[4/2.5] md:mt-10 mt-6 overflow-hidden rounded-sm ">
+              <Image
+                src={src}
+                alt={title || ""}
+                priority={true}
+                fill
+                className="object-cover hover:scale-110 duration-500 rounded-sm"
+              />
+            </div>
+          )}
         />
-      </div>
+      )}
 
       <div className="max-w-7xl px-4 mx-auto">
         <p className="text-center text-md mt-6">{description}</p>

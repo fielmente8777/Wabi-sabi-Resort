@@ -123,7 +123,8 @@ export interface EventsProps {
   para?: string;
   bgImg?: boolean;
   video?: boolean;
-  image: {
+  images?: string[];
+  image?: {
     src: string | StaticImageData;
     alt: string;
   };

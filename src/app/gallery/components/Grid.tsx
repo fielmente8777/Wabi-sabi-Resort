@@ -16,6 +16,7 @@ const Grid: React.FC<GridProps> = ({ gridPattern, gDatas }) => {
   const handleImageClick = (src: string) => {
     setSelectedImage(src);
     setShowModal(true);
+    console.log(src)
   };
 
   return (

@@ -37,14 +37,14 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
         {/* logo and description**** */}
         <div>
           <div className="max-w-60 md:-mr-20 md:mx-0 mx-auto text-primary">
-            <div className="relative w-full  aspect-[4/1.8]">
+            <div className="relative w-[200px]  aspect-[4/2.6]">
               <Link href={"/"}>
                 <Image
                   src={logo?.src}
                   alt={logo?.alt}
                   fill
                   priority={true}
-                  className="object-contain md:-ml-10"
+                  className="object-cover"
                 />
               </Link>
             </div>
@@ -158,19 +158,23 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
 
       <div className="max-w-7xl mx-auto flex lg:flex-row flex-col gap-6 font-medium text-primary justify-between p-6 border-t border-t-black">
         <div className="flex lg:flex-row items-center flex-col gap-4 lg:items-center text-sm lg:order-1 order-2">
-          <div className="flex items-center gap-3">
+          <div className="flex max-md:flex-col items-center gap-3">
             <p className="flex gap-3 text-center">
               {" "}
-              &copy; 2024 Wabi Sabi Resort{" "}
+              &copy; {new Date().getFullYear()} Wabi Sabi Resort{" "}
               <span className="lg:block hidden ">|</span>{" "}
             </p>
             <p className="flex gap-3 text-center">
-              All Rights Reserved <span className="lg:block hidden ">|</span>
+              All Rights Reserved
+              <span className="lg:block hidden ">|</span>
+            </p>
+            <p className="flex gap-3 text-center">
+              A UNIT OF ANTE MERIDIEM HOSPITALITY PVT LTD
             </p>
           </div>
-          <Link href={"https://www.eazotel.com"} target="_blank">
+          {/* <Link href={"https://www.eazotel.com"} target="_blank">
             Developed By Eazotel
-          </Link>
+          </Link> */}
         </div>
         <div className="flex lg:flex-row flex-col justify-center items-center gap-4 lg:items-center text-sm lg:order-2 order-1">
           <Link href={"/privacy-policy"} className="flex gap-3">

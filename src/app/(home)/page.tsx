@@ -5,12 +5,12 @@ import Roomsandaccomodation from "./components/roomsandaccomodation";
 
 
 import Events from "./components/events";
-import Nearby from "./components/nearby";
 import Makeroomforadventure from "./components/makeroomforadventure";
+import Nearby from "./components/nearby";
 
+import { BannerProps } from "@/@types/types";
 import CustomerReviews from "./components/customer-reviews";
 import OurPartners from "./components/OurPartners";
-import { BannerProps } from "@/@types/types";
 
 const BannerData: BannerProps = {
   // title: "EVENTS",
@@ -82,7 +82,7 @@ const EventsData = {
   subtitle:
     "The most important day of your life needs to be the best! Be it a birthday party or any traditional event, witness a heavenly experience at Wabi-Sabi. While planning an event, convenience is the first thing that comes to mind. Wabi-Sabi is nestled at a location that is close to Mumbai and Nashik, with good connectivity to the resort.",
   description:
-    "Host your fun-filled event with fully customised arrangements. Our venue comfortably accommodates up to 75 guests, ensuring flawless hospitality to make your occasion an unforgettable memory.",
+    "Host your fun-filled event with fully customised arrangements. Our venue comfortably accommodates up to 200 guests, ensuring flawless hospitality to make your occasion an unforgettable memory.",
   link: {
     label: "Explore",
     href: "/events",
@@ -95,7 +95,7 @@ const EventsData = {
   activities: {
     title: "Activities",
     subtitle:
-      "At Wabi-Sabi, we offer a diverse range of activities designed to suit all ages and interests. Enjoy roller skating along our scenic pathways, explore the beautiful surroundings with guided nature walks, or engage in outdoor games on our expansive lawns. Participate in creative workshops such as painting, crafting, and photography, or relax with wellness programs including yoga sessions and guided meditation. Discover the perfect activity to make your visit unforgettable.",
+      "At Wabi-Sabi, we offer a diverse range of activities designed to suit all ages and interests. Swimming Pool, Trekking, Hanging Deck Point, Lawn Game Zone (Pool Table, Table Tennis, Table Soccer, Carrom, Chess, Ludo, Snake & Ladders, Monopoly, Badminton, Dart, X&O Game, Card Games), Outdoor Activities (Cycling, Skipping Rope, Cricket, Volley Ball, Football etc. Discover the perfect activity to make your visit unforgettable.",
     link: {
       label: "Book Now",
       href: "https://live.ipms247.com/booking/book-rooms-wabisabiresort",
@@ -118,61 +118,34 @@ const NearByData = {
   title: "Explore nearby attractions",
   items: [
     {
-      title: "Vaitarna Dam",
+      title: "vaitarna dam - 24KMS",
       image: {
         src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Vaitarna_Dam.webp",
         alt: "document",
       },
     },
     {
-      title: "Brahmagiri Hill",
+      title: "brahmagiri hill - 34 KMS",
       image: {
         src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Brahmagiri_Hill.webp",
         alt: "document",
       },
     },
     {
-      title: "Durga Bhandar",
+      title: "durga bhandar - 35 kms",
       image: {
         src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Durga_Bhandar.webp",
         alt: "document",
       },
     },
     {
-      title: "Pandav Leni",
+      title: "pandav leni - 18KMS",
       image: {
         src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Pandav_Leni.webp",
         alt: "document",
       },
     },
-    {
-      title: "Vaitarna Dam",
-      image: {
-        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Vaitarna_Dam.webp",
-        alt: "document",
-      },
-    },
-    {
-      title: "Brahmagiri Hill",
-      image: {
-        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Brahmagiri_Hill.webp",
-        alt: "document",
-      },
-    },
-    {
-      title: "Durga Bhandar",
-      image: {
-        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Durga_Bhandar.webp",
-        alt: "document",
-      },
-    },
-    {
-      title: "Pandav Leni",
-      image: {
-        src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Pandav_Leni.webp",
-        alt: "document",
-      },
-    },
+    
   ],
 };
 

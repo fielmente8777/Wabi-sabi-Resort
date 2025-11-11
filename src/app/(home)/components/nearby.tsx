@@ -3,14 +3,15 @@
 import { NearbyPlacesProps } from "@/@types/types";
 import Sectionheading from "@/components/sectionheading/sectionheading";
 import Image from "next/image";
-import React from "react";
 
-import { Swiper, SwiperSlide } from "swiper/react";
-import "swiper/css";
 import { BtnNext, BtnPrev } from "@/icons/icons";
+import "swiper/css";
 import { Autoplay, Navigation } from "swiper/modules";
+import { Swiper, SwiperSlide } from "swiper/react";
 
 function Nearby({ items, title }: NearbyPlacesProps) {
+
+  const data = items.length < 5 ? [...items, ...items] : items
   return (
     <div className="max-w-7xl mx-auto px-4">
       <Sectionheading title={title} />
@@ -39,7 +40,7 @@ function Nearby({ items, title }: NearbyPlacesProps) {
           modules={[Navigation, Autoplay]}
           className="w-full"
         >
-          {items.map((item, index) => {
+          {data.map((item, index) => {
             return (
               <SwiperSlide key={index}>
                 <div

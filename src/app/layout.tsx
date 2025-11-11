@@ -1,11 +1,10 @@
+import Header from "@/components/header/header";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.scss";
-import Header from "@/components/header/header";
 
 import Footer from "@/components/footer/footer";
 import Script from "next/script";
-import RenderChatBot from "@/components/chatbot/RenderChatBot";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -59,7 +58,7 @@ const HeaderData = {
 
 const FooterData = {
   logo: {
-    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/4+1.webp",
+    src: "/2.png",
     alt: "wabi-sabi-logo",
   },
   description: "",
@@ -92,6 +91,18 @@ export default function RootLayout({
           name="google-site-verification"
           content="kkpYL7TFhoa_Q27YeWnfCJ2OGR2OTAV_rzdeoeT1qEA"
         />
+        <Script id="chatbot-config" strategy="afterInteractive">
+          {`
+            window.eazbotConfig = {
+              ndid: "9b767ad5-a028-48eb-a5dc-8bb2d435addf",
+              hid: "21177288",
+            };
+          `}
+        </Script>
+        <Script
+          src="https://cb-script.dyq28lyxrazm2.amplifyapp.com/widget/lead-chatbot.js"
+          strategy="afterInteractive"
+        />
         {/* Add other meta tags or link tags here */}
 
         {/* <script type="text/javascript">
@@ -121,11 +132,12 @@ export default function RootLayout({
 
       <body className={inter.className} suppressHydrationWarning={true}>
         {/* <LenisLayout> */}
-        <RenderChatBot />
         <Header {...HeaderData} />
         {children}
         <Footer {...FooterData} />
         {/* </LenisLayout> */}
+        {/* <!-- Eazbot Script (Next.js) --> */}
+        
       </body>
     </html>
   );

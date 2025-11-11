@@ -2,8 +2,6 @@ import React from "react";
 import Banner from "@/components/banner/banner";
 import Events from "../(home)/components/events";
 
-
-
 import Ourservices from "./components/ourservices";
 import Aboutus from "../(home)/components/aboutus";
 import Fairytale from "./components/fairytale";
@@ -21,7 +19,8 @@ import {
 const BannerData = {
   title: "EVENTS",
   image: {
-    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Event_13_11zon.webp",
+    src: "/Image27.webp",
+    // src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Event_13_11zon.webp",
     alt: "event-bg-image",
   },
 };
@@ -50,17 +49,25 @@ const EventsData = {
   subtitle:
     "The most important day of your life needs to be the best! Be it a birthday party or any traditional event, witness a heavenly experience at Wabi-Sabi. While planning an event, convenience is the first thing that comes to mind. Wabi-Sabi is nestled at a location that is close to Mumbai and Nashik, with good connectivity to the resort.",
   description:
-    "Host your fun-filled affair with complete tailor-made arrangements, flexibly accommodate 75 guests and we would ensure flawless hospitality for your event to be a super remarkable memory.",
+    "Host your fun-filled affair with complete tailor-made arrangements, flexibly accommodate 200 guests and we would ensure flawless hospitality for your event to be a super remarkable memory.",
   link: {
     label: "Get in touch",
     href: "contact",
   },
-  image: {
-    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Flower_15_11zon.webp",
-    alt: "document",
-  },
+  // image: {
+  //   src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Flower_15_11zon.webp",
+  //   alt: "document",
+  // },
+  images: [
+    "/IMG_7542.webp",
+    "/IMG_7543.webp",
+    "/IMG_7605.webp",
+    "/Image24.webp",
+    "/Image2.webp",
+    "/Image11.webp",
+    "/Image12.webp",
+  ],
 };
-
 
 const OurServicesData = {
   items: [
