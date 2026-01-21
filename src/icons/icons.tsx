@@ -115,6 +115,8 @@ export const BirthdayParty = () => {
   );
 };
 
+
+
 export const BacheloretteParty = () => {
   return (
     <svg
