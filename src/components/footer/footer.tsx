@@ -66,7 +66,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
 
             <Link
               href={`mailto:${getInTouch.mail.href}`}
-              className="text-md flex items-center gap-2 hover:scale-110 duration-300 origin-left"
+              className="text-md flex items-center gap-2"
             >
               <FillMail width={25} />
               {getInTouch.mail.label}
@@ -74,16 +74,16 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
             <div className="flex items-center gap-2">
               <Link
               href={`tel:${getInTouch.contact.href}`}
-              className="text-md flex items-center gap-2 hover:scale-110 duration-300 origin-left"
+              className="text-md flex items-center gap-2"
             >
               <FillPhone />
               {getInTouch.contact.label},
             </Link>
             <Link
               href={`tel:+918956936002`}
-              className="text-md flex items-center gap-2 hover:scale-110 duration-300 origin-left"
+              className="text-md flex items-center gap-2"
             >
-              91 89569 36002
+              91 8956936002
             </Link>
             </div>
           </div>
