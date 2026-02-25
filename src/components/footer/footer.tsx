@@ -78,6 +78,13 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
               <FillPhone />
               {getInTouch.contact.label}
             </Link>
+            <Link
+              href={`tel:+918956936002`}
+              className="text-md flex items-center gap-2 hover:scale-110 duration-300 origin-left"
+            >
+              <FillPhone />
+              91 89569 36002
+            </Link>
           </div>
         </div>
 
