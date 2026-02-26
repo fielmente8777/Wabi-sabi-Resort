@@ -63,7 +63,7 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
             >
               {getInTouch.address.label}
             </Link>
-
+<div className="flex items-center gap-2">
             <Link
               href={`mailto:${getInTouch.mail.href}`}
               className="text-md flex items-center gap-2"
@@ -71,6 +71,13 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
               <FillMail width={25} />
               {getInTouch.mail.label}
             </Link>
+            <Link
+              href={`mailto:gm@amhotels.in`}
+              className="text-md flex items-center gap-2"
+            >
+              gm@amhotels.in
+            </Link>
+            </div>
             <div className="flex items-center gap-2">
               <Link
               href={`tel:${getInTouch.contact.href}`}
