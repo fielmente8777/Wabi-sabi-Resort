@@ -124,6 +124,7 @@ function page() {
       {eventPageData.multiEvents.map((event, index) => (
         <MultiEvents {...event} key={index} index={(index + 1)}/>
       ))}
+      
       <HoliEvent {...eventPageData.holiEvent} />
       <div className="md:py-12 py-6">
         <Events {...EventsData} />
