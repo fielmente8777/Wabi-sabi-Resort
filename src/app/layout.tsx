@@ -1,12 +1,21 @@
 import Header from "@/components/header/header";
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Poppins } from "next/font/google";
 import "./globals.scss";
 
 import Footer from "@/components/footer/footer";
 import Script from "next/script";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  weight: ["400", "500", "600", "700"],
+});
+const poppins = Poppins({
+  variable: "--font-poppins",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+});
 
 export const metadata: Metadata = {
   title:
@@ -130,14 +139,16 @@ export default function RootLayout({
         />
       </head>
 
-      <body className={inter.className} suppressHydrationWarning={true}>
+      <body
+        className={`${inter.variable} ${poppins.variable} antialiased`}
+        suppressHydrationWarning={true}
+      >
         {/* <LenisLayout> */}
         <Header {...HeaderData} />
         {children}
         <Footer {...FooterData} />
         {/* </LenisLayout> */}
         {/* <!-- Eazbot Script (Next.js) --> */}
-        
       </body>
     </html>
   );

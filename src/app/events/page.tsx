@@ -15,6 +15,9 @@ import {
   DateNight,
   FarewellParty,
 } from "@/icons/icons";
+import MultiEvents from "./components/MultiEvents";
+import { eventPageData } from "./components/eventpagedata";
+import HoliEvent from "./components/HoliEvent";
 
 const BannerData = {
   title: "EVENTS",
@@ -118,7 +121,10 @@ function page() {
       <div>
         <Banner {...BannerData} />
       </div>
-
+      {eventPageData.multiEvents.map((event, index) => (
+        <MultiEvents {...event} key={index} index={(index + 1)}/>
+      ))}
+      <HoliEvent {...eventPageData.holiEvent} />
       <div className="md:py-12 py-6">
         <Events {...EventsData} />
       </div>

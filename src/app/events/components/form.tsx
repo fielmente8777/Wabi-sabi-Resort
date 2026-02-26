@@ -1,8 +1,7 @@
-"use client"
+"use client";
 import {
   FillCalendar,
   FillFoodService,
-  FillLocation,
   FillMail,
   FillMessage,
   FillPhone,
@@ -12,7 +11,6 @@ import axios from "axios";
 import React, { useState } from "react";
 
 function Form() {
-
   const [userName, setUserName] = useState("");
   const [userEmail, setUserEmail] = useState("");
   const [userMessage, setUserMessage] = useState("");
@@ -33,13 +31,15 @@ function Form() {
           email: userEmail,
           Contact: userPhone,
           // Subject: userMessage,
-          Description: userMessage,
+          Description: `Message: ${userMessage}, eventDate: ${eventDate}, service: ${service}`,
+          created_from: "webform",
+          source_url: window.location.href,
         },
         {
           headers: {
             "Content-Type": "application/json",
           },
-        }
+        },
       );
       if (data.Status) {
         setFormRes(true);
@@ -58,18 +58,13 @@ function Form() {
     }
   };
 
-
-
-
   return (
     <div className="max-w-7xl mx-auto px-4 md:px-6 bg-primary rounded-sm">
       <div className="md:p-8 py-8">
         <h2 className="md:text-3xl text-2xl text-secondary font-semibold">
           Your Next Event Starts Here!
         </h2>
-        <form
-          onSubmit={handleSubmit}
-          className="mt-6 flex flex-col gap-6">
+        <form onSubmit={handleSubmit} className="mt-6 flex flex-col gap-6">
           <div className="flex md:flex-row flex-col items-center gap-5 ">
             <div className="flex items-center gap-2 border border-secondary w-full px-3">
               <FillUser />
@@ -135,7 +130,9 @@ function Form() {
                 placeholder="Service"
                 className="w-full bg-transparent rounded-sm outline-none py-3 placeholder:text-secondary text-secondary"
                 value={service}
-                onChange={(e) => { setService(e.target.value) }}
+                onChange={(e) => {
+                  setService(e.target.value);
+                }}
               />
             </div>
           </div>

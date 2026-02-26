@@ -1,8 +1,40 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@import url('https://fonts.googleapis.com/css2?family=Hurricane&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Hurricane&display=swap");
 
+@layer utilities {
+  .max_screen_width {
+  max-width: 1600px;
+  width: 100%;
+  margin-inline: auto;
+}
+
+// container sizes for xl, lg, md, sm screens
+
+.max_width {
+  max-width: 100%;
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  @media (min-width: 768px) {
+    max-width: 720px;
+    padding-inline: 1rem;
+  }
+  @media (min-width: 992px) {
+    max-width: 960px;
+    padding-inline: 1rem;
+  }
+  @media (min-width: 1200px) {
+    max-width: 1140px;
+    padding-inline: 1rem;
+  }
+  @media (min-width: 1400px) {
+    max-width: 1320px;
+    padding-inline: 0;
+  }
+}
+}
 
 
 .hur {
@@ -15,7 +47,6 @@
   box-sizing: border-box;
   scroll-behavior: smooth;
 }
-
 
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
