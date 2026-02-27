@@ -33,19 +33,29 @@ const MultiEvents: React.FC<MultiEventsProps> = ({
   footerNote,
   index,
 }) => {
-    console.log(index % 2)
+  console.log(index % 2);
   return (
-    <section className="max_screen_width md:py-16 py-10">
+    <section className="max_screen_width md:py-16 py-10 relative after:absolute after:inset-0 after:bg-[url('/events/Mask.png')] after:bg-no-repeat after:z-[-1] after:bg-cover">
       <div className="max_width md:space-y-16 space-y-10">
         <div className="text-center max-w-4xl mx-auto flex flex-col gap-4 md:gap-5 md:px-2">
           <p className="text-[#282828] text-[1.375rem] font-medium">
             {subtitle}
           </p>
-          <h2 className="text-primary md:text-5xl text-3xl font-bold">{title}</h2>
-          <p className="text-[#54647B] md:text-[1.375rem] text-sm font-medium bg-[#D1BA974D] w-fit mx-auto p-2 border border-primary">
+          <h2 className="text-primary md:text-5xl text-3xl font-bold">
+            {title}
+          </h2>
+          <p className="text-[#54647B] md:text-[1.375rem] text-sm font-medium bg-[#D1BA974D] w-fit mx-auto p-2 border border-primary mb-3">
             {time}
           </p>
-          <p className="text-[#282828] mt-4">{description}</p>
+          <div className="space-y-2">
+            {description.map((item, index) => (
+              <p
+                className="text-[#282828]"
+                key={index}
+                dangerouslySetInnerHTML={{ __html: item }}
+              />
+            ))}
+          </div>
         </div>
         {/* grid section */}
         <div className="grid md:grid-cols-5 gap-4">

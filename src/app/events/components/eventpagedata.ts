@@ -40,7 +40,7 @@ export const eventPageData = {
       time: "6th March | 4:30 PM Onwards | Venue – Lawn & Poolside",
       description: [
         "As the sun dips behind the hills and the sky turns gold, step into an evening designed for indulgence, music, and unforgettable moments. Sunset Soirée at Wabi-Sabi Resort is more than an event — it’s a celebration of atmosphere, flavours, and connection. Perfect for couples, friends, and private groups seeking a refined evening experience.",
-        "Dress Code: Chic. Elegant. Sunset Glam.",
+        "<b>“Dress Code: Chic. Elegant. Sunset Glam.”</b>",
       ],
       listTitle: "What Awaits You!",
       lists: [
@@ -68,7 +68,7 @@ export const eventPageData = {
       time: "8th March | 4:30 PM Onwards | Venue – Lawn & Poolside",
       description: [
         "Celebrate Holi amidst nature, music, and joyful togetherness at Wabi-Sabi Resort, Igatpuri. Rang Utsav is thoughtfully curated to bring you a vibrant yet refined festive experience — where organic colours, festive flavours, and scenic surroundings create memories that linger long after the day ends.",
-        "Suitable For: Families, Couples & Groups",
+        "<b>“Suitable For: Families, Couples & Groups”</b>",
       ],
       listTitle: "The Experience!",
       lists: [
