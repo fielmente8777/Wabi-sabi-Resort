@@ -65,7 +65,7 @@ export const eventPageData = {
       src: "/events/rang-utsav.png",
       title: "RANG UTSAV 2026",
       subtitle: "The Art of Colours & Celebration",
-      time: "8th March | 4:30 PM Onwards | Venue – Lawn & Poolside",
+      time: "8th March | 12 PM Onwards | Venue – Lawn & Poolside",
       description: [
         "Celebrate Holi amidst nature, music, and joyful togetherness at Wabi-Sabi Resort, Igatpuri. Rang Utsav is thoughtfully curated to bring you a vibrant yet refined festive experience — where organic colours, festive flavours, and scenic surroundings create memories that linger long after the day ends.",
         "<b>“Suitable For: Families, Couples & Groups”</b>",
