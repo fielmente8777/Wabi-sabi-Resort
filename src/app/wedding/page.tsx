@@ -17,7 +17,7 @@ const BannerData = {
 
 const BannerDataTwo = {
   embedVideo: {
-    src: "https://eazotel-client-images.s3.ap-south-1.amazonaws.com/Wabi+Sabi+Resort.mp4",
+    src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/WabiSabiResort.mp4",
     link: "https://www.youtube.com/watch?v=EE9igHLcJ0M",
     className:"rounded-sm overflow-hidden shadow-2xl",
   },
@@ -32,7 +32,7 @@ const EventsData = {
     "Nestled in the heart of Shayadri Mountains, this place is a heaven for a destination wedding. Creating an ambiance of an inspirational, romantic and spiritual setting, Wabi Sabi has a plethora of rooms to make your guests feel warm and comfortable.",
   link: {
     label: "Get in touch",
-    href: "contact",
+    href: "/contact",
   },
   image: {
     src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Flower_15_11zon.webp",
