@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     // output: 'export',
+    compress: true,
+
+  poweredByHeader: false,
     images: {
         remotePatterns: [
             {
@@ -10,7 +13,28 @@ const nextConfig = {
                 pathname: '/**',
             },
         ],
+         formats: ["image/avif", "image/webp"],
+
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
+
+    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+
+    minimumCacheTTL: 2678400,
+
+    dangerouslyAllowSVG: true,
+
+    contentDispositionType: "attachment",
+
+    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
+    loader: "default",
     },
+    experimental: {
+    optimizePackageImports: ["lucide-react", "react-icons", "swiper"],
+
+    optimizeCss: true,
+
+    scrollRestoration: true,
+  },
     trailingSlash: true,
 };
 
