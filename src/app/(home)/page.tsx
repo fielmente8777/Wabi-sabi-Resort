@@ -31,7 +31,7 @@ const AboutData = {
   },
   images: [
     {
-      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/deck.webp",
+      src: "/deck.jpg",
       alt: "about-img",
     },
   ],
@@ -45,32 +45,32 @@ const RoomsAccomodationData = {
   items: [
     {
       title: "King Room",
-      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/king/king+(1)_11zon.webp",
+      src: "/accomodation/1.jpg",
       linkto: "/rooms",
     },
     {
       title: "Royal Suite",
-      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/royal/royal+(1).webp",
+      src: "/accomodation/2.jpg",
       linkto: "/rooms",
     },
     {
       title: "Premium Suite",
-      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Sup/sup3_11zon.webp",
+      src: "/accomodation/3.jpg",
       linkto: "/rooms",
     },
     {
       title: "Superior Suite",
-      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/pre/pre1_11zon.webp",
+      src: "/accomodation/4.jpg",
       linkto: "/rooms",
     },
     {
       title: "Swiss AC Tents",
-      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tents/tents+(1).webp",
+      src: "/accomodation/5.jpg",
       linkto: "/rooms",
     },
     {
       title: "Yama Villa",
-      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama3_11zon.webp",
+      src: "/accomodation/6.jpg",
       linkto: "/rooms",
     },
   ],

@@ -5,11 +5,10 @@ import Link from "next/link";
 import GallerySlider from "./components/GallerySlider";
 import Grid from "./components/Grid";
 
-
 const BannerData = {
   title: "OUR GALLERY",
   image: {
-    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/GalleryBackground_19_11zon.webp",
+    src: "/bn.jpg",
     alt: "event-bg-image",
   },
 };
@@ -26,19 +25,19 @@ const gridPattern = [
 ];
 
 const gDatas = [
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/HomeBackground_20_11zon.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/_DSC7841+copy+2.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/06-Lawn+1.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/GalleryBackground_19_11zon.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/outsideview+(2)_32_11zon.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/_DSC8359copy.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/_DSC7863+copy.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/wabisabi-aboutus.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/24+1.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/_DSC7972+copy.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/_DSC7883+copy.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/facade.webp",
-  "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/07-Garden+1.webp",
+
+  "/1.jpg",
+  "/3.jpg",
+  "/_DSC8137.jpg",
+  "/5.jpg",
+  "/6.jpg",
+  "/7.jpg",
+  "/_DSC8157.jpg",
+  "/9.jpg",
+  "/10.jpg",
+  "/11.jpg",
+  "/12.jpg",
+  "/13.jpg",
   "/IMG-20251111-WA0011.jpg",
   "/IMG-20251111-WA0006.jpg",
   "/IMG-20251111-WA0007.jpg",
@@ -46,6 +45,23 @@ const gDatas = [
   "/IMG-20251111-WA0010.jpg",
   "/IMG-20251111-WA0012.jpg",
   "/IMG-20251111-WA0013.jpg",
+
+  "/14.jpg",
+  "/15.jpg",
+
+  "/19.jpg",
+  "/20.jpg",
+  "/21.jpg",
+  "/22.jpg",
+  "/23.jpg",
+  "/24.jpg.",
+  "/25.jpg",
+  "/26.jpg",
+  "/27.jpg",
+  "/28.jpg",
+  "/29.jpg",
+  "/accomodation/5.jpg",
+  "/room/bg.jpg",
   "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Event_13_11zon.webp",
   "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/rest+(2).webp",
   "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Superior+Suite+bathroom+1.webp",

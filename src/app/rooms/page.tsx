@@ -25,18 +25,16 @@ import {
   SofaCumBed,
   SwimmingPool,
   TeaKettle,
-  WaterBottles
+  WaterBottles,
 } from "@/icons/icons";
-
 
 import { PiGameController } from "react-icons/pi";
 import { Ri24HoursFill } from "react-icons/ri";
 
-
 const BannerData = {
   title: "",
   image: {
-    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/RoomBackground_11zon.webp",
+    src: "/room/bg.jpg",
     alt: "room-bg-image",
   },
 };
@@ -105,15 +103,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/king/king+(1)_11zon.webp",
+          src: "/accomodation/1.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/king/king+(2)_11zon.webp",
+          src: "/room/king2.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/king/king+(3)_11zon.webp",
+          src: "/room/king3.jpg",
           alt: "document1",
         },
       ],
@@ -186,15 +184,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/royal/royal+(1).webp",
+          src: "/accomodation/2.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/royal/royal+(2).webp",
+          src: "/room/royal2.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/royal/royal+(3).webp",
+          src: "/room/royal3.jpg",
           alt: "document1",
         },
       ],
@@ -267,15 +265,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Sup/sup3_11zon.webp",
+          src: "/accomodation/3.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Sup/sup2_11zon.webp",
+          src: "/room/sup2.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/Sup/sup1_11zon.webp",
+          src: "/room/sup3.jpg",
           alt: "document1",
         },
       ],
@@ -349,15 +347,15 @@ const RoomsAccomodationData = {
 
       images: [
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/pre/pre1_11zon.webp",
+          src: "/accomodation/4.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/pre/pre2_11zon.webp",
+          src: "/room/bg.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/pre/Room1_34_11zon.webp",
+          src: "/room/pre3.jpg",
           alt: "document1",
         },
 
@@ -431,15 +429,15 @@ const RoomsAccomodationData = {
       ],
       images: [
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tents/tents+(1).webp",
+          src: "/accomodation/5.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tents/tents+(2).webp",
+          src: "/room/tent2.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/tents/tents+(3).webp",
+          src: "/room/tent3.jpg",
           alt: "document1",
         },
       ],
@@ -511,19 +509,19 @@ const RoomsAccomodationData = {
         //   alt: "document1",
         // },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama3_11zon.webp",
+          src: "/accomodation/6.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama4.webp",
+          src: "/room/yama2.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama1_11zon.webp",
+          src: "/room/yama3.jpg",
           alt: "document1",
         },
         {
-          src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/yama/yama2_11zon.webp",
+          src: "/room/yama4.jpg",
           alt: "document1",
         },
       ],

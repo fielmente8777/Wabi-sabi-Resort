@@ -41,7 +41,7 @@ const AboutData = {
   },
   images: [
     {
-      src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/_DSC8137.webp",
+      src: "/_DSC8137.jpg",
       alt: "about-img",
     },
   ],
