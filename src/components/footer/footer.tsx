@@ -1,7 +1,7 @@
 "use client";
 import { FooterProps } from "@/@types/types";
 import { FillMail, FillPhone, RightArrow } from "@/icons/icons";
-import { FaPhone, FaWhatsapp } from "react-icons/fa";
+import { FaMapMarkerAlt, FaPhone, FaWhatsapp } from "react-icons/fa";
 import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
@@ -59,38 +59,48 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
             <Link
               target="_blank"
               href={getInTouch.address.href}
-              className="text-md flex items-center gap-2"
+              className="text-md flex items-start gap-2.5"
             >
-              {getInTouch.address.label}
+              <span className="shrink-0 w-5 flex justify-center mt-1">
+                <FaMapMarkerAlt size={18} className="text-primary" />
+              </span>
+              <span>{getInTouch.address.label}</span>
             </Link>
-            <Link
-              href={`mailto:${getInTouch.mail.href}`}
-              className="text-md flex items-center gap-2"
-            >
-              <FillMail width={25} />
-              {getInTouch.mail.label}
-            </Link>
-            <Link
-              href={`mailto:gm@amhotels.in`}
-              className="text-md flex items-center gap-2"
-            >
-              <FillMail width={25} />
-              gm@amhotels.in
-            </Link>
-            <div className="flex items-center gap-2">
+
+            <div className="text-md flex items-center flex-wrap gap-2">
+              <span className="shrink-0 w-5 flex justify-center items-center">
+                <FillMail width={19} height={15} />
+              </span>
               <Link
-              href={`tel:${getInTouch.contact.href}`}
-              className="text-md flex items-center gap-2"
-            >
-              <FillPhone />
-              {getInTouch.contact.label},
-            </Link>
-            <Link
-              href={`tel:+918956936002`}
-              className="text-md flex items-center gap-2"
-            >
-              91 8956936002
-            </Link>
+                href={`mailto:${getInTouch.mail.href}`}
+                className="hover:underline"
+              >
+                {getInTouch.mail.label},
+              </Link>
+              <Link
+                href={`mailto:gm@amhotels.in`}
+                className="hover:underline"
+              >
+                gm@amhotels.in
+              </Link>
+            </div>
+
+            <div className="text-md flex items-center flex-wrap gap-2">
+              <span className="shrink-0 w-5 flex justify-center items-center">
+                <FillPhone width={18} height={18} />
+              </span>
+              <Link
+                href={`tel:${getInTouch.contact.href}`}
+                className="hover:underline"
+              >
+                {getInTouch.contact.label},
+              </Link>
+              <Link
+                href={`tel:+918956936002`}
+                className="hover:underline"
+              >
+                91 8956936002
+              </Link>
             </div>
           </div>
         </div>
