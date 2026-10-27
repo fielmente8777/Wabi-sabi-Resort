@@ -23,7 +23,7 @@ export const eventPageData = {
       ],
       link: {
         label: "Book Now",
-        href: "tel:+918908916363", // Redirect book now button to call:+91 8908 916363
+        href: "tel:+918554929929", // Redirect book now button to call:+91 8908 916363
       },
       images: [
         {
@@ -56,7 +56,7 @@ export const eventPageData = {
       ],
       link: {
         label: "BOOK NOW",
-        href: "tel:+918908916363",//Redirect book now button to call:+91 8908 916363
+        href: "tel:+918554929929",//Redirect book now button to call:+91 8908 916363
       },
       footerNote: "*(Pre-book now to avoid missing out)",
       images: [],
@@ -83,7 +83,7 @@ export const eventPageData = {
       ],
       link: {
         label: "ENQUIRE NOW",
-        href: "tel:+918956936002",//Redirect enquire now button to call:+91 89569 36002
+        href: "tel:+918554929929",//Redirect enquire now button to call:+91 89569 36002
       },
       footerNote: "*(Pre-book now to avoid missing out)",
       images: [],
@@ -94,7 +94,7 @@ export const eventPageData = {
     title:"The Festive Feast",
     link:{
       label:"ENQUIRE Now",
-      href:"tel:+918956936002" //Redirect enquire now button to call:+91 89569 36002
+      href:"tel:+918554929929" //Redirect enquire now button to call:+91 89569 36002
     },
     note:"*(Pre-book now to avoid missing out)",
     lists:[

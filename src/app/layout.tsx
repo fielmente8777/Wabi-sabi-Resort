@@ -30,8 +30,8 @@ const HeaderData = {
     alt: "wabi-sabi-logo",
   },
   contact: {
-    label: "+91 8908916363",
-    href: "+918908916363",
+    label: "+91 8554929929",
+    href: "+918554929929",
   },
   links: [
     {
@@ -78,8 +78,8 @@ const FooterData = {
       href: "https://www.google.com/maps/place/Wabi-Sabi+Resort/@19.852701,73.638693,16z/data=!4m9!3m8!1s0x3bdd8d3a9975f549:0x43e791e38e708b2!5m2!4m1!1i2!8m2!3d19.8527005!4d73.6386926!16s%2Fg%2F11hf9gpmdq?hl=en&entry=ttu",
     },
     contact: {
-      label: "+91 8908916363",
-      href: "+918908916363",
+      label: "+91 8554929929",
+      href: "+918554929929",
     },
     mail: {
       label: "resortwabisabi@gmail.com",

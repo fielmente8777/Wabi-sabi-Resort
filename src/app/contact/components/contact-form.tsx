@@ -57,15 +57,15 @@ function ContactForm() {
             </h2>
 
             <div className="grid grid-cols-2 text-text-light md:grid-cols-3 lg:grid-cols-4">
-              For Booking Enquiry:
+              For Enquiry:
               <Link
-                href={"tel:+918908916363"}
+                href={"tel:+8554929929"}
                 className="flex gap-5 text-md text-text-light font-normal"
               >
-                <span className="text-primary">8908916363</span>
+                <span className="text-primary">8554929929</span>
               </Link>
             </div>
-            <div className="flex items-center gap-1 text-text-light">
+            {/* <div className="flex items-center gap-1 text-text-light">
               For Weddings & Corporates:
               <Link
                 href={"tel:+918908917373"}
@@ -73,7 +73,7 @@ function ContactForm() {
               >
                 <span className="text-primary">8908917373</span>
               </Link>
-            </div>
+            </div> */}
             <div className="flex items-center gap-1 text-text-light">
               Email:
               <Link

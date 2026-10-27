@@ -24,7 +24,7 @@ const landingHead = ({ img, Alt, phone }) => {
                     </Link>
                     <Link href={`tel:${phone}`} className="flex gap-2 px-5 py-3 font-medium uppercase rounded-lg border border-solid border-secondary leading-[150%]">
                         <FillPhone />
-                        <div>+91 89089 17373</div>
+                        <div>+91 85549 29929</div>
                     </Link>
                 </div>
 

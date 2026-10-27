@@ -93,14 +93,14 @@ function Footer({ logo, description, getInTouch }: FooterProps) {
                 href={`tel:${getInTouch.contact.href}`}
                 className="hover:underline"
               >
-                {getInTouch.contact.label},
+                {getInTouch.contact.label}
               </Link>
-              <Link
+              {/* <Link
                 href={`tel:+918956936002`}
                 className="hover:underline"
               >
                 91 8956936002
-              </Link>
+              </Link> */}
             </div>
           </div>
         </div>
