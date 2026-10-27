@@ -56,7 +56,16 @@ function ContactForm() {
               Contact Details
             </h2>
 
-            <div className="grid grid-cols-2 text-text-light md:grid-cols-3 lg:grid-cols-4">
+            {/* <div className="grid grid-cols-2 text-text-light md:grid-cols-3 lg:grid-cols-4">
+              For Enquiry:
+              <Link
+                href={"tel:+8554929929"}
+                className="flex gap-5 text-md text-text-light font-normal"
+              >
+                <span className="text-primary">8554929929</span>
+              </Link>
+            </div> */}
+            <div className="flex items-center gap-1 text-text-light">
               For Enquiry:
               <Link
                 href={"tel:+8554929929"}
@@ -80,21 +89,16 @@ function ContactForm() {
                 href={"mailto:resortwabisabi@gmail.com"}
                 className="flex gap-5 text-md text-text-light font-normal"
               >
-
                 <span className="text-primary">resortwabisabi@gmail.com</span>
-              </Link>/
+              </Link>
+              /
               <Link
                 href={"mailto:sales@amhotels.in"}
                 className="flex gap-5 text-md text-text-light font-normal"
               >
-
                 <span className="text-primary">sales@amhotels.in</span>
               </Link>
             </div>
-
-
-
-
           </div>
 
           <div className="flex flex-col gap-4 mt-8">
