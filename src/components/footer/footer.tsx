@@ -6,6 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
 
+
 function Footer({ logo, description, getInTouch }: FooterProps) {
   const host = "https://eazotel.eazotel.com/api/dashboard/editnewsletter";
 
