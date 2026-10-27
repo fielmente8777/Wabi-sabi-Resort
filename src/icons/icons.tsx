@@ -237,11 +237,19 @@ export const FillUser = () => {
   );
 };
 
-export const FillPhone = ({ color = "#063333" }: { color?: string }) => {
+export const FillPhone = ({
+  color = "#063333",
+  width = 24,
+  height = 24,
+}: {
+  color?: string;
+  width?: number | string;
+  height?: number | string;
+}) => {
   return (
     <svg
-      width="24"
-      height="24"
+      width={width}
+      height={height}
       viewBox="0 0 24 24"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -255,16 +263,18 @@ export const FillPhone = ({ color = "#063333" }: { color?: string }) => {
 };
 
 export const FillMail = ({
-  width,
+  width = 25,
+  height = 18,
   color = "#063333",
 }: {
-  width?: number;
+  width?: number | string;
+  height?: number | string;
   color?: string;
 }) => {
   return (
     <svg
       width={width}
-      height="18"
+      height={height}
       viewBox="0 0 33 26"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
