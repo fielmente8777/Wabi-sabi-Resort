@@ -8,8 +8,8 @@ import Grid from "./components/Grid";
 const BannerData = {
   title: "OUR GALLERY",
   image: {
-    src: "/bn.jpg",
-    alt: "event-bg-image",
+    src: "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/outsideview.webp",
+    alt: "Wabi Sabi Resort, Igatpuri",
   },
 };
 
@@ -24,7 +24,7 @@ const gridPattern = [
   "col-span-3 row-span-2",
 ];
 
-const gDatas = [
+const allImages = [
 
   "/1.jpg",
   "/3.jpg",
@@ -37,7 +37,6 @@ const gDatas = [
   "/10.jpg",
   "/11.jpg",
   "/12.jpg",
-  "/13.jpg",
   "/IMG-20251111-WA0011.jpg",
   "/IMG-20251111-WA0006.jpg",
   "/IMG-20251111-WA0007.jpg",
@@ -54,7 +53,7 @@ const gDatas = [
   "/21.jpg",
   "/22.jpg",
   "/23.jpg",
-  "/24.jpg.",
+  "/24.jpg",
   "/25.jpg",
   "/26.jpg",
   "/27.jpg",
@@ -103,6 +102,10 @@ const gDatas = [
   "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/wab-sabi-new-images/IMG-20251113-WA0042.webp",
   "https://eazotel-client-webp-image.s3.ap-south-1.amazonaws.com/wabi-sabi-resort/wab-sabi-new-images/IMG-20251113-WA0044.webp",
 ];
+
+// Each photo once, in the order listed.
+const gDatas = Array.from(new Set(allImages));
+
 function gallery() {
   return (
     <section>

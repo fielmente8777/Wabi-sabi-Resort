@@ -11,13 +11,7 @@ import { useState } from "react";
 import FullScreenImageViewPopUP from "./FullScreenImageViewPopUP";
 
 const GallerySlider: React.FC<{ gDatas: string[] }> = ({ gDatas }) => {
-  const [showModal, setShowModal] = useState(false);
-  const [selectedImage, setSelectedImage] = useState<string | null>(null);
-
-  const handleImageClick = (src: string) => {
-    setSelectedImage(src);
-    setShowModal(true);
-  };
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
     <div className="lg:hidden block gallery_slider">
@@ -37,22 +31,24 @@ const GallerySlider: React.FC<{ gDatas: string[] }> = ({ gDatas }) => {
           <SwiperSlide key={index}>
             <div className="relative w-full aspect-[4/3.5]">
               <Image
-                priority={true}
+                priority={index < 2}
                 src={item}
-                alt="image"
+                alt={`Wabi Sabi Resort photo ${index + 1}`}
                 fill
-                className="object-cover"
-                onClick={() => handleImageClick(item)}
+                sizes="100vw"
+                className="object-cover cursor-pointer"
+                onClick={() => setOpenIndex(index)}
               />
             </div>
           </SwiperSlide>
         ))}
       </Swiper>
-      {showModal && selectedImage && (
+      {openIndex !== null && (
         <FullScreenImageViewPopUP
-          setShowModal={setShowModal}
-          src={selectedImage}
-          showModal={showModal}
+          images={gDatas}
+          index={openIndex}
+          onIndexChange={setOpenIndex}
+          onClose={() => setOpenIndex(null)}
         />
       )}
     </div>
