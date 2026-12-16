@@ -24,16 +24,16 @@ function Form() {
     setFormRes(true);
     try {
       const { data } = await axios.post(
-        `https://nexon.eazotel.com/eazotel/addcontacts`,
+        `https://gn.eazotel.com/api/v1/public/leads`,
         {
-          Domain: "wabisabiresort", // Replace with your actual domain value
-          Name: userName,
+          domain: "wabisabiresort", // Replace with your actual domain value
+          name: userName,
           email: userEmail,
-          Contact: userPhone,
+          phone: userPhone,
           // Subject: userMessage,
-          Description: `Message: ${userMessage}, eventDate: ${eventDate}, service: ${service}`,
-          created_from: "webform",
-          source_url: window.location.href,
+          message: `Message: ${userMessage}, eventDate: ${eventDate}, service: ${service}`,
+          source: "webform",
+          sourceUrl: window.location.href,
         },
         {
           headers: {
@@ -41,7 +41,7 @@ function Form() {
           },
         },
       );
-      if (data.Status) {
+      if (data.success) {
         setFormRes(true);
         setUserName("");
         setUserEmail("");
